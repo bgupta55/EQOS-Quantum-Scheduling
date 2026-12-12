@@ -1,0 +1,74 @@
+{
+  "idle_power_model_kw": 26.0,
+  "idle_power_sources": [
+    {
+      "source": "Arute et al. 2019 (Nature, Sycamore SI Sec. H) -- primary",
+      "low_kw": 26,
+      "high_kw": 26
+    },
+    {
+      "source": "Mansfield et al. 2025 (arXiv:2509.12949, 20-qubit HPC case study)",
+      "low_kw": 30,
+      "high_kw": 30
+    },
+    {
+      "source": "Davenport, Jones & Thomason 2023 (arXiv:2306.12346)",
+      "low_kw": 20,
+      "high_kw": 30
+    }
+  ],
+  "mean_implied_active_power_kw": 1.526,
+  "active_power_sources": [
+    {
+      "source": "Davenport, Jones & Thomason 2023 (arXiv:2306.12346)",
+      "low_kw": 1,
+      "high_kw": 2
+    }
+  ],
+  "per_benchmark_active_power": [
+    {
+      "benchmark": "QFT",
+      "implied_active_power_w": 1284.0
+    },
+    {
+      "benchmark": "Grover",
+      "implied_active_power_w": 1017.9
+    },
+    {
+      "benchmark": "VQE",
+      "implied_active_power_w": 1541.3
+    },
+    {
+      "benchmark": "QAOA-wide",
+      "implied_active_power_w": 1482.8
+    },
+    {
+      "benchmark": "QAOA-deep",
+      "implied_active_power_w": 1282.5
+    },
+    {
+      "benchmark": "BernsteinVazirani",
+      "implied_active_power_w": 1854.8
+    },
+    {
+      "benchmark": "DeutschJozsa",
+      "implied_active_power_w": 1703.3
+    },
+    {
+      "benchmark": "GHZ",
+      "implied_active_power_w": 1904.1
+    },
+    {
+      "benchmark": "RepetitionCode",
+      "implied_active_power_w": 1799.3
+    },
+    {
+      "benchmark": "QFT-16q-large",
+      "implied_active_power_w": 1039.1
+    },
+    {
+      "benchmark": "GHZ-20q-large",
+      "implied_active_power_w": 1882.0
+    }
+  ]
+}

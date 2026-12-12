@@ -1,0 +1,90 @@
+{
+  "hardware_only": {
+    "scenario": "hardware_only",
+    "n_feasible": 3176,
+    "n_families": 11,
+    "mean_savings_vs_CipolliniRS_pct": 0.0,
+    "family_mean_savings_vs_CipolliniRS_pct": 0.0,
+    "ci95_vs_CipolliniRS": [
+      0.0,
+      0.0
+    ],
+    "mean_savings_vs_CipolliniSeq_pct": 83.11825593674399,
+    "family_mean_savings_vs_CipolliniSeq_pct": 82.81320631972694,
+    "ci95_vs_CipolliniSeq": [
+      80.28445125789212,
+      85.07349835221669
+    ],
+    "backend_choice_agreement_vs_RS_pct": 100.0,
+    "family_breakdown_vs_RS": {
+      "BernsteinVazirani": 0.0,
+      "DeutschJozsa": 0.0,
+      "GHZ": 0.0,
+      "GHZ-20q-large": 0.0,
+      "Grover": 0.0,
+      "QAOA-deep": 0.0,
+      "QAOA-wide": 0.0,
+      "QFT": 0.0,
+      "QFT-16q-large": 0.0,
+      "RepetitionCode": 0.0,
+      "VQE": 0.0
+    },
+    "family_breakdown_vs_Seq": {
+      "BernsteinVazirani": 86.42334806840454,
+      "DeutschJozsa": 86.30008447855182,
+      "GHZ": 86.59563329723261,
+      "GHZ-20q-large": 78.89738616414147,
+      "Grover": 76.9776672287285,
+      "QAOA-deep": 82.54766154114674,
+      "QAOA-wide": 82.43014515410997,
+      "QFT": 82.68746026322226,
+      "QFT-16q-large": 75.0,
+      "RepetitionCode": 86.59393006417748,
+      "VQE": 86.49195325728107
+    }
+  },
+  "hardware_plus_sim": {
+    "scenario": "hardware_plus_sim",
+    "n_feasible": 3300,
+    "n_families": 11,
+    "mean_savings_vs_CipolliniRS_pct": 0.0,
+    "family_mean_savings_vs_CipolliniRS_pct": 0.0,
+    "ci95_vs_CipolliniRS": [
+      0.0,
+      0.0
+    ],
+    "mean_savings_vs_CipolliniSeq_pct": 90.85153832154525,
+    "family_mean_savings_vs_CipolliniSeq_pct": 90.85153832154523,
+    "ci95_vs_CipolliniSeq": [
+      88.8010702519116,
+      92.39598239832965
+    ],
+    "backend_choice_agreement_vs_RS_pct": 100.0,
+    "family_breakdown_vs_RS": {
+      "BernsteinVazirani": 0.0,
+      "DeutschJozsa": 0.0,
+      "GHZ": 0.0,
+      "GHZ-20q-large": 0.0,
+      "Grover": 0.0,
+      "QAOA-deep": 0.0,
+      "QAOA-wide": 0.0,
+      "QFT": 0.0,
+      "QFT-16q-large": 0.0,
+      "RepetitionCode": 0.0,
+      "VQE": 0.0
+    },
+    "family_breakdown_vs_Seq": {
+      "BernsteinVazirani": 93.2444023313404,
+      "DeutschJozsa": 93.57550096168687,
+      "GHZ": 92.99679675166428,
+      "GHZ-20q-large": 89.16567009365727,
+      "Grover": 88.33215587702388,
+      "QAOA-deep": 91.32623533160917,
+      "QAOA-wide": 91.07761842749618,
+      "QFT": 90.99487385531883,
+      "QFT-16q-large": 82.66660074709245,
+      "RepetitionCode": 92.99607495235483,
+      "VQE": 92.99099220775356
+    }
+  }
+}

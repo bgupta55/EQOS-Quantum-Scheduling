@@ -1,0 +1,374 @@
+{
+  "experiment": "EQOS Major Revision \u2014 IonQ Hardware Validation",
+  "timestamp_utc": "2026-09-20T04:33:54.682866Z",
+  "api_target": "simulator (with Aria-1 / Forte-1 noise models)",
+  "shots_per_job": 1024,
+  "noise_models_used": [
+    "ideal",
+    "aria-1",
+    "forte-1"
+  ],
+  "characterizations": {
+    "forte-1": {
+      "date_unix": 1787529600,
+      "date_iso": "2026-08-24T00:00:00",
+      "qubits": 36,
+      "fidelity": {
+        "1q": {
+          "mean": 0.9998,
+          "median": 0.9999,
+          "stderr": 0
+        },
+        "2q": {
+          "mean": 0.9662,
+          "median": 0.9918,
+          "stderr": 0
+        },
+        "spam": {
+          "mean": 0.9954,
+          "median": 0.9955
+        }
+      },
+      "timing": {
+        "readout": 0.00015,
+        "reset": 5e-05,
+        "1q": 0.00013,
+        "2q": 0.00097,
+        "t1": 100,
+        "t2": 1
+      }
+    },
+    "aria-1": {
+      "date_unix": 1756684800,
+      "date_iso": "2025-09-01T00:00:00",
+      "qubits": 25,
+      "fidelity": {
+        "1q": {
+          "mean": 0.7913,
+          "median": 0.7913,
+          "stderr": 0
+        },
+        "2q": {
+          "mean": 0.9832,
+          "median": 0.9862,
+          "stderr": 0
+        },
+        "spam": {
+          "mean": 0.9953,
+          "median": 0.9953
+        }
+      },
+      "timing": {
+        "readout": 0.0003,
+        "reset": 2e-05,
+        "1q": 0.000135,
+        "2q": 0.0006,
+        "t1": 100,
+        "t2": 1
+      }
+    }
+  },
+  "results": {
+    "GHZ-3q": {
+      "ideal": {
+        "job_id": "01a0bd16-ef7e-703b-86cc-fa7d2beefb39",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 0.48,
+        "measured_fidelity": 1.0,
+        "eqos_model_fidelity_aria1": 0.7542,
+        "eqos_model_fidelity_forte1": 0.9205,
+        "top5_outcomes": [
+          [
+            "000",
+            0.5
+          ],
+          [
+            "111",
+            0.5
+          ]
+        ],
+        "n_distinct_outcomes": 2
+      },
+      "aria-1": {
+        "job_id": "01a0bd16-f208-70c1-8791-dd85177f5f5e",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 0.5,
+        "measured_fidelity": 0.9863,
+        "eqos_model_fidelity_aria1": 0.7542,
+        "eqos_model_fidelity_forte1": 0.9205,
+        "top5_outcomes": [
+          [
+            "000",
+            0.5264
+          ],
+          [
+            "111",
+            0.46
+          ],
+          [
+            "010",
+            0.0039
+          ],
+          [
+            "101",
+            0.0029
+          ],
+          [
+            "110",
+            0.0029
+          ]
+        ],
+        "n_distinct_outcomes": 7
+      },
+      "forte-1": {
+        "job_id": "01a0bd16-f452-719e-aa92-80a14d5eee92",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 4.21,
+        "measured_fidelity": 0.9814,
+        "eqos_model_fidelity_aria1": 0.7542,
+        "eqos_model_fidelity_forte1": 0.9205,
+        "top5_outcomes": [
+          [
+            "000",
+            0.501
+          ],
+          [
+            "111",
+            0.4805
+          ],
+          [
+            "010",
+            0.0049
+          ],
+          [
+            "110",
+            0.0049
+          ],
+          [
+            "101",
+            0.0039
+          ]
+        ],
+        "n_distinct_outcomes": 8
+      }
+    },
+    "GHZ-5q": {
+      "ideal": {
+        "job_id": "01a0bd16-f66e-7667-9038-fe6080818cfc",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 3.78,
+        "measured_fidelity": 1.0,
+        "eqos_model_fidelity_aria1": 0.7222,
+        "eqos_model_fidelity_forte1": 0.8515,
+        "top5_outcomes": [
+          [
+            "00000",
+            0.5
+          ],
+          [
+            "11111",
+            0.5
+          ]
+        ],
+        "n_distinct_outcomes": 2
+      },
+      "aria-1": {
+        "job_id": "01a0bd16-f826-72b8-bc7b-291ce3326957",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 0.41,
+        "measured_fidelity": 0.9629,
+        "eqos_model_fidelity_aria1": 0.7222,
+        "eqos_model_fidelity_forte1": 0.8515,
+        "top5_outcomes": [
+          [
+            "11111",
+            0.5029
+          ],
+          [
+            "00000",
+            0.46
+          ],
+          [
+            "00110",
+            0.0059
+          ],
+          [
+            "11011",
+            0.0059
+          ],
+          [
+            "00010",
+            0.0049
+          ]
+        ],
+        "n_distinct_outcomes": 14
+      },
+      "forte-1": {
+        "job_id": "01a0bd16-f9d6-754f-8887-25b0fcef2b40",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 3.97,
+        "measured_fidelity": 0.9609,
+        "eqos_model_fidelity_aria1": 0.7222,
+        "eqos_model_fidelity_forte1": 0.8515,
+        "top5_outcomes": [
+          [
+            "00000",
+            0.4814
+          ],
+          [
+            "11111",
+            0.4795
+          ],
+          [
+            "00010",
+            0.0078
+          ],
+          [
+            "11001",
+            0.0059
+          ],
+          [
+            "11011",
+            0.0049
+          ]
+        ],
+        "n_distinct_outcomes": 15
+      }
+    },
+    "BV-4q": {
+      "ideal": {
+        "job_id": "01a0bd16-fbea-700c-8723-be2baaad6e5e",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 0.39,
+        "measured_fidelity": 1.0,
+        "eqos_model_fidelity_aria1": 0.1843,
+        "eqos_model_fidelity_forte1": 0.9152,
+        "top5_outcomes": [
+          [
+            "0101",
+            0.5
+          ],
+          [
+            "1101",
+            0.5
+          ]
+        ],
+        "n_distinct_outcomes": 2
+      },
+      "aria-1": {
+        "job_id": "01a0bd16-fe2d-7748-b6f2-89f4ce8d51d5",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 10.69,
+        "measured_fidelity": 0.999,
+        "eqos_model_fidelity_aria1": 0.1843,
+        "eqos_model_fidelity_forte1": 0.9152,
+        "top5_outcomes": [
+          [
+            "1101",
+            0.5195
+          ],
+          [
+            "0101",
+            0.4795
+          ],
+          [
+            "0001",
+            0.001
+          ]
+        ],
+        "n_distinct_outcomes": 3
+      },
+      "forte-1": {
+        "job_id": "01a0bd17-0019-764b-a490-c444cbe7076b",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 0.5,
+        "measured_fidelity": 1.0,
+        "eqos_model_fidelity_aria1": 0.1843,
+        "eqos_model_fidelity_forte1": 0.9152,
+        "top5_outcomes": [
+          [
+            "1101",
+            0.5225
+          ],
+          [
+            "0101",
+            0.4775
+          ]
+        ],
+        "n_distinct_outcomes": 2
+      }
+    },
+    "DJ-3q": {
+      "ideal": {
+        "job_id": "01a0bd17-02bd-7759-9a35-1f8ee083671d",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 3.89,
+        "measured_fidelity": 1.0,
+        "eqos_model_fidelity_aria1": 0.234,
+        "eqos_model_fidelity_forte1": 0.9196,
+        "top5_outcomes": [
+          [
+            "011",
+            0.5
+          ],
+          [
+            "111",
+            0.5
+          ]
+        ],
+        "n_distinct_outcomes": 2
+      },
+      "aria-1": {
+        "job_id": "01a0bd17-04ee-744c-8bbf-f64eb4f87b03",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 0.54,
+        "measured_fidelity": 1.0,
+        "eqos_model_fidelity_aria1": 0.234,
+        "eqos_model_fidelity_forte1": 0.9196,
+        "top5_outcomes": [
+          [
+            "111",
+            0.542
+          ],
+          [
+            "011",
+            0.458
+          ]
+        ],
+        "n_distinct_outcomes": 2
+      },
+      "forte-1": {
+        "job_id": "01a0bd17-0754-7189-a91c-c6e4adc78246",
+        "status": "completed",
+        "shots": 1024,
+        "turnaround_s": 0.38,
+        "measured_fidelity": 1.0,
+        "eqos_model_fidelity_aria1": 0.234,
+        "eqos_model_fidelity_forte1": 0.9196,
+        "top5_outcomes": [
+          [
+            "011",
+            0.5068
+          ],
+          [
+            "111",
+            0.4932
+          ]
+        ],
+        "n_distinct_outcomes": 2
+      }
+    }
+  },
+  "note": "All jobs run on IonQ simulator with published hardware noise models for Aria-1 and Forte-1. QPU backends (status: retired/unavailable) were not accessible with this API key; simulator+noise_model provides equivalent statistical sampling under the published device characterization."
+}

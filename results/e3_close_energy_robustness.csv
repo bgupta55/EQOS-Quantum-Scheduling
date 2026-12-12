@@ -1,0 +1,17 @@
+pair,backend_d,backend_e,idle_sep_pct,noise_frac,n_families,family_mean_gap_pct,family_boot_ci95_lo,family_boot_ci95_hi,family_boot_p,effect_rank_biserial,rank_inversion_rate
+wide_original,SC-A/SC-B/TI-C (3-backend hardware-only set),—,,0.05,11,180.9144,-1.7418,531.1288,0.8786,0.1515,
+wide_original,SC-A/SC-B/TI-C (3-backend hardware-only set),—,,0.1,11,180.9566,-1.6942,531.1713,0.8786,0.1515,
+wide_original,SC-A/SC-B/TI-C (3-backend hardware-only set),—,,0.2,11,182.6599,0.321,532.5433,0.8796,0.5152,
+wide_original,SC-A/SC-B/TI-C (3-backend hardware-only set),—,,0.35,11,214.5115,15.5472,596.6131,0.8874,1.0,
+sep05,SC-D-close5pct,SC-E-close5pct,5.0,0.05,10,0.9399,-1.2147,3.2059,0.9878,0.3091,0.2606
+sep05,SC-D-close5pct,SC-E-close5pct,5.0,0.1,10,1.4728,-0.6958,3.7646,0.9864,0.3818,0.3736
+sep05,SC-D-close5pct,SC-E-close5pct,5.0,0.2,10,1.8462,-0.3288,4.1646,0.986,0.4545,0.438
+sep05,SC-D-close5pct,SC-E-close5pct,5.0,0.35,10,14.745,12.349,17.4531,0.9842,1.0,0.4633
+sep10,SC-D-close10pct,SC-E-close10pct,10.0,0.05,10,0.7574,-1.4128,3.0386,0.9898,0.1636,0.1086
+sep10,SC-D-close10pct,SC-E-close10pct,10.0,0.1,10,2.18,0.0001,4.4815,0.9894,0.5636,0.2661
+sep10,SC-D-close10pct,SC-E-close10pct,10.0,0.2,10,3.2988,1.0787,5.6607,0.9864,0.7455,0.379
+sep10,SC-D-close10pct,SC-E-close10pct,10.0,0.35,10,16.807,14.4605,19.4716,0.9822,1.0,0.4325
+sep20,SC-D-close20pct,SC-E-close20pct,20.0,0.05,10,-0.0948,-2.2333,2.169,0.9874,-0.0545,0.0087
+sep20,SC-D-close20pct,SC-E-close20pct,20.0,0.1,10,1.7994,-0.2991,4.0263,0.9836,0.5273,0.1156
+sep20,SC-D-close20pct,SC-E-close20pct,20.0,0.2,10,4.9234,2.6784,7.2983,0.9866,0.9273,0.2782
+sep20,SC-D-close20pct,SC-E-close20pct,20.0,0.35,10,19.8273,17.4941,22.5119,0.9726,1.0,0.3709

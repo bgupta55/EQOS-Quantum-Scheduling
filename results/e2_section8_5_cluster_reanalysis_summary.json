@@ -1,0 +1,13 @@
+{
+  "experiment": "section8_5_learned_predictor_cluster_reanalysis",
+  "n_families": 11,
+  "family_mean_error_pct": -2.7514,
+  "family_std_pct": 1.975,
+  "wilcoxon_W": 2.0,
+  "wilcoxon_p": 0.00293,
+  "boot_ci95_lo": -3.9142,
+  "boot_ci95_hi": -1.6088,
+  "rank_biserial": -0.8182,
+  "seed_bootstrap": 13,
+  "note": "negative = predictor underestimates energy; significant small conservative bias"
+}

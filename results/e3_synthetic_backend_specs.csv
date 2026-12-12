@@ -1,0 +1,7 @@
+pair,backend,idle_power_w,e1_uj,e2_uj,er_uj,err1,err2,errr,provenance
+sep05,SC-D-close5pct,12000.0,26.0,210.0,1500.0,0.00039999999999999996,0.011,0.0185,SYNTHETIC — not calibrated against independent measurements
+sep05,SC-E-close5pct,12600.0,26.0,210.0,1500.0,0.00039999999999999996,0.011,0.0185,SYNTHETIC — not calibrated against independent measurements
+sep10,SC-D-close10pct,12000.0,26.0,210.0,1500.0,0.00039999999999999996,0.011,0.0185,SYNTHETIC — not calibrated against independent measurements
+sep10,SC-E-close10pct,13200.000000000002,26.0,210.0,1500.0,0.00039999999999999996,0.011,0.0185,SYNTHETIC — not calibrated against independent measurements
+sep20,SC-D-close20pct,12000.0,26.0,210.0,1500.0,0.00039999999999999996,0.011,0.0185,SYNTHETIC — not calibrated against independent measurements
+sep20,SC-E-close20pct,14400.0,26.0,210.0,1500.0,0.00039999999999999996,0.011,0.0185,SYNTHETIC — not calibrated against independent measurements
