@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or artifact in your research, please cite it as below."
+authors:
+  - family-names: "Gupta"
+    given-names: "Bhanwar"
+    email: "bgupta55@gmail.com"
+    affiliation: "Department of Computer and Software Engineering, Maharishi Markandeshwar University (MMU), Mullana, Ambala, Haryana, India"
+  - family-names: "Rana"
+    given-names: "Sanjeev"
+    email: "dr.sanjeevrana@mmumullana.org"
+    affiliation: "Department of Computer and Software Engineering, Maharishi Markandeshwar University (MMU), Mullana, Ambala, Haryana, India"
+title: "EQOS: Energy-Aware Quantum Orchestration and Scheduling for Hybrid Quantum-HPC Workloads"
+journal: "Future Generation Computer Systems"
+year: 2026
+keywords:
+  - "quantum computing"
+  - "energy-aware scheduling"
+  - "hybrid quantum-HPC systems"
+  - "resource allocation"
+  - "quantum cloud"
+  - "benchmarking"

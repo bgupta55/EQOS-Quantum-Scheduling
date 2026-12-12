@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eqos"
+version = "1.0.0"
+description = "EQOS: Energy-Aware Quantum Orchestration and Scheduling for Hybrid Quantum-HPC Workloads"
+authors = [
+    { name = "Bhanwar Gupta", email = "bgupta55@gmail.com" },
+    { name = "Sanjeev Rana", email = "dr.sanjeevrana@mmumullana.org" }
+]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "qiskit>=1.0.0",
+    "qiskit-aer>=0.14.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "pandas>=2.0.0",
+    "matplotlib>=3.7.0",
+    "requests>=2.28.0"
+]

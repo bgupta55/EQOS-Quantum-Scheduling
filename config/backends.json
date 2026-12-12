@@ -1,0 +1,68 @@
+{
+  "backends": {
+    "SC-A-fast": {
+      "family": "superconducting",
+      "n_qubits": 27,
+      "single_qubit_gate_time_ns": 35.0,
+      "two_qubit_gate_time_ns": 300.0,
+      "readout_time_ns": 800.0,
+      "idle_power_w": 26000.0,
+      "single_qubit_gate_energy_uj": 32.0,
+      "two_qubit_gate_energy_uj": 260.0,
+      "readout_energy_uj": 1800.0,
+      "single_qubit_error": 0.0003,
+      "two_qubit_error": 0.008,
+      "readout_error": 0.015,
+      "queue_wait_s_mean": 45.0,
+      "cost_per_shot_usd": 0.0009
+    },
+    "SC-B-lowpower": {
+      "family": "superconducting",
+      "n_qubits": 16,
+      "single_qubit_gate_time_ns": 60.0,
+      "two_qubit_gate_time_ns": 450.0,
+      "readout_time_ns": 1200.0,
+      "idle_power_w": 11000.0,
+      "single_qubit_gate_energy_uj": 55.0,
+      "two_qubit_gate_energy_uj": 390.0,
+      "readout_energy_uj": 2700.0,
+      "single_qubit_error": 0.0006,
+      "two_qubit_error": 0.014,
+      "readout_error": 0.025,
+      "queue_wait_s_mean": 20.0,
+      "cost_per_shot_usd": 0.00045
+    },
+    "TI-C-precise": {
+      "family": "trapped_ion",
+      "n_qubits": 32,
+      "single_qubit_gate_time_ns": 10000.0,
+      "two_qubit_gate_time_ns": 200000.0,
+      "readout_time_ns": 50000.0,
+      "idle_power_w": 6000.0,
+      "single_qubit_gate_energy_uj": 0.0001,
+      "two_qubit_gate_energy_uj": 0.002,
+      "readout_energy_uj": 0.001,
+      "single_qubit_error": 0.00005,
+      "two_qubit_error": 0.002,
+      "readout_error": 0.005,
+      "queue_wait_s_mean": 180.0,
+      "cost_per_shot_usd": 0.015
+    },
+    "SIM-fallback": {
+      "family": "simulator",
+      "n_qubits": 30,
+      "single_qubit_gate_time_ns": 500.0,
+      "two_qubit_gate_time_ns": 2000.0,
+      "readout_time_ns": 100.0,
+      "idle_power_w": 350.0,
+      "single_qubit_gate_energy_uj": 0.05,
+      "two_qubit_gate_energy_uj": 0.2,
+      "readout_energy_uj": 0.01,
+      "single_qubit_error": 0.0,
+      "two_qubit_error": 0.0,
+      "readout_error": 0.0,
+      "queue_wait_s_mean": 5.0,
+      "cost_per_shot_usd": 0.00005
+    }
+  }
+}
