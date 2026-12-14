@@ -1,0 +1,9 @@
+scenario,sigma_pct,n_draws,n_clipped,clip_rate_pct
+hw-only,5,7735,0,0.0
+hw+sim,5,11035,0,0.0
+hw-only,10,7735,0,0.0
+hw+sim,10,11035,0,0.0
+hw-only,20,7735,0,0.0
+hw+sim,20,11035,0,0.0
+hw-only,35,7735,33,0.426632
+hw+sim,35,11035,33,0.299048

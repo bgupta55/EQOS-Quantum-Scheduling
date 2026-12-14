@@ -1,0 +1,25 @@
+backend,parameter,submitted_value,frozen_value,match,reason,source,changed_by,date
+SC-A-fast,P,26000,26000,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SC-A-fast,e1,32.0,0.0005,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SC-A-fast,e2,260.0,0.004,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SC-A-fast,eps2,0.008,0.005,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SC-A-fast,w,45,45.0,YES,OK,submitted_Table4,run_a0_a3.py,2025-09-21
+SC-A-fast,c,0.0009,0.00012,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SC-B-lowpower,P,11000,11000,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SC-B-lowpower,e1,20.0,0.0005,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SC-B-lowpower,e2,160.0,0.004,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SC-B-lowpower,eps2,0.014,0.002,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SC-B-lowpower,w,20,20.0,YES,OK,submitted_Table4,run_a0_a3.py,2025-09-21
+SC-B-lowpower,c,0.0006,6e-05,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+TI-C-precise,P,6000,6000,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+TI-C-precise,e1,0.15,0.15,YES,OK,submitted_Table4,run_a0_a3.py,2025-09-21
+TI-C-precise,e2,1.2,2.5,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+TI-C-precise,eps2,0.001,0.001,YES,OK,submitted_Table4,run_a0_a3.py,2025-09-21
+TI-C-precise,w,90,90.0,YES,OK,submitted_Table4,run_a0_a3.py,2025-09-21
+TI-C-precise,c,0.0015,0.0003,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SIM-fallback,P,350,350,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SIM-fallback,e1,0.02,1e-06,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SIM-fallback,e2,0.08,1e-06,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21
+SIM-fallback,eps2,0.0,0.0,YES,OK,submitted_Table4,run_a0_a3.py,2025-09-21
+SIM-fallback,w,2,2.0,YES,OK,submitted_Table4,run_a0_a3.py,2025-09-21
+SIM-fallback,c,2e-05,0.0,NO,DIFFERS_from_submitted_Table4,"run_a0_a3.py (defines, not reads)",run_a0_a3.py,2025-09-21

@@ -1,0 +1,5 @@
+backend,mean_idle_share_pct,min_idle_share_pct,max_idle_share_pct
+SC-A-fast,94.52,89.47,97.7
+SC-B-lowpower,94.98,90.33,97.9
+TI-C-precise,100.0,100.0,100.0
+SIM-fallback,91.13,89.2,93.46

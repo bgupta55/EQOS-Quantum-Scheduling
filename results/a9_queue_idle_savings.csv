@@ -1,0 +1,17 @@
+scenario,accounting,policy,mean_savings_pct,n
+hw-only,attributed,fidelity_first,78.93599,3143
+hw-only,attributed,cost_first,4.54039,3143
+hw-only,attributed,time_first,1.01528,3143
+hw-only,attributed,round_robin,33.40046,3143
+hw-only,queue_idle,fidelity_first,39.86857,3143
+hw-only,queue_idle,cost_first,7.0214,3143
+hw-only,queue_idle,time_first,6.59684,3143
+hw-only,queue_idle,round_robin,35.35868,3143
+hw+sim,attributed,fidelity_first,0.0,3300
+hw+sim,attributed,cost_first,0.0,3300
+hw+sim,attributed,time_first,0.0,3300
+hw+sim,attributed,round_robin,63.35572,3300
+hw+sim,queue_idle,fidelity_first,0.0,3300
+hw+sim,queue_idle,cost_first,0.0,3300
+hw+sim,queue_idle,time_first,0.0,3300
+hw+sim,queue_idle,round_robin,63.2651,3300

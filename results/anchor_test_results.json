@@ -1,0 +1,9 @@
+{
+  "SC-A_mean_active_power_W": 1534.4949,
+  "SC-A_active_power_in_1k_2kW": true,
+  "property1_violations": 0,
+  "property1_checked": 7735,
+  "property1_pass": true,
+  "SC-A_pick_pct_tau085": 17.9,
+  "SC-A_pick_count_tau085": 179
+}

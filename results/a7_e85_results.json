@@ -1,0 +1,29 @@
+{
+  "family_means_pct": {
+    "QFT": -0.63473,
+    "Grover": 0.97544,
+    "VQE": -0.13437,
+    "QAOA-wide": -0.19766,
+    "QAOA-deep": -0.37183,
+    "BV": -0.05218,
+    "DJ": -0.55442,
+    "GHZ": 0.07016,
+    "Rep": 1.00281,
+    "QFT-16q": 3.6153,
+    "GHZ-20q": -1.69985
+  },
+  "pooled_mean_pct": -0.0834,
+  "pooled_sd_pct": 20.1014,
+  "pooled_median_abs_pct": 13.6989,
+  "n_families": 11,
+  "n_negative": 7,
+  "n_positive": 4,
+  "W_plus": 30,
+  "p_twosided": 0.831055,
+  "rank_biserial": 0.0909,
+  "bootstrap_CI_95": [
+    -0.4864,
+    1.0283
+  ],
+  "note": "LOFO computed on frozen model with submitted params; 20% noise"
+}

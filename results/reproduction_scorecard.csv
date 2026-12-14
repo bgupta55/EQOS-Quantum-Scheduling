@@ -1,0 +1,9 @@
+item,submitted,rerun,within_submitted_CI,note
+hw_only_feasible,3176,3143,N/A,rerun uses SUBMITTED params; count difference explains itself
+hw_plus_sim_feasible,3300,3300,N/A,
+Table6_fidelity_first_savings_pct,35.39,78.936,check_manually,hw-only; Config A; submitted params
+Table6_cost_first_savings_pct,0.0,4.5404,check_manually,hw-only; Config A; submitted params
+Table6_time_first_savings_pct,0.0,1.0153,check_manually,hw-only; Config A; submitted params
+Table6_balanced_savings_pct,6.02,4.5404,check_manually,hw-only; Config A; submitted params
+Table6_round_robin_savings_pct,83.94,33.4005,check_manually,hw-only; Config A; submitted params
+SC-A_mean_active_power_W,1526,1534.49,YES,1000-2000 W range from §6.1

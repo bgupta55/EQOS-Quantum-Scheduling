@@ -1,0 +1,212 @@
+{
+  "backends": {
+    "SC-A-fast": {
+      "name": "SC-A-fast",
+      "P": 26000.0,
+      "t1": 0.013,
+      "t2": 0.060,
+      "tr": 0.35,
+      "e1": 32.0,
+      "e2": 260.0,
+      "er": 16.0,
+      "eps1": 5e-05,
+      "eps2": 0.008,
+      "epsr": 0.005,
+      "w": 45.0,
+      "c": 0.0009,
+      "provenance": "anchored-idle+active-4-sources",
+      "config": "A",
+      "synthetic": false
+    },
+    "SC-B-lowpower": {
+      "name": "SC-B-lowpower",
+      "P": 11000.0,
+      "t1": 0.021,
+      "t2": 0.096,
+      "tr": 0.56,
+      "e1": 20.0,
+      "e2": 160.0,
+      "er": 10.0,
+      "eps1": 5e-05,
+      "eps2": 0.014,
+      "epsr": 0.007,
+      "w": 20.0,
+      "c": 0.0006,
+      "provenance": "illustrative-scaled-from-SC-A",
+      "config": "A",
+      "synthetic": false
+    },
+    "TI-C-precise": {
+      "name": "TI-C-precise",
+      "P": 6000.0,
+      "t1": 15.0,
+      "t2": 120.0,
+      "tr": 200.0,
+      "e1": 0.15,
+      "e2": 1.2,
+      "er": 0.5,
+      "eps1": 5e-05,
+      "eps2": 0.001,
+      "epsr": 0.003,
+      "w": 90.0,
+      "c": 0.0015,
+      "provenance": "idle-order-of-magnitude-cross-check-Knitter",
+      "config": "A",
+      "synthetic": false
+    },
+    "SIM-fallback": {
+      "name": "SIM-fallback",
+      "P": 350.0,
+      "t1": 0.001,
+      "t2": 0.001,
+      "tr": 0.001,
+      "e1": 0.02,
+      "e2": 0.08,
+      "er": 0.01,
+      "eps1": 0.0,
+      "eps2": 0.0,
+      "epsr": 0.0,
+      "w": 2.0,
+      "c": 2e-05,
+      "provenance": "illustrative",
+      "config": "A",
+      "synthetic": false
+    },
+    "SC-D-ecocost": {
+      "name": "SC-D-ecocost",
+      "P": 23500.0,
+      "t1": 0.03,
+      "t2": 0.12,
+      "tr": 0.6,
+      "e1": 24.0,
+      "e2": 195.0,
+      "er": 12.0,
+      "eps1": 5e-05,
+      "eps2": 0.009,
+      "epsr": 0.006,
+      "w": 35.0,
+      "c": 1.5e-05,
+      "provenance": "synthetic",
+      "config": "A+B",
+      "synthetic": true
+    },
+    "SC-E-fastwait": {
+      "name": "SC-E-fastwait",
+      "P": 24000.0,
+      "t1": 0.02,
+      "t2": 0.08,
+      "tr": 0.4,
+      "e1": 28.0,
+      "e2": 220.0,
+      "er": 14.0,
+      "eps1": 5e-05,
+      "eps2": 0.0095,
+      "epsr": 0.007,
+      "w": 8.0,
+      "c": 0.00015,
+      "provenance": "synthetic",
+      "config": "A+B",
+      "synthetic": true
+    }
+  },
+  "circuits": {
+    "QFT": {
+      "name": "QFT",
+      "n_qubits": 5,
+      "g1": 47,
+      "g2": 26,
+      "m": 5,
+      "kind": "deterministic"
+    },
+    "Grover": {
+      "name": "Grover",
+      "n_qubits": 5,
+      "g1": 186,
+      "g2": 72,
+      "m": 4,
+      "kind": "deterministic"
+    },
+    "VQE": {
+      "name": "VQE",
+      "n_qubits": 4,
+      "g1": 48,
+      "g2": 6,
+      "m": 4,
+      "kind": "estimator"
+    },
+    "QAOA-wide": {
+      "name": "QAOA-wide",
+      "n_qubits": 6,
+      "g1": 55,
+      "g2": 14,
+      "m": 6,
+      "kind": "estimator"
+    },
+    "QAOA-deep": {
+      "name": "QAOA-deep",
+      "n_qubits": 4,
+      "g1": 66,
+      "g2": 18,
+      "m": 4,
+      "kind": "estimator"
+    },
+    "BV": {
+      "name": "BV",
+      "n_qubits": 6,
+      "g1": 21,
+      "g2": 3,
+      "m": 5,
+      "kind": "deterministic"
+    },
+    "DJ": {
+      "name": "DJ",
+      "n_qubits": 5,
+      "g1": 27,
+      "g2": 4,
+      "m": 4,
+      "kind": "deterministic"
+    },
+    "GHZ": {
+      "name": "GHZ",
+      "n_qubits": 6,
+      "g1": 3,
+      "g2": 5,
+      "m": 6,
+      "kind": "deterministic"
+    },
+    "Rep": {
+      "name": "Rep",
+      "n_qubits": 5,
+      "g1": 4,
+      "g2": 6,
+      "m": 5,
+      "kind": "deterministic"
+    },
+    "QFT-16q": {
+      "name": "QFT-16q",
+      "n_qubits": 16,
+      "g1": 421,
+      "g2": 264,
+      "m": 16,
+      "kind": "deterministic"
+    },
+    "GHZ-20q": {
+      "name": "GHZ-20q",
+      "n_qubits": 20,
+      "g1": 3,
+      "g2": 19,
+      "m": 20,
+      "kind": "deterministic"
+    }
+  },
+  "study_design": {
+    "master_seed": 20260711,
+    "noise_seed": 20260902,
+    "bootstrap_seed": 13,
+    "tau_values": [0.5, 0.7, 0.85],
+    "shots_S": [256, 512, 1024],
+    "n_jitter_per_family": 100,
+    "alpha_family": 0.00625,
+    "alpha_85": 0.05
+  }
+}
