@@ -1,0 +1,21 @@
+{
+ "N": 3143,
+ "attributed": {
+  "fidelity_first": 78.93598662989123,
+  "cost_first": 4.540385158844967,
+  "time_first": 1.0152792843716936,
+  "round_robin": 33.40046011066101
+ },
+ "queue_idle_EQOS_reoptimised": {
+  "fidelity_first": 39.86856874480454,
+  "cost_first": 7.021396493366702,
+  "time_first": 6.596844404268398,
+  "round_robin": 35.358675211638875
+ },
+ "queue_idle_EQOS_fixed_attributed_choice": {
+  "fidelity_first": 19.772388763021375,
+  "cost_first": -5.116535457989636,
+  "time_first": -15.109975339531642,
+  "round_robin": 17.719557068394398
+ }
+}

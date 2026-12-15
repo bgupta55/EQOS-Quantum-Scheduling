@@ -1,0 +1,50 @@
+{
+  "B_rows_in_csv": 7735,
+  "B_family_row_counts": {
+    "QFT": 600,
+    "Grover": 375,
+    "VQE": 900,
+    "QAOA-wide": 794,
+    "QAOA-deep": 723,
+    "BV": 900,
+    "DJ": 900,
+    "GHZ": 900,
+    "Rep": 900,
+    "QFT-16q": 143,
+    "GHZ-20q": 600
+  },
+  "B_family_means_pct": {
+    "QFT": -0.6347324499999999,
+    "Grover": 0.9754419466666671,
+    "VQE": -0.13436945555555546,
+    "QAOA-wide": -0.19766185138539036,
+    "QAOA-deep": -0.37182532503457827,
+    "BV": -0.0521796333333333,
+    "DJ": -0.5544217555555555,
+    "GHZ": 0.07016343333333346,
+    "Rep": 1.0028138666666668,
+    "QFT-16q": 3.6152982517482513,
+    "GHZ-20q": -1.6998531833333335
+  },
+  "B_mean_of_family_means": 0.18351580401974293,
+  "B_sd_of_family_means": 1.358669945238644,
+  "B_sd_over_sqrt11_of_family_means": 0.4096544020263,
+  "B_pooled_row_mean": -0.08337949709114412,
+  "B_pooled_row_sd": 20.101440760815493,
+  "B_pooled_row_median_abs": 13.69886,
+  "B_pooled_row_SD_over_sqrt_n": 0.22855831590636,
+  "B_reported_bootstrap_CI": [
+    -0.4864,
+    1.0283
+  ],
+  "B_reported_CI_halfwidth": 0.75735,
+  "B_n_negative_families": 7,
+  "B_any_negative_values_in_raw_vector": true,
+  "B_share_negative_rows": 0.49993535875888817,
+  "B_rows_no_filter(3300x3)": 9900,
+  "B_rows_fidelity_filter": 7807,
+  "B_rows_fidelity_and_precision_filter": 7735,
+  "B_replay_matches_csv": true,
+  "B_theory_median_abs_of_N(0,0.2)_pct": 13.489795003921634,
+  "B_old_learned_predictor_results_exists": true
+}

@@ -1,0 +1,78 @@
+===== hw_only_3QPU 3143 {'mean_n_candidates': 2.461024498886414, 'mean_n_pareto_front': 1.080814508431435, 'share_instances_front_size_1': 91.91854915685651, 'share_instances_all_candidates_pareto': 25.294304804327076}
+EQOS                 E 6409.67 cost 0.3374 tf 38.50 ts 39.56 margin 0.174 | sav 0.000 [0.000,0.000] fam | dE 0.00% dC 0.00% dT 0.00% | =EQOS 100.0% pareto 100.0
+Fidelity-first       E 11513.01 cost 0.5028 tf 90.01 ts 91.92 margin 0.274 | sav 78.936 [53.975,93.171] fam | dE 19286.88% dC 85.71% dT 237.59% | =EQOS 20.7% pareto None
+Cost-first           E 6991.01 cost 0.3289 tf 40.56 ts 41.72 margin 0.181 | sav 4.540 [0.000,10.276] fam | dE 517.28% dC -0.95% dT 4.58% | =EQOS 95.4% pareto 100.0
+Time-first           E 6410.09 cost 0.3427 tf 37.62 ts 38.68 margin 0.172 | sav 1.015 [0.000,2.284] fam | dE 1.62% dC 1.55% dT -1.94% | =EQOS 96.5% pareto 100.0
+Balanced             E 6991.01 cost 0.3289 tf 40.56 ts 41.72 margin 0.181 | sav 4.540 [0.000,10.276] fam | dE 517.28% dC -0.95% dT 4.58% | =EQOS 95.4% pareto 100.0
+MinQueueWait         E 6410.09 cost 0.3427 tf 37.62 ts 38.68 margin 0.172 | sav 1.015 [0.000,2.284] fam | dE 1.62% dC 1.55% dT -1.94% | =EQOS 96.5% pareto 100.0
+RoundRobin-Feasible  E 7965.90 cost 0.4248 tf 60.14 ts 61.46 margin 0.219 | sav 33.400 [21.910,40.846] fam | dE 6134.07% dC 41.69% dT 98.53% | =EQOS 49.3% pareto 52.338530066815146
+WS-E(1/3,1/3,1/3)    E 6409.67 cost 0.3374 tf 38.50 ts 39.56 margin 0.174 | sav 0.000 [0.000,0.000] fam | dE 0.00% dC 0.00% dT 0.00% | =EQOS 100.0% pareto 100.0
+EDP                  E 6410.01 cost 0.3416 tf 37.69 ts 38.75 margin 0.172 | sav 0.835 [0.000,2.016] fam | dE 1.13% dC 1.07% dT -1.79% | =EQOS 96.8% pareto 100.0
+Min-Power            E 11513.01 cost 0.5028 tf 90.01 ts 91.92 margin 0.274 | sav 78.936 [53.975,93.171] fam | dE 19286.88% dC 85.71% dT 237.59% | =EQOS 20.7% pareto 25.294304804327076
+===== configB_5QPU 3143 {'mean_n_candidates': 3.9443207126948776, 'mean_n_pareto_front': 2.517021953547566, 'share_instances_front_size_1': 21.221762647152403, 'share_instances_all_candidates_pareto': 24.085268851415844}
+EQOS                 E 6409.67 cost 0.3374 tf 38.50 ts 39.56 margin 0.174 | sav 0.000 [0.000,0.000] fam | dE 0.00% dC 0.00% dT 0.00% | =EQOS 100.0% pareto 100.0
+Fidelity-first       E 11513.01 cost 0.5028 tf 90.01 ts 91.92 margin 0.274 | sav 78.936 [53.975,93.171] fam | dE 19286.88% dC 85.71% dT 237.59% | =EQOS 20.7% pareto None
+Cost-first           E 6891.79 cost 0.1273 tf 48.30 ts 49.44 margin 0.203 | sav 45.877 [31.402,54.037] fam | dE 488.44% dC -74.31% dT 48.17% | =EQOS 21.2% pareto 100.0
+Time-first           E 6428.52 cost 0.1786 tf 27.09 ts 28.16 margin 0.190 | sav 29.749 [20.634,34.849] fam | dE 57.18% dC -56.78% dT -46.44% | =EQOS 24.6% pareto 100.0
+Balanced             E 6879.16 cost 0.1695 tf 29.08 ts 30.21 margin 0.196 | sav 32.555 [23.017,37.746] fam | dE 438.71% dC -58.63% dT -42.04% | =EQOS 21.2% pareto 100.0
+MinQueueWait         E 6428.52 cost 0.1786 tf 27.09 ts 28.16 margin 0.190 | sav 29.749 [20.634,34.849] fam | dE 57.18% dC -56.78% dT -46.44% | =EQOS 24.6% pareto 100.0
+RoundRobin-Feasible  E 7644.02 cost 0.3145 tf 51.88 ts 53.15 margin 0.211 | sav 35.733 [24.053,42.586] fam | dE 4070.80% dC -2.51% dT 63.81% | =EQOS 39.4% pareto 70.95132039452751
+WS-E(1/3,1/3,1/3)    E 6426.41 cost 0.1761 tf 27.56 ts 28.62 margin 0.191 | sav 29.213 [20.024,34.395] fam | dE 53.07% dC -57.88% dT -45.41% | =EQOS 24.6% pareto 100.0
+EDP                  E 6424.56 cost 0.1885 tf 27.34 ts 28.40 margin 0.191 | sav 28.127 [18.443,33.864] fam | dE 50.66% dC -54.39% dT -45.89% | =EQOS 27.1% pareto 100.0
+Min-Power            E 11513.01 cost 0.5028 tf 90.01 ts 91.92 margin 0.274 | sav 78.936 [53.975,93.171] fam | dE 19286.88% dC 85.71% dT 237.59% | =EQOS 20.7% pareto 24.085268851415844
+{
+"hw": {
+"share_Balanced==Cost-first": 100.0,
+"share_Time-first==MinQueueWait": 100.0,
+"share_Cost-first==Time-first": 91.91854915685651,
+"share_Balanced==Time-first": 91.91854915685651,
+"share_Cost-first==EQOS": 95.4183900731785,
+"share_Time-first==EQOS": 96.50015908367801,
+"balanced_vs_cost_first_pairs_when_differ": {},
+"n_candidates_distribution": {
+"3": 2100,
+"2": 392,
+"1": 651
+}
+},
+"configB": {
+"share_Balanced==Cost-first": 28.794145720649063,
+"share_Time-first==MinQueueWait": 100.0,
+"share_Cost-first==Time-first": 23.70346802418072,
+"share_Balanced==Time-first": 94.90932230353167,
+"share_Cost-first==EQOS": 21.221762647152403,
+"share_Time-first==EQOS": 24.59433662106268,
+"balanced_vs_cost_first_pairs_when_differ": {
+"SC-D-ecocost->SC-E-fastwait": 2238
+},
+"n_candidates_distribution": {
+"5": 2100,
+"4": 192,
+"1": 651,
+"3": 78,
+"2": 122
+}
+},
+"hw_backend_orderings": {
+"cost_per_shot": {
+"SC-A-fast": 0.0009,
+"SC-B-lowpower": 0.0006,
+"TI-C-precise": 0.0015
+},
+"queue_wait_s": {
+"SC-A-fast": 45.0,
+"SC-B-lowpower": 20.0,
+"TI-C-precise": 90.0
+},
+"idle_power_W": {
+"SC-A-fast": 26000,
+"SC-B-lowpower": 11000,
+"TI-C-precise": 6000
+},
+"note": "SC-B has the lowest cost/shot, the lowest wait AND the lowest idle power of the three QPUs -> min cost = min wait = min energy for most circuits"
+}
+}
+07b_balanced_sweep_hw_rawF {'min': 0.0, 'p25': 1.0152792843716936, 'median': 4.540385158844967, 'p75': 4.540385158844967, 'max': 78.93598662989123}
+07b_balanced_sweep_hw_minmaxF {'min': 0.0, 'p25': 1.0152792843716936, 'median': 4.540385158844967, 'p75': 33.889658433237415, 'max': 78.93598662989123}
+07b_balanced_sweep_configB_rawF {'min': 29.21257412202681, 'p25': 29.748763248684103, 'median': 32.440981577436226, 'p75': 45.79430567170529, 'max': 78.93598662989123}
+{'min': 0.0, 'median': 0.9669766032667372, 'max': 4.324372895227191} {'min': 0.0, 'median': 28.333443300186104, 'max': 43.69429568002159}

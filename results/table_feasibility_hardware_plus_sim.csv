@@ -1,8 +1,0 @@
-policy,feasibility_rate,n
-Cost-Greedy,1.0,3300
-EQOS,1.0,3300
-Fidelity-Greedy,1.0,3300
-Predictive-EQOS,1.0,3300
-Round-Robin,0.7781818181818182,3300
-Time-Greedy,1.0,3300
-Weighted-MultiObj,1.0,3300

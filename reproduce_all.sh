@@ -1,37 +1,28 @@
 #!/usr/bin/env bash
-# ==============================================================================
-# reproduce_all.sh — Complete automated reproduction pipeline for EQOS
-# ==============================================================================
+# reproduce_all.sh - fast reproduction path for the EQOS results (about one minute).
+#
+# 1. Frozen pipeline (3,300 instances, 11 policies): writes to results/frozen_pipeline_rerun/ (git-ignored)
+# 2. Summary tables (decision latency, savings against baselines, noise sweep) and the energy-model validation from the stored result files
+# 3. Test suite (validation checks, stored-result checks)
+# 4. Figure scripts (write to figures/regenerated/, git-ignored)
+#
+# The slow or Qiskit/Aer-dependent experiments in experiments/ are NOT run here; see REPRODUCE.md.
 set -euo pipefail
 cd "$(dirname "$0")"
+PY="${PYTHON:-python3}"
 
-echo "========================================================================"
-echo " EQOS: Energy-Aware Quantum Orchestration and Scheduling Reproduction"
-echo "========================================================================"
+echo "[1/4] Frozen pipeline"
+"$PY" src/run_all_experiments.py
 
-echo ""
-echo "[Step 1/5] Running 11-point mathematical and physical validation suite..."
-python3 tests/test_validate.py
+echo "[2/4] Summary tables and energy-model validation"
+"$PY" src/build_summary_tables.py
 
-echo ""
-echo "[Step 2/5] Running core experimental evaluation (Layer 1, Layer 2, Layer 3)..."
-python3 src/run_experiments.py
+echo "[3/4] Tests"
+"$PY" -m pytest -q tests
 
-echo ""
-echo "[Step 3/5] Computing statistical significance tests & summary tables..."
-python3 src/stats_analysis.py
+echo "[4/4] Figures"
+for f in model_validation noise_sweep closed_form_flip_probability green_boundary_and_scalability backend_choice_heatmap; do
+  (cd figure_scripts && "$PY" "$f.py")
+done
 
-echo ""
-echo "[Step 4/5] Cross-validating energy model against empirical literature..."
-python3 src/validate_energy_model.py
-
-echo ""
-echo "[Step 5/5] Generating publication figures (PDF + PNG)..."
-python3 src/make_figures.py
-python3 src/make_revision_figures.py
-
-echo ""
-echo "========================================================================"
-echo " [SUCCESS] Full EQOS reproduction completed."
-echo " Output files are saved in results/ and figures/."
-echo "========================================================================"
+echo "Done. Regenerated files: results/frozen_pipeline_rerun/, results/tables/, figures/regenerated/"

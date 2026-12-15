@@ -1,0 +1,498 @@
+{
+  "experiment": "EQOS IBM Quantum Hardware Validation, run 2 (ibm_kingston)",
+  "purpose": "independent validation of the SC-A-fast and SC-B-lowpower fidelity models",
+  "project": "EQOS",
+  "timestamp": "2026-09-21T05:23:18Z",
+  "platform": "IBM Quantum (qiskit-ibm-runtime, ibm_cloud channel)",
+  "api_target": "real hardware \u2014 ibm_kingston",
+  "shots_per_job": 1024,
+  "total_jobs": 10,
+  "jobs_completed": 10,
+  "total_elapsed_s": 132.9,
+  "backend_characterisation": {
+    "backend_name": "ibm_kingston",
+    "num_qubits": 156,
+    "processor_family": "Heron",
+    "basis_gates": [
+      "cz",
+      "id",
+      "rz",
+      "sx",
+      "x",
+      "xslow"
+    ],
+    "mean_1q_error": 0.019795,
+    "mean_2q_error": 0.028673,
+    "mean_1q_fidelity": 0.980205,
+    "mean_2q_fidelity": 0.971327,
+    "mean_readout_error": 0.009717,
+    "mean_spam_fidelity": 0.990283,
+    "mean_T1_us": 253.0,
+    "mean_T2_us": 200.0,
+    "mean_1q_gate_time_ns": 32000000000.0,
+    "mean_2q_gate_time_ns": 68431818181.8,
+    "characterisation_date": "2026-09-21 10:37:30+05:30"
+  },
+  "circuits": {
+    "GHZ-3q": {
+      "status": "completed",
+      "job_id": "daobtgv8gn2s739nlrgg",
+      "shots": 1024,
+      "turnaround_s": 12.07,
+      "transpiled_depth": 9,
+      "transpiled_n_1q": 15,
+      "transpiled_n_2q": 2,
+      "measured_fidelity": 0.9688,
+      "fidelity_method": "P(000) + P(111)",
+      "top5_outcomes": {
+        "000": 0.4902,
+        "111": 0.4785,
+        "100": 0.0107,
+        "011": 0.0068,
+        "010": 0.0068
+      },
+      "raw_top5_counts": {
+        "000": 502,
+        "111": 490,
+        "100": 11,
+        "011": 7,
+        "010": 7
+      }
+    },
+    "GHZ-5q": {
+      "status": "completed",
+      "job_id": "daobtjo2fm4c73f580cg",
+      "shots": 1024,
+      "turnaround_s": 46.97,
+      "transpiled_depth": 20,
+      "transpiled_n_1q": 27,
+      "transpiled_n_2q": 4,
+      "measured_fidelity": 0.7227,
+      "fidelity_method": "P(00000) + P(11111)",
+      "top5_outcomes": {
+        "11111": 0.4424,
+        "00000": 0.2803,
+        "00001": 0.1201,
+        "11110": 0.0557,
+        "00010": 0.0508
+      },
+      "raw_top5_counts": {
+        "11111": 453,
+        "00000": 287,
+        "00001": 123,
+        "11110": 57,
+        "00010": 52
+      }
+    },
+    "GHZ-7q": {
+      "status": "completed",
+      "job_id": "daobtvn8gn2s739nlsa0",
+      "shots": 1024,
+      "turnaround_s": 7.88,
+      "transpiled_depth": 28,
+      "transpiled_n_1q": 39,
+      "transpiled_n_2q": 6,
+      "measured_fidelity": 0.7012,
+      "fidelity_method": "P(0000000) + P(1111111)",
+      "top5_outcomes": {
+        "1111111": 0.4258,
+        "0000000": 0.2754,
+        "0000001": 0.1182,
+        "1111110": 0.0625,
+        "0000010": 0.0469
+      },
+      "raw_top5_counts": {
+        "1111111": 436,
+        "0000000": 282,
+        "0000001": 121,
+        "1111110": 64,
+        "0000010": 48
+      }
+    },
+    "BV-4q": {
+      "status": "completed",
+      "job_id": "daobu1lr85ps73ff2ot0",
+      "shots": 1024,
+      "turnaround_s": 7.88,
+      "transpiled_depth": 9,
+      "transpiled_n_1q": 16,
+      "transpiled_n_2q": 2,
+      "measured_fidelity": 0.9619,
+      "fidelity_method": "bits [4:2] == '101' (secret bitstring, any ancilla value)",
+      "top5_outcomes": {
+        "10101": 0.4844,
+        "00101": 0.4766,
+        "00100": 0.0176,
+        "10100": 0.0078,
+        "00001": 0.0068
+      },
+      "raw_top5_counts": {
+        "10101": 496,
+        "00101": 488,
+        "00100": 18,
+        "10100": 8,
+        "00001": 7
+      }
+    },
+    "DJ-3q": {
+      "status": "completed",
+      "job_id": "daobu3dr85ps73ff2ovg",
+      "shots": 1024,
+      "turnaround_s": 8.83,
+      "transpiled_depth": 9,
+      "transpiled_n_1q": 16,
+      "transpiled_n_2q": 2,
+      "measured_fidelity": 0.999,
+      "fidelity_method": "1 - P(0000): balanced oracle classified correctly",
+      "top5_outcomes": {
+        "0011": 0.502,
+        "1011": 0.4502,
+        "1010": 0.0186,
+        "0010": 0.0127,
+        "0001": 0.0098
+      },
+      "raw_top5_counts": {
+        "0011": 514,
+        "1011": 461,
+        "1010": 19,
+        "0010": 13,
+        "0001": 10
+      }
+    },
+    "RepCode-3q": {
+      "status": "completed",
+      "job_id": "daobu5gpqrnc7399pir0",
+      "shots": 1024,
+      "turnaround_s": 8.99,
+      "transpiled_depth": 9,
+      "transpiled_n_1q": 12,
+      "transpiled_n_2q": 2,
+      "measured_fidelity": 0.9824,
+      "fidelity_method": "P(000): encoded |0> state preserved",
+      "top5_outcomes": {
+        "000": 0.9824,
+        "100": 0.0107,
+        "010": 0.0068
+      },
+      "raw_top5_counts": {
+        "000": 1006,
+        "100": 11,
+        "010": 7
+      }
+    },
+    "QAOA-3q": {
+      "status": "completed",
+      "job_id": "daobu7o2fm4c73f58180",
+      "shots": 1024,
+      "turnaround_s": 8.05,
+      "transpiled_depth": 26,
+      "transpiled_n_1q": 29,
+      "transpiled_n_2q": 4,
+      "measured_fidelity": 0.3291,
+      "fidelity_method": "Max-outcome probability (dominant bitstring in QAOA output)",
+      "top5_outcomes": {
+        "111": 0.3291,
+        "000": 0.167,
+        "001": 0.1348,
+        "011": 0.1064,
+        "110": 0.0996
+      },
+      "raw_top5_counts": {
+        "111": 337,
+        "000": 171,
+        "001": 138,
+        "011": 109,
+        "110": 102
+      }
+    },
+    "VQE-3q": {
+      "status": "completed",
+      "job_id": "daobua02fm4c73f581a0",
+      "shots": 1024,
+      "turnaround_s": 9.36,
+      "transpiled_depth": 14,
+      "transpiled_n_1q": 24,
+      "transpiled_n_2q": 2,
+      "measured_fidelity": 0.3398,
+      "fidelity_method": "Max-outcome probability (dominant bitstring in VQE output)",
+      "top5_outcomes": {
+        "111": 0.3398,
+        "110": 0.1885,
+        "000": 0.1396,
+        "100": 0.1025,
+        "001": 0.0723
+      },
+      "raw_top5_counts": {
+        "111": 348,
+        "110": 193,
+        "000": 143,
+        "100": 105,
+        "001": 74
+      }
+    },
+    "QFT-3q": {
+      "status": "completed",
+      "job_id": "daobucf8gn2s739nlso0",
+      "shots": 1024,
+      "turnaround_s": 13.45,
+      "transpiled_depth": 41,
+      "transpiled_n_1q": 48,
+      "transpiled_n_2q": 12,
+      "measured_fidelity": 0.8672,
+      "fidelity_method": "1 - P(000): QFT of |000> \u2192 uniform output (non-zero states)",
+      "top5_outcomes": {
+        "110": 0.1436,
+        "010": 0.1396,
+        "000": 0.1328,
+        "001": 0.127,
+        "011": 0.1211
+      },
+      "raw_top5_counts": {
+        "110": 147,
+        "010": 143,
+        "000": 136,
+        "001": 130,
+        "011": 124
+      }
+    },
+    "Grover-2q": {
+      "status": "completed",
+      "job_id": "daobufgpqrnc7399pj70",
+      "shots": 1024,
+      "turnaround_s": 9.42,
+      "transpiled_depth": 12,
+      "transpiled_n_1q": 18,
+      "transpiled_n_2q": 3,
+      "measured_fidelity": 0.7568,
+      "fidelity_method": "P(11): Grover target state",
+      "top5_outcomes": {
+        "11": 0.7568,
+        "10": 0.125,
+        "01": 0.1045,
+        "00": 0.0137
+      },
+      "raw_top5_counts": {
+        "11": 775,
+        "10": 128,
+        "01": 107,
+        "00": 14
+      }
+    }
+  },
+  "eq4_model_comparison": {
+    "GHZ-3q": {
+      "n_1q_logical": 1,
+      "n_2q_logical": 2,
+      "n_meas": 3,
+      "pred_SC-A-fast": 0.9752,
+      "pred_SC-B-lowpower": 0.9751,
+      "pred_TI-C-precise": 0.989,
+      "pred_using_hw_chars": 0.8981,
+      "measured_fidelity": 0.9688,
+      "error_hw_chars_pp": -7.07,
+      "error_SCA_pp": 0.64,
+      "error_SCB_pp": 0.63,
+      "conservative_hw": true,
+      "conservative_SCA": false,
+      "conservative_SCB": false,
+      "energy_comparison": {
+        "SC-A-fast_energy_j": 91.8528,
+        "SC-B-lowpower_energy_j": 42.5779,
+        "TI-C-precise_energy_j": 5253.13
+      }
+    },
+    "GHZ-5q": {
+      "n_1q_logical": 1,
+      "n_2q_logical": 4,
+      "n_meas": 5,
+      "pred_SC-A-fast": 0.9558,
+      "pred_SC-B-lowpower": 0.9577,
+      "pred_TI-C-precise": 0.9811,
+      "pred_using_hw_chars": 0.831,
+      "measured_fidelity": 0.7227,
+      "error_hw_chars_pp": 10.83,
+      "error_SCA_pp": 23.31,
+      "error_SCB_pp": 23.5,
+      "conservative_hw": false,
+      "conservative_SCA": false,
+      "conservative_SCB": false,
+      "energy_comparison": {
+        "SC-A-fast_energy_j": 155.7504,
+        "SC-B-lowpower_energy_j": 72.9907,
+        "TI-C-precise_energy_j": 9185.29
+      }
+    },
+    "GHZ-7q": {
+      "n_1q_logical": 1,
+      "n_2q_logical": 6,
+      "n_meas": 7,
+      "pred_SC-A-fast": 0.9368,
+      "pred_SC-B-lowpower": 0.9406,
+      "pred_TI-C-precise": 0.9733,
+      "pred_using_hw_chars": 0.7688,
+      "measured_fidelity": 0.7012,
+      "error_hw_chars_pp": 6.76,
+      "error_SCA_pp": 23.56,
+      "error_SCB_pp": 23.94,
+      "conservative_hw": false,
+      "conservative_SCA": false,
+      "conservative_SCB": false,
+      "energy_comparison": {
+        "SC-A-fast_energy_j": 219.648,
+        "SC-B-lowpower_energy_j": 103.4036,
+        "TI-C-precise_energy_j": 13117.46
+      }
+    },
+    "BV-4q": {
+      "n_1q_logical": 7,
+      "n_2q_logical": 2,
+      "n_meas": 5,
+      "pred_SC-A-fast": 0.9648,
+      "pred_SC-B-lowpower": 0.961,
+      "pred_TI-C-precise": 0.9828,
+      "pred_using_hw_chars": 0.7812,
+      "measured_fidelity": 0.9619,
+      "error_hw_chars_pp": -18.07,
+      "error_SCA_pp": 0.29,
+      "error_SCB_pp": -0.09,
+      "conservative_hw": true,
+      "conservative_SCA": false,
+      "conservative_SCB": true,
+      "energy_comparison": {
+        "SC-A-fast_energy_j": 153.088,
+        "SC-B-lowpower_energy_j": 70.5127,
+        "TI-C-precise_energy_j": 8263.69
+      }
+    },
+    "DJ-3q": {
+      "n_1q_logical": 6,
+      "n_2q_logical": 2,
+      "n_meas": 4,
+      "pred_SC-A-fast": 0.9698,
+      "pred_SC-B-lowpower": 0.9678,
+      "pred_TI-C-precise": 0.9858,
+      "pred_using_hw_chars": 0.8048,
+      "measured_fidelity": 0.999,
+      "error_hw_chars_pp": -19.42,
+      "error_SCA_pp": -2.92,
+      "error_SCB_pp": -3.12,
+      "conservative_hw": true,
+      "conservative_SCA": true,
+      "conservative_SCB": true,
+      "energy_comparison": {
+        "SC-A-fast_energy_j": 125.1328,
+        "SC-B-lowpower_energy_j": 58.3475,
+        "TI-C-precise_energy_j": 6942.73
+      }
+    },
+    "RepCode-3q": {
+      "n_1q_logical": 0,
+      "n_2q_logical": 2,
+      "n_meas": 3,
+      "pred_SC-A-fast": 0.9752,
+      "pred_SC-B-lowpower": 0.9752,
+      "pred_TI-C-precise": 0.989,
+      "pred_using_hw_chars": 0.9162,
+      "measured_fidelity": 0.9824,
+      "error_hw_chars_pp": -6.62,
+      "error_SCA_pp": -0.72,
+      "error_SCB_pp": -0.72,
+      "conservative_hw": true,
+      "conservative_SCA": true,
+      "conservative_SCB": true,
+      "energy_comparison": {
+        "SC-A-fast_energy_j": 90.5216,
+        "SC-B-lowpower_energy_j": 41.6768,
+        "TI-C-precise_energy_j": 5160.97
+      }
+    },
+    "QAOA-3q": {
+      "n_1q_logical": 7,
+      "n_2q_logical": 4,
+      "n_meas": 3,
+      "pred_SC-A-fast": 0.9648,
+      "pred_SC-B-lowpower": 0.9707,
+      "pred_TI-C-precise": 0.9867,
+      "pred_using_hw_chars": 0.7516,
+      "measured_fidelity": 0.3291,
+      "error_hw_chars_pp": 42.25,
+      "error_SCA_pp": 63.57,
+      "error_SCB_pp": 64.16,
+      "conservative_hw": false,
+      "conservative_SCA": false,
+      "conservative_SCB": false,
+      "energy_comparison": {
+        "SC-A-fast_energy_j": 110.4896,
+        "SC-B-lowpower_energy_j": 55.8695,
+        "TI-C-precise_energy_j": 7280.65
+      }
+    },
+    "VQE-3q": {
+      "n_1q_logical": 6,
+      "n_2q_logical": 2,
+      "n_meas": 3,
+      "pred_SC-A-fast": 0.9747,
+      "pred_SC-B-lowpower": 0.9746,
+      "pred_TI-C-precise": 0.9887,
+      "pred_using_hw_chars": 0.8127,
+      "measured_fidelity": 0.3398,
+      "error_hw_chars_pp": 47.29,
+      "error_SCA_pp": 63.49,
+      "error_SCB_pp": 63.48,
+      "conservative_hw": false,
+      "conservative_SCA": false,
+      "conservative_SCB": false,
+      "energy_comparison": {
+        "SC-A-fast_energy_j": 98.5088,
+        "SC-B-lowpower_energy_j": 47.0835,
+        "TI-C-precise_energy_j": 5713.93
+      }
+    },
+    "QFT-3q": {
+      "n_1q_logical": 3,
+      "n_2q_logical": 3,
+      "n_meas": 3,
+      "pred_SC-A-fast": 0.9701,
+      "pred_SC-B-lowpower": 0.973,
+      "pred_TI-C-precise": 0.9879,
+      "pred_using_hw_chars": 0.8382,
+      "measured_fidelity": 0.8672,
+      "error_hw_chars_pp": -2.9,
+      "error_SCA_pp": 10.29,
+      "error_SCB_pp": 10.58,
+      "conservative_hw": true,
+      "conservative_SCA": false,
+      "conservative_SCB": false,
+      "energy_comparison": {
+        "SC-A-fast_energy_j": 99.84,
+        "SC-B-lowpower_energy_j": 48.3226,
+        "TI-C-precise_energy_j": 6174.73
+      }
+    },
+    "Grover-2q": {
+      "n_1q_logical": 6,
+      "n_2q_logical": 3,
+      "n_meas": 2,
+      "pred_SC-A-fast": 0.9747,
+      "pred_SC-B-lowpower": 0.9796,
+      "pred_TI-C-precise": 0.9907,
+      "pred_using_hw_chars": 0.7971,
+      "measured_fidelity": 0.7568,
+      "error_hw_chars_pp": 4.03,
+      "error_SCA_pp": 21.79,
+      "error_SCB_pp": 22.28,
+      "conservative_hw": false,
+      "conservative_SCA": false,
+      "conservative_SCB": false,
+      "energy_comparison": {
+        "SC-A-fast_energy_j": 77.2096,
+        "SC-B-lowpower_energy_j": 39.7619,
+        "TI-C-precise_energy_j": 5222.41
+      }
+    }
+  },
+  "credentials_used": {
+    "channel": "ibm_cloud",
+    "crn": "<removed>"
+  }
+}

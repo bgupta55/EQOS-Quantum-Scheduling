@@ -1,88 +1,64 @@
-# EQOS System Architecture & Scheduling Formulations
+# Architecture and model
 
-This document describes the architectural design, formal model definitions, and algorithmic guarantees underpinning **EQOS** (Energy-aware Quantum Orchestration and Scheduling) and **Predictive-EQOS**.
+This document summarizes the model as it is implemented in `src/run_all_experiments.py` (the frozen reference pipeline, imported unchanged by every script in `experiments/`).
 
----
+## Placement problem
 
-## 1. System Overview
-
-In hybrid quantum–HPC cloud environments, users submit quantum circuits with a target accuracy or fidelity requirement $\tau \in (0, 1]$. The orchestration system must select:
-1. A candidate execution backend $b \in \mathcal{B}$ (e.g., superconducting QPU, trapped-ion QPU, or classical HPC state-vector simulator).
-2. An optimal shot allocation $S \in \mathcal{S}$ (e.g., 256, 512, 1024, 2048, 4096, 8192 shots).
+A **circuit profile** is C = (n_q, d, g₁, g₂, m): qubits, compiled depth, single-qubit gates, two-qubit gates, measurements (gate counts from Qiskit compilation, `config/params.json`). A **backend profile** holds gate and measurement times t₁, t₂, t_r, energies e₁, e₂, e_r, error rates ε₁, ε₂, ε_r, idle power P, average queue wait w_b and price per shot c_b (`config/backends.json`). A **candidate** is a (backend, shot count) pair, with s ∈ S = {256, 512, 1024}.
 
 ```
-                      +-----------------------------+
-                      | User Circuit & Threshold    |
-                      |  - Circuit DAG / OpenQASM   |
-                      |  - Fidelity Constraint: tau |
-                      +--------------+--------------+
-                                     |
-                                     v
-                      +-----------------------------+
-                      |       EQOS Orchestrator     |
-                      |                             |
-                      |  1. Candidate Generator     |
-                      |  2. Fidelity & Precision    |
-                      |     Feasibility Filter      |
-                      |  3. Attributed Energy Min.  |
-                      +--------------+--------------+
-                                     |
-             +-----------------------+-----------------------+
-             |                       |                       |
-             v                       v                       v
-     +---------------+       +---------------+       +---------------+
-     | Superconduct. |       | Trapped-Ion   |       | Classical HPC |
-     |   SC-A / SC-B |       |     TI-C      |       |  SIM-fallback |
-     +---------------+       +---------------+       +---------------+
+T_active(C,b,s) = s · (g₁ t₁ + g₂ t₂ + m t_r)
+Energy(C,b,s)   = s · (g₁ e₁ + g₂ e₂ + m e_r) + P · T_active   attributed energy
+Fidelity(C,b)   = (1−ε₁)^g₁ · (1−ε₂)^g₂ · (1−ε_r)^m
+Time(C,b,s)     = T_active + w_b
+Cost(C,b,s)     = s · c_b
+Energy^(C,b,s)  = Energy · max(0.05, 1+ε),  ε ~ N(0, σ²)       (noisy prediction, Predictive-EQOS)
 ```
 
----
+Energy is *attributed* per-job energy: the active energy of the operations plus the backend's idle power shared in proportion to execution time. It supports chargeback and carbon allocation; it is not facility electricity. Idle power is 91–100% of attributed energy for every backend, so *which backend is chosen* decides the outcome.
 
-## 2. Energy Formulation
+## Feasibility
 
-### Total Attributed Energy
-For a backend $b$ running a circuit $c$ with $S$ shots:
+A candidate is **precision-feasible** when Fidelity ≥ τ, τ ∈ {0.5, 0.7, 0.85}, and the shot count satisfies the applicable precision rule:
 
-$$E_{\text{total}}(c, b, S) = E_{\text{idle\_attributed}}(c, b, S) + E_{\text{active}}(c, b, S)$$
+- deterministic-outcome circuits (QFT, Grover, GHZ, Bernstein–Vazirani, Deutsch–Jozsa, repetition code, QFT-16q, GHZ-20q): s ≥ z² F (1−F) / (F−τ)², z = 1.645;
+- estimator circuits (VQE, QAOA-wide, QAOA-deep): s ≥ (σ_pop / (δ F))², σ_pop = 1, δ = 0.05.
 
-where:
-- **Attributed Idle Energy**: Dilution refrigerator, cryostat, and baseline control electronics power apportioned over execution wall time:
-  $$E_{\text{idle\_attributed}} = P_{\text{idle}}(b) \cdot T_{\text{wall}}(c, b, S)$$
-- **Active Gate Energy**: Dynamic energy consumed during microwave pulse generation and readout:
-  $$E_{\text{active}} = S \cdot \left( n_{1q} \cdot E_{1q}(b) + n_{2q} \cdot E_{2q}(b) + n_{\text{meas}} \cdot E_{\text{meas}}(b) \right)$$
-- **Wall Time**:
-  $$T_{\text{wall}}(c, b, S) = S \cdot \left( d_{1q} \cdot t_{1q}(b) + d_{2q} \cdot t_{2q}(b) + t_{\text{meas}}(b) \right)$$
+A candidate whose required s exceeds 1,024 is infeasible. All policies, EQOS included, choose from this set, except the original Round-robin baseline, which can pick outside it (19 of 3,143 hardware-only decisions).
 
----
+## Selection algorithm
 
-## 3. Scheduling Policies
+```
+F ← ∅
+for each backend b and shot count s:
+    compute Energy(C,b,s), Fidelity(C,b)            (and Energy^ if σ > 0)
+    if Fidelity ≥ τ and the precision rule holds:  add (b,s) to F
+if F is empty: report "no feasible candidate"
+return the (b,s) in F with the lowest true energy   (EQOS)
+       or the lowest predicted energy               (Predictive-EQOS; scored on true energy)
+```
 
-### Feasible Set $\mathcal{F}(c, \tau)$
-A candidate tuple $(b, S)$ is feasible if the predicted circuit fidelity $F(c, b)$ meets or exceeds the required threshold $\tau$:
-$$\mathcal{F}(c, \tau) = \left\{ (b, S) \in \mathcal{B} \times \mathcal{S} \;\middle|\; F(c, b) \ge \tau \right\}$$
+Cost is O(|B|·|S|) per decision (median 1.0077 ms at 500 backends; see `docs/EXPERIMENTAL_RESULTS.md`).
 
-### EQOS (Exact Optimization)
-$$\pi_{\text{EQOS}}(c, \tau) = \arg\min_{(b, S) \in \mathcal{F}(c, \tau)} E_{\text{total}}(c, b, S)$$
+## Property 1
 
-### Predictive-EQOS (Imperfect Energy Estimation)
-In real-world settings, the exact energy consumption is subject to estimation error $\eta \sim \mathcal{N}(0, \sigma^2)$:
-$$\tilde{E}_{\text{total}} = E_{\text{total}} \cdot (1 + \eta)$$
-$$\pi_{\text{PEQOS}}(c, \tau) = \arg\min_{(b, S) \in \mathcal{F}(c, \tau)} \tilde{E}_{\text{total}}(c, b, S)$$
+For any rule π that picks from EQOS's feasible set by optimizing something other than energy, the attributed energy of EQOS is at most that of π on every instance. The same argument gives ρᵢ ≥ 0 for the regret of Predictive-EQOS. This follows from the definition of EQOS (argmin over the same set); it is a structural property, not an independent theorem, so the experiments report the size of the savings and do not test their sign. It is checked numerically in `tests/test_validate.py` (7,735 per-instance comparisons; independent re-implementation on 4,333 instances).
 
-### Baseline Policies (Objective Representatives)
-- **Fidelity-first**: $\arg\max_{(b, S) \in \mathcal{F}} F(c, b)$ (favors highest fidelity, e.g., MQT-Predictor / QFOR heuristic).
-- **Cost-first**: $\arg\min_{(b, S) \in \mathcal{F}} \text{Cost}(c, b, S)$.
-- **Time-first**: $\arg\min_{(b, S) \in \mathcal{F}} T_{\text{wall}}(c, b, S)$.
-- **Balanced**: Multi-objective harmonic normalization across fidelity, cost, and time.
-- **MinQueueWait-Greedy**: $\arg\min_{(b, S) \in \mathcal{F}} \bar{W}_{\text{queue}}(b)$.
-- **RoundRobin-Feasible**: Feasibility-constrained round-robin distribution.
+## Policies compared
 
----
+EQOS; Predictive-EQOS; Fidelity-first; Cost-first; Time-first; Balanced (multi-goal); Round-robin (original); RoundRobin-Feasible; MinQueueWait-Greedy; WS-E (equal-weight sum of normalized energy, cost, turnaround); EDP (energy × turnaround); Min-Power; EQOS-C (cost and turnaround caps). They are representatives of scheduling objectives, not reimplementations of published systems.
 
-## 4. Theoretical Guarantees
+## Code map
 
-### Property 1 (Energy Dominance by Construction)
-Because EQOS minimizes attributed energy directly over the feasible set $\mathcal{F}(c, \tau)$, for any alternative policy $\pi$ defined over the same candidate space:
-$$E_{\text{total}}(\pi_{\text{EQOS}}(c, \tau)) \le E_{\text{total}}(\pi(c, \tau)) \quad \forall (c, \tau) \text{ where } \mathcal{F}(c, \tau) \neq \emptyset$$
+| Component | File |
+|---|---|
+| Backend and circuit definitions, energy/fidelity/time/cost model, policies, instance generator (`make_instances`), analyses A4–A17 | `src/run_all_experiments.py` |
+| Parameter file read by the code (backends, circuits, study design) | `config/params.json` |
+| Human-readable backend table (units explicit) | `config/backends.json` |
+| Import of the frozen model, result paths, bootstrap and Clopper–Pearson helpers | `experiments/common.py` |
+| Rebuild of the latency, savings and noise-sweep tables and the energy-model validation from stored results | `src/build_summary_tables.py` |
+| Comparison of `params.json` with the reference parameter values | `src/check_parameters.py` |
 
-This property establishes that EQOS's energy superiority under perfect information is a structural guarantee. The empirical research focus is thus the robustness of **Predictive-EQOS** under estimation error $\sigma \in [0.05, 0.35]$.
+## Scope
+
+The model describes one job at a time. It does not model queueing between jobs, data locality, regulatory restrictions, error mitigation or fault tolerance, and it is not a deployed scheduler service.

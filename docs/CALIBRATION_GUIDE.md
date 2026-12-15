@@ -1,63 +1,62 @@
-# EQOS Energy & Hardware Calibration Guide
+# Calibration guide
 
-This document specifies the empirical literature calibration and physical grounding of the four backend archetypes evaluated in EQOS.
+How the backend parameters are stored, what they mean, where each value comes from, and how to change them.
 
----
+## Files
 
-## 1. Physical Backend Profiles
+| File | Role |
+|---|---|
+| `config/backends.json` | Human-readable backend table (four profiles of the primary configuration) plus the two synthetic stress backends |
+| `config/params.json` | Machine-readable copy read by `src/run_all_experiments.py`: backends, the 11-circuit gate-count table and the study design |
+| `src/check_parameters.py` | Checks `params.json` against the reference values and the 1,534.5 W calibration target |
+| `tests/test_validate.py` | Also compares `backends.json` with `params.json` (test `test_backends_json_matches_params_json`) |
 
-| Parameter | SC-A-fast | SC-B-lowpower | TI-C-precise | SIM-fallback | Empirical Anchor / Source |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Technology** | Superconducting | Superconducting | Trapped-Ion | Classical HPC Node | — |
-| **Qubit Count** | 27 qubits | 16 qubits | 32 qubits | 30 qubits | Physical hardware limits |
-| **Idle Power ($P_{\text{idle}}$)** | 26,000 W (26 kW) | 11,000 W (11 kW) | 6,000 W (6 kW) | 350 W | Google Sycamore & IonQ Forte |
-| **Active Power Additive** | ~1.5 kW | ~0.8 kW | < 1 W | ~150 W | arXiv:2306.12346 |
-| **1-Qubit Gate Time ($t_{1q}$)** | 35 ns | 60 ns | 10,000 ns (10 $\mu$s) | 500 ns | Measured gate durations |
-| **2-Qubit Gate Time ($t_{2q}$)** | 300 ns | 450 ns | 200,000 ns (200 $\mu$s) | 2,000 ns | Measured 2Q pulse times |
-| **Readout Time ($t_{\text{meas}}$)** | 800 ns | 1,200 ns | 50,000 ns (50 $\mu$s) | 100 ns | Dispersive / fluorescence |
-| **1-Qubit Gate Error ($\epsilon_{1q}$)** | $3.0 \times 10^{-4}$ | $6.0 \times 10^{-4}$ | $5.0 \times 10^{-5}$ | 0.0 (ideal) | Randomized benchmarking |
-| **2-Qubit Gate Error ($\epsilon_{2q}$)** | $8.0 \times 10^{-3}$ | $1.4 \times 10^{-2}$ | $2.0 \times 10^{-3}$ | 0.0 (ideal) | Cross-resonance / Molmer-Sorensen |
-| **Readout Error ($\epsilon_{\text{meas}}$)** | $1.5 \times 10^{-2}$ | $2.5 \times 10^{-2}$ | $5.0 \times 10^{-3}$ | 0.0 (ideal) | SPAM error rate |
-| **Cost per Shot** | $0.00090 | $0.00045 | $0.01500 | $0.00005 | Cloud provider pricing models |
+The two JSON files must carry the same numbers. `params.json` is what the code executes; `backends.json` is for readers.
 
----
+## Units
 
-## 2. Empirical Validation Anchors
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `P_idle_w` | Idle (always-on) facility power | W |
+| `t1_us`, `t2_us`, `tr_us` | Duration of a one-qubit gate, a two-qubit gate, a readout | µs |
+| `e1_uJ`, `e2_uJ`, `er_uJ` | Active energy per one-qubit gate, two-qubit gate, readout | µJ |
+| `eps1`, `eps2`, `epsr` | Error probability per one-qubit gate, two-qubit gate, readout | probability |
+| `queue_wait_s` | Mean queue wait per job | s |
+| `cost_per_shot_usd` | Price per shot | US dollars |
 
-1. **Google Sycamore Dilution Refrigerator Baseline (Arute et al., Nature 2019, SI Sec. H)**
-   - Measured electrical power draw of the continuous cryogenic cooling infrastructure: ~10 kW compressor + ~10–13 kW water chiller + ~3 kW control rack $\approx$ **26 kW**.
-2. **HPC-QPU Co-Location Case Studies (arXiv:2509.12949, arXiv:2306.12346)**
-   - Confirms steady-state 20–30 kW cryogenic baseline for sub-Kelvin superconducting QPUs.
-   - Confirms active dynamic pulse generation adds ~1–2 kW over the idle baseline during gate execution.
-3. **IonQ Forte Trapped-Ion Empirical Audit (Knitter et al., 2026)**
-   - Measured average power draw of ~5 kW for trapped-ion vacuum, laser, and RF trapping infrastructure, validating the 6 kW order-of-magnitude parameter for TI-C-precise.
+## Primary configuration
 
----
+| Profile | P_idle (W) | t1 / t2 / tr (µs) | e1 / e2 / er (µJ) | ε1 / ε2 / εr | Queue (s) | Cost / shot (USD) |
+|---|---|---|---|---|---|---|
+| SC-A-fast | 26,000 | 0.013 / 0.060 / 0.35 | 32 / 260 / 16 | 5e-5 / 8e-3 / 5e-3 | 45 | 0.00090 |
+| SC-B-lowpower | 11,000 | 0.021 / 0.096 / 0.56 | 20 / 160 / 10 | 5e-5 / 1.4e-2 / 7e-3 | 20 | 0.00060 |
+| TI-C-precise | 6,000 | 15 / 120 / 200 | 0.15 / 1.2 / 0.5 | 5e-5 / **1e-3** / 3e-3 | 90 | 0.00150 |
+| SIM-fallback | 350 | 0.001 / 0.001 / 0.001 | 0.02 / 0.08 / 0.01 | 0 / 0 / 0 | 2 | 0.00002 |
 
-## 3. Custom Calibration Hooks
+The TI-C two-qubit error is 1e-3 (earlier versions of this repository used 2e-3).
 
-To calibrate EQOS for custom hardware backends in your own facility:
+## Provenance of the values
 
-```python
-from eqos import EnergyModel, BackendProfile
+- **Only the idle power of SC-A-fast is anchored to a measurement** (the power budget reported with Google's Sycamore processor, Arute et al. 2019; consistent with Mansfield et al. 2025 at about 30 kW and the 20–30 kW range of Davenport et al. 2023). The other idle powers, the gate times, the per-operation energies, the error rates, the queue waits and the prices are illustrative. They are chosen to be plausible in order of magnitude, not measured on a facility.
+- **Calibration target.** The gate energies of SC-A-fast are chosen so that the circuit-mean implied active power equals 1,534.5 W (1.5345 kW) over the 11 benchmark circuits. This is a calibration target, not an independent validation of the model. The per-circuit implied active power ranges from 0.61 to 3.06 kW (`results/tables/energy_model_validation.json`). The per-primitive implied power spans 46–4,333 W.
+- **TI-C-precise** idle power is cross-checked against an order-of-magnitude figure from the literature, not measured.
+- **SIM-fallback** is a classical simulator node; a 250–400 W band is checked in the sensitivity analysis.
+- **Stress backends** (SC-D-ecocost, SC-E-fastwait) are synthetic and appear only in the five-backend stress configuration. They use the values stored in `config/params.json`.
 
-my_custom_qpu = BackendProfile(
-    name="Custom-QPU-40q",
-    family="superconducting",
-    n_qubits=40,
-    single_qubit_gate_time_ns=25.0,
-    two_qubit_gate_time_ns=180.0,
-    readout_time_ns=600.0,
-    idle_power_w=22500.0,              # Measured steady-state cryostat power
-    single_qubit_gate_energy_uj=28.0,
-    two_qubit_gate_energy_uj=210.0,
-    readout_energy_uj=1500.0,
-    single_qubit_error=2.0e-4,
-    two_qubit_error=5.0e-3,
-    readout_error=1.0e-2,
-    queue_wait_s_mean=30.0,
-    cost_per_shot_usd=0.00100
-)
+## Changing a parameter
 
-model = EnergyModel(custom_profiles={"Custom-QPU-40q": my_custom_qpu})
-```
+1. Edit the value in `config/params.json` (this is what the code reads).
+2. Mirror it in `config/backends.json`.
+3. Run `python3 src/check_parameters.py config/params.json`. It reports every value that no longer equals the reference set, which is the expected outcome of an intentional change.
+4. Run `python3 src/run_all_experiments.py` to write new outputs to `results/frozen_pipeline_rerun/`. The stored files in `results/frozen_pipeline/` are not touched.
+5. Expect `tests/test_validate.py` to flag the changed parameters and the changed result values. Those tests encode the reference numbers on purpose.
+
+Any result obtained with changed parameters is a new result and not one of the stored results.
+
+## Rough procedure for a real facility
+
+1. Measure or obtain the idle power of the facility (cryogenics, control electronics, host) and enter it as `P_idle_w`.
+2. Take gate and readout durations from the calibration data of the device and enter them in µs.
+3. Choose per-operation energies so that the implied active power for a representative circuit is consistent with the measured wall power.
+4. Enter error rates from the device's calibration data, queue waits from observed queue statistics, and the price from the provider's price list.
+5. State in your own work which values are measured and which are assumed.

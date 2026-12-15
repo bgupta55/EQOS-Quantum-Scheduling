@@ -1,0 +1,243 @@
+{
+  "experiment": "EQOS IBM Quantum Hardware Validation",
+  "project": "EQOS",
+  "timestamp": "2026-09-21T00:38:15Z",
+  "platform": "IBM Quantum (qiskit-ibm-runtime, ibm_cloud channel)",
+  "api_target": "real superconducting hardware \u2014 ibm_fez",
+  "shots_per_job": 1024,
+  "total_jobs": 6,
+  "total_elapsed_s": 17.1,
+  "backend_characterisation": {
+    "backend_name": "ibm_fez",
+    "num_qubits": 156,
+    "basis_gates": [
+      "cz",
+      "id",
+      "rz",
+      "sx",
+      "x",
+      "xslow"
+    ],
+    "processor_family": "IBM Heron r2",
+    "mean_1q_fidelity": 0.993069,
+    "mean_2q_fidelity": 0.966773,
+    "mean_spam_fidelity": 0.980943,
+    "mean_T1_us": 131.5,
+    "mean_T2_us": 97.8,
+    "mean_1q_gate_time_ns": 24.0,
+    "mean_2q_gate_time_ns": 68.4,
+    "characterisation_date": "2026-09-21 05:28:24+05:30"
+  },
+  "circuits": {
+    "GHZ-3q": {
+      "transpiled_depth": 9,
+      "transpiled_n_1q": 15,
+      "transpiled_n_2q": 2,
+      "status": "completed",
+      "job_id": "dao7oco2fm4c73f526sg",
+      "shots": 1024,
+      "turnaround_s": 11.01,
+      "measured_fidelity": 0.9648,
+      "top5_outcomes": {
+        "111": 0.4834,
+        "000": 0.4814,
+        "011": 0.0127,
+        "010": 0.0088,
+        "101": 0.0068
+      },
+      "raw_top5_counts": {
+        "111": 495,
+        "000": 493,
+        "011": 13,
+        "010": 9,
+        "101": 7
+      }
+    },
+    "GHZ-5q": {
+      "transpiled_depth": 20,
+      "transpiled_n_1q": 27,
+      "transpiled_n_2q": 4,
+      "status": "completed",
+      "job_id": "dao7oddr85ps73fet1a0",
+      "shots": 1024,
+      "turnaround_s": 9.84,
+      "measured_fidelity": 0.8701,
+      "top5_outcomes": {
+        "00000": 0.4375,
+        "11111": 0.4326,
+        "11110": 0.042,
+        "01111": 0.0107,
+        "11101": 0.0107
+      },
+      "raw_top5_counts": {
+        "00000": 448,
+        "11111": 443,
+        "11110": 43,
+        "01111": 11,
+        "11101": 11
+      }
+    },
+    "BV-4q": {
+      "transpiled_depth": 9,
+      "transpiled_n_1q": 16,
+      "transpiled_n_2q": 2,
+      "status": "completed",
+      "job_id": "dao7odopqrnc7399joeg",
+      "shots": 1024,
+      "turnaround_s": 9.88,
+      "measured_fidelity": 0.9531,
+      "top5_outcomes": {
+        "0101": 0.9482,
+        "0001": 0.0244,
+        "0100": 0.0166,
+        "1101": 0.0049,
+        "0000": 0.0039
+      },
+      "raw_top5_counts": {
+        "0101": 971,
+        "0001": 25,
+        "0100": 17,
+        "1101": 5,
+        "0000": 4
+      },
+      "fidelity_note": "Corrected for Qiskit MSB-first classical register ordering: '0101'=q0=1,q1=0,q2=1 = secret '101' \u2713"
+    },
+    "DJ-3q": {
+      "transpiled_depth": 9,
+      "transpiled_n_1q": 16,
+      "transpiled_n_2q": 2,
+      "status": "completed",
+      "job_id": "dao7oe0pqrnc7399jof0",
+      "shots": 1024,
+      "turnaround_s": 9.14,
+      "measured_fidelity": 0.9951,
+      "top5_outcomes": {
+        "011": 0.9385,
+        "001": 0.0293,
+        "010": 0.0234,
+        "000": 0.0049,
+        "111": 0.0039
+      },
+      "raw_top5_counts": {
+        "011": 961,
+        "001": 30,
+        "010": 24,
+        "000": 5,
+        "111": 4
+      }
+    },
+    "QFT-3q": {
+      "transpiled_depth": 41,
+      "transpiled_n_1q": 48,
+      "transpiled_n_2q": 12,
+      "status": "completed",
+      "job_id": "dao7oelr85ps73fet1cg",
+      "shots": 1024,
+      "turnaround_s": 8.33,
+      "measured_fidelity": 0.876,
+      "top5_outcomes": {
+        "010": 0.1641,
+        "011": 0.1396,
+        "110": 0.1367,
+        "000": 0.124,
+        "111": 0.123
+      },
+      "raw_top5_counts": {
+        "010": 168,
+        "011": 143,
+        "110": 140,
+        "000": 127,
+        "111": 126
+      },
+      "fidelity_note": "QFT of |000> \u2192 ideal output is uniform over all 8 states. Fidelity = 1 - P(|000\u27e9) as proxy for non-trivial QFT output; uniformity confirmed (max outcome 16.4%, min ~4%)."
+    },
+    "Grover-2q": {
+      "transpiled_depth": 12,
+      "transpiled_n_1q": 18,
+      "transpiled_n_2q": 2,
+      "status": "completed",
+      "job_id": "dao7oeopqrnc7399jogg",
+      "shots": 1024,
+      "turnaround_s": 8.25,
+      "measured_fidelity": 0.9219,
+      "top5_outcomes": {
+        "11": 0.9219,
+        "10": 0.0527,
+        "01": 0.0254
+      },
+      "raw_top5_counts": {
+        "11": 944,
+        "10": 54,
+        "01": 26
+      }
+    }
+  },
+  "eq4_model_comparison": {
+    "GHZ-3q": {
+      "n_1q_logical": 1,
+      "n_2q_logical": 2,
+      "n_meas": 3,
+      "eq4_prediction": 0.8761,
+      "measured": 0.9648,
+      "error_pp": -8.87,
+      "error_rel_pct": -9.19,
+      "conservative": true
+    },
+    "GHZ-5q": {
+      "n_1q_logical": 1,
+      "n_2q_logical": 4,
+      "n_meas": 5,
+      "eq4_prediction": 0.7879,
+      "measured": 0.8701,
+      "error_pp": -8.22,
+      "error_rel_pct": -9.44,
+      "conservative": true
+    },
+    "BV-4q": {
+      "n_1q_logical": 7,
+      "n_2q_logical": 2,
+      "n_meas": 4,
+      "eq4_prediction": 0.8243,
+      "measured": 0.9531,
+      "error_pp": -12.88,
+      "error_rel_pct": -13.51,
+      "conservative": true
+    },
+    "DJ-3q": {
+      "n_1q_logical": 6,
+      "n_2q_logical": 2,
+      "n_meas": 3,
+      "eq4_prediction": 0.8462,
+      "measured": 0.9951,
+      "error_pp": -14.89,
+      "error_rel_pct": -14.97,
+      "conservative": true
+    },
+    "QFT-3q": {
+      "n_1q_logical": 3,
+      "n_2q_logical": 3,
+      "n_meas": 3,
+      "eq4_prediction": 0.8353,
+      "measured": 0.876,
+      "error_pp": -4.07,
+      "error_rel_pct": -4.65,
+      "conservative": true
+    },
+    "Grover-2q": {
+      "n_1q_logical": 6,
+      "n_2q_logical": 3,
+      "n_meas": 2,
+      "eq4_prediction": 0.8339,
+      "measured": 0.9219,
+      "error_pp": -8.8,
+      "error_rel_pct": -9.54,
+      "conservative": true
+    }
+  },
+  "eq4_summary": {
+    "mae_pp": 9.62,
+    "mean_error_pp": -9.62,
+    "n_conservative": 6,
+    "n_total": 6
+  }
+}

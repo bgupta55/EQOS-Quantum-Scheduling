@@ -1,0 +1,7 @@
+baseline,n,mean_per_job_saving_pct
+Fidelity-first,3300,0.0
+Cost-first,3300,0.0
+Time-first,3300,0.0
+MinQueueWait,3300,0.0
+Balanced,3300,0.0
+RoundRobin-Feasible,3300,63.36

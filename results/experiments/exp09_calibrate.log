@@ -1,0 +1,31 @@
+SV 10 125 0.002
+SV 12 150 0.0024
+SV 14 175 0.0043
+SV 16 200 0.0039
+SV 18 225 0.0091
+SV 20 250 0.0286
+SV 22 275 0.0969
+SV 24 300 0.3381
+SV 26 325 1.5583
+SV 28 350 6.6733
+SV fit {'model': 'T = alpha_sv * gates * 2^n', 'loglog_slope': 0.8961831916319204, 'R2_loglog': 0.9964156395720567, 'alpha_sv_fixed_slope1_median': 7.772539286624587e-11, 'alpha_sv_fixed_slope1_geomean': 8.847661964498334e-11}
+ST GHZ
+ST BV
+ST RepCode
+ST fit {'model': 'T = alpha_s * gates * n^2 (guide)', 'loglog_slope': 0.6778668109640893, 'R2_loglog': 0.9771299513201559, 'alpha_s_median': 5.795714547775408e-08, 'free_fit': {'exp_n': 2.0229684500509415, 'exp_gates': 0.02546607207449003, 'R2': 0.9853968677516406}, 'note': 'values near the timer floor (~1e-5 s) dominate small n; Aer overhead is not polynomial-law'}
+MPS QAOA-ring 10 4 0.0081
+MPS QAOA-ring 20 4 0.016
+MPS QAOA-ring 40 4 0.0284
+MPS QAOA-ring 80 4 0.0543
+MPS QAOA-ring 160 4 0.1017
+MPS Heis-Trot 10 2 0.0071
+MPS Heis-Trot 20 2 0.014
+MPS Heis-Trot 40 2 0.0267
+MPS Heis-Trot 80 2 0.0506
+MPS Heis-Trot 160 2 0.103
+MPS VQE-HEA 10 2 0.0065
+MPS VQE-HEA 20 2 0.0112
+MPS VQE-HEA 40 2 0.0236
+MPS VQE-HEA 80 2 0.0475
+MPS VQE-HEA 160 2 0.0933
+MPS fit {'model': 'T = alpha_m * g2 * chi^3', 'loglog_slope': 0.4355153345277838, 'R2_loglog': 0.5130186021071705, 'alpha_m_median': 1.4237104318080805e-05, 'chi_values': [2, 4]}

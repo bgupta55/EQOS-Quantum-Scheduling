@@ -1,6 +1,0 @@
-comparison,n_pairs,identical_decisions,mean_energy_savings_pct,savings_pct_ci95_lo,savings_pct_ci95_hi,note
-EQOS vs Fidelity-Greedy,3300,True,0.0,0.0,0.0,"GUARANTEED BY CONSTRUCTION (Prop. 1) -- magnitude only, no hypothesis test"
-EQOS vs Cost-Greedy,3300,True,0.0,0.0,0.0,"GUARANTEED BY CONSTRUCTION (Prop. 1) -- magnitude only, no hypothesis test"
-EQOS vs Time-Greedy,3300,True,0.0,0.0,0.0,"GUARANTEED BY CONSTRUCTION (Prop. 1) -- magnitude only, no hypothesis test"
-EQOS vs Weighted-MultiObj,3300,True,0.0,0.0,0.0,"GUARANTEED BY CONSTRUCTION (Prop. 1) -- magnitude only, no hypothesis test"
-EQOS vs Round-Robin,2568,False,100.0,100.0,100.0,"GUARANTEED BY CONSTRUCTION (Prop. 1) -- magnitude only, no hypothesis test"

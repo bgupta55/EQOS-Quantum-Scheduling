@@ -1,0 +1,470 @@
+{
+  "cells": [
+    {
+      "benchmark": "BernsteinVazirani",
+      "tau": 0.5,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "BernsteinVazirani",
+      "tau": 0.7,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "BernsteinVazirani",
+      "tau": 0.85,
+      "stored_counts": {
+        "SC-A-fast": 75,
+        "SC-B-lowpower": 25
+      },
+      "stored_modal": "SC-A-fast",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": false,
+      "reference_modal": "SC-A-fast",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": false
+    },
+    {
+      "benchmark": "DeutschJozsa",
+      "tau": 0.5,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "DeutschJozsa",
+      "tau": 0.7,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "DeutschJozsa",
+      "tau": 0.85,
+      "stored_counts": {
+        "SC-B-lowpower": 80,
+        "SC-A-fast": 20
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "GHZ",
+      "tau": 0.5,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "GHZ",
+      "tau": 0.7,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "GHZ",
+      "tau": 0.85,
+      "stored_counts": {
+        "SC-A-fast": 100
+      },
+      "stored_modal": "SC-A-fast",
+      "frozen_counts": {
+        "SC-B-lowpower": 91,
+        "SC-A-fast": 9
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": false,
+      "reference_modal": "SC-A-fast",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": false
+    },
+    {
+      "benchmark": "RepetitionCode",
+      "tau": 0.5,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "RepetitionCode",
+      "tau": 0.7,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "RepetitionCode",
+      "tau": 0.85,
+      "stored_counts": {
+        "SC-A-fast": 99,
+        "SC-B-lowpower": 1
+      },
+      "stored_modal": "SC-A-fast",
+      "frozen_counts": {
+        "SC-B-lowpower": 71,
+        "SC-A-fast": 29
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": false,
+      "reference_modal": "SC-A-fast",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": false
+    },
+    {
+      "benchmark": "VQE",
+      "tau": 0.5,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 76,
+        "SC-A-fast": 24
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "VQE",
+      "tau": 0.7,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 76,
+        "SC-A-fast": 24
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "VQE",
+      "tau": 0.85,
+      "stored_counts": {
+        "SC-A-fast": 100
+      },
+      "stored_modal": "SC-A-fast",
+      "frozen_counts": {
+        "SC-B-lowpower": 76,
+        "SC-A-fast": 24
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": false,
+      "reference_modal": "SC-A-fast",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": false
+    },
+    {
+      "benchmark": "QAOA-deep",
+      "tau": 0.5,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "QAOA-deep",
+      "tau": 0.7,
+      "stored_counts": {
+        "SC-A-fast": 60,
+        "SC-B-lowpower": 40
+      },
+      "stored_modal": "SC-A-fast",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": false,
+      "reference_modal": "SC-A-fast",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": false
+    },
+    {
+      "benchmark": "QAOA-deep",
+      "tau": 0.85,
+      "stored_counts": {
+        "TI-C-precise": 100
+      },
+      "stored_modal": "TI-C-precise",
+      "frozen_counts": {
+        "TI-C-precise": 77,
+        "SC-A-fast": 23
+      },
+      "frozen_modal": "TI-C-precise",
+      "same_modal": true,
+      "reference_modal": "TI-C-precise",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "QAOA-wide",
+      "tau": 0.5,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "QAOA-wide",
+      "tau": 0.7,
+      "stored_counts": {
+        "SC-A-fast": 48,
+        "SC-B-lowpower": 52
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "QAOA-wide",
+      "tau": 0.85,
+      "stored_counts": {
+        "TI-C-precise": 100
+      },
+      "stored_modal": "TI-C-precise",
+      "frozen_counts": {
+        "SC-A-fast": 94,
+        "TI-C-precise": 6
+      },
+      "frozen_modal": "SC-A-fast",
+      "same_modal": false,
+      "reference_modal": "TI-C-precise",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": false
+    },
+    {
+      "benchmark": "QFT",
+      "tau": 0.5,
+      "stored_counts": {
+        "SC-B-lowpower": 100
+      },
+      "stored_modal": "SC-B-lowpower",
+      "frozen_counts": {
+        "SC-B-lowpower": 100
+      },
+      "frozen_modal": "SC-B-lowpower",
+      "same_modal": true,
+      "reference_modal": "SC-B-lowpower",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "QFT",
+      "tau": 0.7,
+      "stored_counts": {
+        "SC-A-fast": 97,
+        "TI-C-precise": 3
+      },
+      "stored_modal": "SC-A-fast",
+      "frozen_counts": {
+        "SC-A-fast": 100
+      },
+      "frozen_modal": "SC-A-fast",
+      "same_modal": true,
+      "reference_modal": "SC-A-fast",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "QFT",
+      "tau": 0.85,
+      "stored_counts": {
+        "TI-C-precise": 100
+      },
+      "stored_modal": "TI-C-precise",
+      "frozen_counts": {
+        "TI-C-precise": 100
+      },
+      "frozen_modal": "TI-C-precise",
+      "same_modal": true,
+      "reference_modal": "TI-C-precise",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "Grover",
+      "tau": 0.5,
+      "stored_counts": {
+        "SC-A-fast": 46,
+        "TI-C-precise": 54
+      },
+      "stored_modal": "TI-C-precise",
+      "frozen_counts": {
+        "SC-A-fast": 75,
+        "TI-C-precise": 25
+      },
+      "frozen_modal": "SC-A-fast",
+      "same_modal": false,
+      "reference_modal": "TI-C-precise",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": false
+    },
+    {
+      "benchmark": "Grover",
+      "tau": 0.7,
+      "stored_counts": {
+        "TI-C-precise": 100
+      },
+      "stored_modal": "TI-C-precise",
+      "frozen_counts": {
+        "TI-C-precise": 100
+      },
+      "frozen_modal": "TI-C-precise",
+      "same_modal": true,
+      "reference_modal": "TI-C-precise",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    },
+    {
+      "benchmark": "Grover",
+      "tau": 0.85,
+      "stored_counts": {
+        "TI-C-precise": 100
+      },
+      "stored_modal": "TI-C-precise",
+      "frozen_counts": {
+        "TI-C-precise": 100
+      },
+      "frozen_modal": "TI-C-precise",
+      "same_modal": true,
+      "reference_modal": "TI-C-precise",
+      "figure_eq_stored": true,
+      "figure_eq_frozen": true
+    }
+  ],
+  "n_same": 20,
+  "n_cells": 27,
+  "stored_overall_eqos_picks": {
+    "SC-B-lowpower": 1528,
+    "SC-A-fast": 715,
+    "TI-C-precise": 933
+  },
+  "frozen_overall_eqos_picks": {
+    "SC-B-lowpower": 1990,
+    "SC-A-fast": 502,
+    "TI-C-precise": 651
+  },
+  "stored_infeasible_counts": {
+    "QFT-16q-large|0.7": 24,
+    "QFT-16q-large|0.85": 100
+  },
+  "stored_n_rows_total": 23100,
+  "n_figure_eq_stored": 27,
+  "n_figure_eq_frozen": 20
+}

@@ -1,0 +1,1479 @@
+{
+  "raw_instances": 3300,
+  "hw_precision_feasible": 3143,
+  "hwsim_precision_feasible": 3300,
+  "hw_fidelity_feasible": 3182,
+  "hwsim_fidelity_feasible": 3300,
+  "fidelity_feasible_both_scenarios": 6482,
+  "precision_feasible_both_scenarios": 6443,
+  "hw_no_precision_feasible_by_family_tau": {
+    "QFT-16q|0.7": 57,
+    "QFT-16q|0.85": 100
+  },
+  "hw_no_fidelity_feasible_by_family_tau": {
+    "QFT-16q|0.7": 18,
+    "QFT-16q|0.85": 100
+  },
+  "hw_fid_feasible_but_precision_infeasible_by_family_tau": {
+    "QFT-16q|0.7": 39
+  },
+  "n_hw_fid_feasible_but_precision_infeasible": 39,
+  "rows_fid_feasible_but_precision_infeasible": [
+    {
+      "family": "QFT-16q",
+      "variant": 0,
+      "tau": 0.7,
+      "g1": 378,
+      "g2": 269,
+      "m": 14,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10543,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02004,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71885,
+          "fid_ok": true,
+          "s_req": 1539
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 2,
+      "tau": 0.7,
+      "g1": 363,
+      "g2": 261,
+      "m": 18,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.11028,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02183,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71651,
+          "fid_ok": true,
+          "s_req": 2017
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 3,
+      "tau": 0.7,
+      "g1": 483,
+      "g2": 272,
+      "m": 18,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10035,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01858,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70443,
+          "fid_ok": true,
+          "s_req": 28724
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 4,
+      "tau": 0.7,
+      "g1": 463,
+      "g2": 270,
+      "m": 17,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10259,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01927,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70867,
+          "fid_ok": true,
+          "s_req": 7429
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 9,
+      "tau": 0.7,
+      "g1": 434,
+      "g2": 271,
+      "m": 18,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.1014,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01889,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70686,
+          "fid_ok": true,
+          "s_req": 11902
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 14,
+      "tau": 0.7,
+      "g1": 389,
+      "g2": 280,
+      "m": 16,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.0955,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01692,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70634,
+          "fid_ok": true,
+          "s_req": 13978
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 15,
+      "tau": 0.7,
+      "g1": 432,
+      "g2": 275,
+      "m": 16,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.0992,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01811,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70835,
+          "fid_ok": true,
+          "s_req": 8009
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 16,
+      "tau": 0.7,
+      "g1": 420,
+      "g2": 284,
+      "m": 14,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09326,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01619,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70666,
+          "fid_ok": true,
+          "s_req": 12647
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 17,
+      "tau": 0.7,
+      "g1": 360,
+      "g2": 271,
+      "m": 17,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10229,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.0191,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71162,
+          "fid_ok": true,
+          "s_req": 4114
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 24,
+      "tau": 0.7,
+      "g1": 363,
+      "g2": 276,
+      "m": 15,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09924,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01805,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71223,
+          "fid_ok": true,
+          "s_req": 3709
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 26,
+      "tau": 0.7,
+      "g1": 460,
+      "g2": 266,
+      "m": 16,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10648,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02053,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71376,
+          "fid_ok": true,
+          "s_req": 2920
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 33,
+      "tau": 0.7,
+      "g1": 438,
+      "g2": 264,
+      "m": 16,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10833,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02114,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71598,
+          "fid_ok": true,
+          "s_req": 2156
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 34,
+      "tau": 0.7,
+      "g1": 387,
+      "g2": 258,
+      "m": 18,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.11283,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02275,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.7178,
+          "fid_ok": true,
+          "s_req": 1730
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 37,
+      "tau": 0.7,
+      "g1": 475,
+      "g2": 275,
+      "m": 14,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09998,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01833,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71109,
+          "fid_ok": true,
+          "s_req": 4518
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 38,
+      "tau": 0.7,
+      "g1": 371,
+      "g2": 267,
+      "m": 16,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.1061,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02034,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71623,
+          "fid_ok": true,
+          "s_req": 2089
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 39,
+      "tau": 0.7,
+      "g1": 377,
+      "g2": 256,
+      "m": 18,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.11471,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02341,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.7196,
+          "fid_ok": true,
+          "s_req": 1422
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 43,
+      "tau": 0.7,
+      "g1": 385,
+      "g2": 293,
+      "m": 14,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.08691,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01428,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70155,
+          "fid_ok": true,
+          "s_req": 235211
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 45,
+      "tau": 0.7,
+      "g1": 427,
+      "g2": 264,
+      "m": 15,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10893,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.0213,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71853,
+          "fid_ok": true,
+          "s_req": 1595
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 47,
+      "tau": 0.7,
+      "g1": 394,
+      "g2": 268,
+      "m": 17,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10461,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01989,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71255,
+          "fid_ok": true,
+          "s_req": 3522
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 48,
+      "tau": 0.7,
+      "g1": 368,
+      "g2": 281,
+      "m": 17,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09436,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01658,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70425,
+          "fid_ok": true,
+          "s_req": 31161
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 50,
+      "tau": 0.7,
+      "g1": 423,
+      "g2": 258,
+      "m": 16,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.11376,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02303,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.72083,
+          "fid_ok": true,
+          "s_req": 1256
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 58,
+      "tau": 0.7,
+      "g1": 484,
+      "g2": 271,
+      "m": 16,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10217,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01911,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70935,
+          "fid_ok": true,
+          "s_req": 6384
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 60,
+      "tau": 0.7,
+      "g1": 473,
+      "g2": 275,
+      "m": 18,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09801,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01782,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70267,
+          "fid_ok": true,
+          "s_req": 79365
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 62,
+      "tau": 0.7,
+      "g1": 401,
+      "g2": 273,
+      "m": 14,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10198,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01892,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71516,
+          "fid_ok": true,
+          "s_req": 2399
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 64,
+      "tau": 0.7,
+      "g1": 395,
+      "g2": 274,
+      "m": 18,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09918,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01815,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70612,
+          "fid_ok": true,
+          "s_req": 14988
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 66,
+      "tau": 0.7,
+      "g1": 422,
+      "g2": 277,
+      "m": 14,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09865,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01787,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71156,
+          "fid_ok": true,
+          "s_req": 4160
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 67,
+      "tau": 0.7,
+      "g1": 390,
+      "g2": 282,
+      "m": 17,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.0935,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01633,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70278,
+          "fid_ok": true,
+          "s_req": 73393
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 69,
+      "tau": 0.7,
+      "g1": 394,
+      "g2": 271,
+      "m": 17,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10212,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01906,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71041,
+          "fid_ok": true,
+          "s_req": 5137
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 72,
+      "tau": 0.7,
+      "g1": 465,
+      "g2": 290,
+      "m": 14,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.08868,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01484,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70085,
+          "fid_ok": true,
+          "s_req": 781904
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 76,
+      "tau": 0.7,
+      "g1": 455,
+      "g2": 280,
+      "m": 14,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09614,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.0171,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70825,
+          "fid_ok": true,
+          "s_req": 8210
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 77,
+      "tau": 0.7,
+      "g1": 388,
+      "g2": 271,
+      "m": 15,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10318,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01934,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71491,
+          "fid_ok": true,
+          "s_req": 2483
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 79,
+      "tau": 0.7,
+      "g1": 381,
+      "g2": 272,
+      "m": 15,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10239,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01908,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71444,
+          "fid_ok": true,
+          "s_req": 2648
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 80,
+      "tau": 0.7,
+      "g1": 378,
+      "g2": 268,
+      "m": 17,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10469,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.0199,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71312,
+          "fid_ok": true,
+          "s_req": 3219
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 83,
+      "tau": 0.7,
+      "g1": 424,
+      "g2": 260,
+      "m": 17,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.11138,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02223,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.7172,
+          "fid_ok": true,
+          "s_req": 1857
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 86,
+      "tau": 0.7,
+      "g1": 455,
+      "g2": 255,
+      "m": 17,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.11577,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02382,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71968,
+          "fid_ok": true,
+          "s_req": 1411
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 88,
+      "tau": 0.7,
+      "g1": 457,
+      "g2": 280,
+      "m": 15,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09565,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01698,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70606,
+          "fid_ok": true,
+          "s_req": 15305
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 94,
+      "tau": 0.7,
+      "g1": 388,
+      "g2": 286,
+      "m": 15,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09147,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01565,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70426,
+          "fid_ok": true,
+          "s_req": 31094
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 95,
+      "tau": 0.7,
+      "g1": 413,
+      "g2": 266,
+      "m": 14,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.10781,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.02087,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.71975,
+          "fid_ok": true,
+          "s_req": 1399
+        }
+      }
+    },
+    {
+      "family": "QFT-16q",
+      "variant": 98,
+      "tau": 0.7,
+      "g1": 359,
+      "g2": 280,
+      "m": 17,
+      "kind": "deterministic",
+      "backends": {
+        "SC-A-fast": {
+          "F": 0.09516,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "SC-B-lowpower": {
+          "F": 0.01682,
+          "fid_ok": false,
+          "s_req": "inf"
+        },
+        "TI-C-precise": {
+          "F": 0.70528,
+          "fid_ok": true,
+          "s_req": 20213
+        }
+      }
+    }
+  ],
+  "hw_infeasible_reason_signature": {
+    "SC-A-fast:fid SC-B-lowpower:fid TI-C-precise:prec": 39,
+    "SC-A-fast:fid SC-B-lowpower:fid TI-C-precise:fid": 118
+  },
+  "old_unrestricted_RR_all": {
+    "n": 3143,
+    "mean_savings_pct": -86.82740366156723,
+    "n_precision_infeasible_selections": 19,
+    "n_negative_savings": 19,
+    "min_savings": -32199.105766093726,
+    "rows": [
+      {
+        "family": "QFT",
+        "variant": 7,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 13187,
+        "F": 0.70652,
+        "sav": -48.45,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 40,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 399295,
+        "F": 0.70119,
+        "sav": -48.357,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 48,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 14254,
+        "F": 0.70628,
+        "sav": -48.424,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 58,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 274327,
+        "F": 0.70144,
+        "sav": -48.529,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 79,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 14582,
+        "F": 0.70621,
+        "sav": -48.417,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 84,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 376638,
+        "F": 0.70123,
+        "sav": -48.503,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 89,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 14254,
+        "F": 0.70628,
+        "sav": -48.424,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "Grover",
+        "variant": 14,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 17548,
+        "F": 0.50621,
+        "sav": -31325.488,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 18,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 163604,
+        "F": 0.50203,
+        "sav": -31331.841,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 26,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 2905,
+        "F": 0.51526,
+        "sav": -31560.301,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 38,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 3189,
+        "F": 0.51456,
+        "sav": -31270.786,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 40,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 2995,
+        "F": 0.51502,
+        "sav": -31461.188,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 60,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 1399,
+        "F": 0.52197,
+        "sav": -32199.106,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 72,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 3328,
+        "F": 0.51425,
+        "sav": -31149.322,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 76,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 152127,
+        "F": 0.50211,
+        "sav": -31362.004,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 80,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 2420,
+        "F": 0.51671,
+        "sav": -30790.807,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 84,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 2271,
+        "F": 0.51725,
+        "sav": -31998.115,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 90,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 1760,
+        "F": 0.51959,
+        "sav": -31579.66,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 98,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 1331,
+        "F": 0.52253,
+        "sav": -31010.41,
+        "eqos_backend": "TI-C-precise"
+      }
+    ]
+  },
+  "old_unrestricted_RR_eqos": {
+    "n": 3143,
+    "mean_savings_pct": -86.82734936994008,
+    "n_precision_infeasible_selections": 19,
+    "n_negative_savings": 19,
+    "min_savings": -32199.105766093726,
+    "rows": [
+      {
+        "family": "QFT",
+        "variant": 7,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 13187,
+        "F": 0.70652,
+        "sav": -48.45,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 40,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 399295,
+        "F": 0.70119,
+        "sav": -48.357,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 48,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 14254,
+        "F": 0.70628,
+        "sav": -48.424,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 58,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 274327,
+        "F": 0.70144,
+        "sav": -48.529,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 79,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 14582,
+        "F": 0.70621,
+        "sav": -48.417,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 84,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 376638,
+        "F": 0.70123,
+        "sav": -48.503,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "QFT",
+        "variant": 89,
+        "tau": 0.7,
+        "backend": "SC-B-lowpower",
+        "s_used": 256,
+        "s_req": 14254,
+        "F": 0.70628,
+        "sav": -48.424,
+        "eqos_backend": "SC-A-fast"
+      },
+      {
+        "family": "Grover",
+        "variant": 14,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 17548,
+        "F": 0.50621,
+        "sav": -31325.488,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 18,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 163604,
+        "F": 0.50203,
+        "sav": -31331.841,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 26,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 2905,
+        "F": 0.51526,
+        "sav": -31560.301,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 38,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 3189,
+        "F": 0.51456,
+        "sav": -31270.786,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 40,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 2995,
+        "F": 0.51502,
+        "sav": -31461.188,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 60,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 1399,
+        "F": 0.52197,
+        "sav": -32199.106,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 72,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 3328,
+        "F": 0.51425,
+        "sav": -31149.322,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 76,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 152127,
+        "F": 0.50211,
+        "sav": -31362.004,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 80,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 2420,
+        "F": 0.51671,
+        "sav": -30790.807,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 84,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 2271,
+        "F": 0.51725,
+        "sav": -31998.115,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 90,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 1760,
+        "F": 0.51959,
+        "sav": -31579.66,
+        "eqos_backend": "TI-C-precise"
+      },
+      {
+        "family": "Grover",
+        "variant": 98,
+        "tau": 0.5,
+        "backend": "SC-A-fast",
+        "s_used": 256,
+        "s_req": 1331,
+        "F": 0.52253,
+        "sav": -31010.41,
+        "eqos_backend": "TI-C-precise"
+      }
+    ]
+  },
+  "fixed_RR_mean_savings_pct": 33.40046011066101,
+  "fixed_RR_n": 3143
+}

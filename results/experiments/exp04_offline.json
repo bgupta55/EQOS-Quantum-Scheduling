@@ -1,0 +1,1804 @@
+{
+  "run1_ibm_fez": {
+    "timestamp": "2026-09-21T00:38:15Z",
+    "rows": [
+      {
+        "circuit": "GHZ-3q",
+        "shots": 1024,
+        "measured": 0.9648,
+        "wilson95": [
+          0.9517138089679261,
+          0.9744990731590103
+        ],
+        "transpiled": {
+          "n1q": 15,
+          "n2q": 2,
+          "depth": 9
+        },
+        "logical": {
+          "n1q": 1,
+          "n2q": 2,
+          "m": 3
+        },
+        "pred_json(device mean, logical counts, SPAM=0.9809)": 0.8761,
+        "pred_recomputed_logical": 0.876112280968438,
+        "pred_device_transpiled(1q counts include virtual rz)": 0.7948253651907861,
+        "pred_device_transpiled_spam0.990(stored-script-value)": 0.8170450154222381,
+        "pred_profile_SCA_logical": 0.9693282529559103,
+        "pred_profile_SCA_transpiled": 0.9686499436569205,
+        "proxy_metric_flag": null,
+        "gap_pp|pred_json(device mean, logical counts, SPAM=0.9809)": -8.870000000000001,
+        "gap_pp|pred_recomputed_logical": -8.868771903156203,
+        "gap_pp|pred_device_transpiled(1q counts include virtual rz)": -16.997463480921393,
+        "gap_pp|pred_device_transpiled_spam0.990(stored-script-value)": -14.775498457776193,
+        "gap_pp|pred_profile_SCA_logical": 0.4528252955910306,
+        "gap_pp|pred_profile_SCA_transpiled": 0.3849943656920485
+      },
+      {
+        "circuit": "GHZ-5q",
+        "shots": 1024,
+        "measured": 0.8701,
+        "wilson95": [
+          0.848135616245607,
+          0.8893322037672268
+        ],
+        "transpiled": {
+          "n1q": 27,
+          "n2q": 4,
+          "depth": 20
+        },
+        "logical": {
+          "n1q": 1,
+          "n2q": 4,
+          "m": 5
+        },
+        "pred_json(device mean, logical counts, SPAM=0.9809)": 0.7879,
+        "pred_recomputed_logical": 0.7879457889423745,
+        "pred_device_transpiled(1q counts include virtual rz)": 0.6575993709334262,
+        "pred_device_transpiled_spam0.990(stored-script-value)": 0.6885230755313814,
+        "pred_profile_SCA_logical": 0.9443660745635848,
+        "pred_profile_SCA_transpiled": 0.9431391656572572,
+        "proxy_metric_flag": null,
+        "gap_pp|pred_json(device mean, logical counts, SPAM=0.9809)": -8.219999999999994,
+        "gap_pp|pred_recomputed_logical": -8.215421105762545,
+        "gap_pp|pred_device_transpiled(1q counts include virtual rz)": -21.250062906657373,
+        "gap_pp|pred_device_transpiled_spam0.990(stored-script-value)": -18.157692446861862,
+        "gap_pp|pred_profile_SCA_logical": 7.4266074563584805,
+        "gap_pp|pred_profile_SCA_transpiled": 7.3039165657257215
+      },
+      {
+        "circuit": "BV-4q",
+        "shots": 1024,
+        "measured": 0.9531,
+        "wilson95": [
+          0.9383989630006521,
+          0.964464014534849
+        ],
+        "transpiled": {
+          "n1q": 16,
+          "n2q": 2,
+          "depth": 9
+        },
+        "logical": {
+          "n1q": 7,
+          "n2q": 2,
+          "m": 4
+        },
+        "pred_json(device mean, logical counts, SPAM=0.9809)": 0.8243,
+        "pred_recomputed_logical": 0.8242901128012518,
+        "pred_device_transpiled(1q counts include virtual rz)": 0.7742744273669971,
+        "pred_device_transpiled_spam0.990(stored-script-value)": 0.803268255656143,
+        "pred_profile_SCA_logical": 0.9641923033732728,
+        "pred_profile_SCA_transpiled": 0.9637585036039389,
+        "proxy_metric_flag": null,
+        "gap_pp|pred_json(device mean, logical counts, SPAM=0.9809)": -12.879999999999992,
+        "gap_pp|pred_recomputed_logical": -12.88098871987482,
+        "gap_pp|pred_device_transpiled(1q counts include virtual rz)": -17.88255726330028,
+        "gap_pp|pred_device_transpiled_spam0.990(stored-script-value)": -14.983174434385694,
+        "gap_pp|pred_profile_SCA_logical": 1.1092303373272827,
+        "gap_pp|pred_profile_SCA_transpiled": 1.065850360393894
+      },
+      {
+        "circuit": "DJ-3q",
+        "shots": 1024,
+        "measured": 0.9951,
+        "wilson95": [
+          0.9886208639491003,
+          0.9979126050390441
+        ],
+        "transpiled": {
+          "n1q": 16,
+          "n2q": 2,
+          "depth": 9
+        },
+        "logical": {
+          "n1q": 6,
+          "n2q": 2,
+          "m": 3
+        },
+        "pred_json(device mean, logical counts, SPAM=0.9809)": 0.8462,
+        "pred_recomputed_logical": 0.8461685763772071,
+        "pred_device_transpiled(1q counts include virtual rz)": 0.7893164305846488,
+        "pred_device_transpiled_spam0.990(stored-script-value)": 0.8113820764203465,
+        "pred_profile_SCA_logical": 0.9690859451246662,
+        "pred_profile_SCA_transpiled": 0.9686015111597377,
+        "proxy_metric_flag": "1-P(000) (not a fidelity: any non-zero outcome counted)",
+        "gap_pp|pred_json(device mean, logical counts, SPAM=0.9809)": -14.890000000000004,
+        "gap_pp|pred_recomputed_logical": -14.893142362279288,
+        "gap_pp|pred_device_transpiled(1q counts include virtual rz)": -20.578356941535112,
+        "gap_pp|pred_device_transpiled_spam0.990(stored-script-value)": -18.371792357965344,
+        "gap_pp|pred_profile_SCA_logical": -2.6014054875333814,
+        "gap_pp|pred_profile_SCA_transpiled": -2.649848884026229
+      },
+      {
+        "circuit": "QFT-3q",
+        "shots": 1024,
+        "measured": 0.876,
+        "wilson95": [
+          0.8543720749511615,
+          0.89477069735739
+        ],
+        "transpiled": {
+          "n1q": 48,
+          "n2q": 12,
+          "depth": 41
+        },
+        "logical": {
+          "n1q": 3,
+          "n2q": 3,
+          "m": 3
+        },
+        "pred_json(device mean, logical counts, SPAM=0.9809)": 0.8353,
+        "pred_recomputed_logical": 0.8353012495802775,
+        "pred_device_transpiled(1q counts include virtual rz)": 0.4506484410322342,
+        "pred_device_transpiled_spam0.990(stored-script-value)": 0.4632464923471691,
+        "pred_profile_SCA_logical": 0.961477471973504,
+        "pred_profile_SCA_transpiled": 0.8924152339191478,
+        "proxy_metric_flag": "1-P(000) (proxy; ideal output is uniform)",
+        "gap_pp|pred_json(device mean, logical counts, SPAM=0.9809)": -4.069999999999996,
+        "gap_pp|pred_recomputed_logical": -4.0698750419722485,
+        "gap_pp|pred_device_transpiled(1q counts include virtual rz)": -42.53515589677658,
+        "gap_pp|pred_device_transpiled_spam0.990(stored-script-value)": -41.27535076528309,
+        "gap_pp|pred_profile_SCA_logical": 8.547747197350397,
+        "gap_pp|pred_profile_SCA_transpiled": 1.6415233919147787
+      },
+      {
+        "circuit": "Grover-2q",
+        "shots": 1024,
+        "measured": 0.9219,
+        "wilson95": [
+          0.9038161884671028,
+          0.9367803768245706
+        ],
+        "transpiled": {
+          "n1q": 18,
+          "n2q": 2,
+          "depth": 12
+        },
+        "logical": {
+          "n1q": 6,
+          "n2q": 3,
+          "m": 2
+        },
+        "pred_json(device mean, logical counts, SPAM=0.9809)": 0.8339,
+        "pred_recomputed_logical": 0.8339454311717619,
+        "pred_device_transpiled(1q counts include virtual rz)": 0.7935352451745378,
+        "pred_device_transpiled_spam0.990(stored-script-value)": 0.8082562382491478,
+        "pred_profile_SCA_logical": 0.9661640779534361,
+        "pred_profile_SCA_transpiled": 0.9733715109850507,
+        "proxy_metric_flag": null,
+        "gap_pp|pred_json(device mean, logical counts, SPAM=0.9809)": -8.800000000000008,
+        "gap_pp|pred_recomputed_logical": -8.795456882823816,
+        "gap_pp|pred_device_transpiled(1q counts include virtual rz)": -12.836475482546227,
+        "gap_pp|pred_device_transpiled_spam0.990(stored-script-value)": -11.364376175085223,
+        "gap_pp|pred_profile_SCA_logical": 4.426407795343601,
+        "gap_pp|pred_profile_SCA_transpiled": 5.147151098505065
+      }
+    ],
+    "device_char": {
+      "backend_name": "ibm_fez",
+      "num_qubits": 156,
+      "basis_gates": [
+        "cz",
+        "id",
+        "rz",
+        "sx",
+        "x",
+        "xslow"
+      ],
+      "processor_family": "IBM Heron r2",
+      "mean_1q_fidelity": 0.993069,
+      "mean_2q_fidelity": 0.966773,
+      "mean_spam_fidelity": 0.980943,
+      "mean_T1_us": 131.5,
+      "mean_T2_us": 97.8,
+      "mean_1q_gate_time_ns": 24.0,
+      "mean_2q_gate_time_ns": 68.4,
+      "characterisation_date": "2026-09-21 05:28:24+05:30"
+    }
+  },
+  "run1_summary_all6": {
+    "pred_json(device mean, logical counts, SPAM=0.9809)": {
+      "n": 6,
+      "mean_signed_pp": -9.621666666666664,
+      "sd_pp": 3.8052038929164724,
+      "MAE_pp": 9.621666666666664,
+      "n_conservative(pred<=meas)": 6,
+      "bootstrap95_mean": [
+        -12.428333333333335,
+        -7.01833333333333
+      ]
+    },
+    "pred_recomputed_logical": {
+      "n": 6,
+      "mean_signed_pp": -9.620609335978154,
+      "sd_pp": 3.8068627372602557,
+      "MAE_pp": 9.620609335978154,
+      "n_conservative(pred<=meas)": 6,
+      "bootstrap95_mean": [
+        -12.428548965883174,
+        -7.016915305729654
+      ]
+    },
+    "pred_device_transpiled(1q counts include virtual rz)": {
+      "n": 6,
+      "mean_signed_pp": -22.01334532862283,
+      "sd_pp": 10.490223273548443,
+      "MAE_pp": 22.01334532862283,
+      "n_conservative(pred<=meas)": 6,
+      "bootstrap95_mean": [
+        -30.658156526410902,
+        -16.222169915178096
+      ]
+    },
+    "pred_device_transpiled_spam0.990(stored-script-value)": {
+      "n": 6,
+      "mean_signed_pp": -19.821314106226236,
+      "sd_pp": 10.82157187755915,
+      "MAE_pp": 19.821314106226236,
+      "n_conservative(pred<=meas)": 6,
+      "bootstrap95_mean": [
+        -28.659419590996084,
+        -14.202156695060149
+      ]
+    },
+    "pred_profile_SCA_logical": {
+      "n": 6,
+      "mean_signed_pp": 3.226902099072902,
+      "sd_pp": 4.325203733686219,
+      "MAE_pp": 4.094037261584028,
+      "n_conservative(pred<=meas)": 1,
+      "bootstrap95_mean": [
+        0.19740777111277494,
+        6.324847023224051
+      ]
+    },
+    "pred_profile_SCA_transpiled": {
+      "n": 6,
+      "mean_signed_pp": 2.14893114970088,
+      "sd_pp": 3.5534064478959033,
+      "MAE_pp": 3.032214111042956,
+      "n_conservative(pred<=meas)": 1,
+      "bootstrap95_mean": [
+        -0.3387344703649209,
+        4.826395220023312
+      ]
+    }
+  },
+  "run1_summary_valid_metric_only(GHZ3,GHZ5,BV,Grover)": {
+    "pred_json(device mean, logical counts, SPAM=0.9809)": {
+      "n": 4,
+      "mean_signed_pp": -9.692499999999999,
+      "sd_pp": 2.1448756762727883,
+      "MAE_pp": 9.692499999999999,
+      "n_conservative(pred<=meas)": 4,
+      "bootstrap95_mean": [
+        -11.859999999999996,
+        -8.382499999999995
+      ]
+    },
+    "pred_recomputed_logical": {
+      "n": 4,
+      "mean_signed_pp": -9.690159652904345,
+      "sd_pp": 2.147200875502466,
+      "MAE_pp": 9.690159652904345,
+      "n_conservative(pred<=meas)": 4,
+      "bootstrap95_mean": [
+        -11.85960576061207,
+        -8.378758805110959
+      ]
+    },
+    "pred_device_transpiled(1q counts include virtual rz)": {
+      "n": 4,
+      "mean_signed_pp": -17.24163978335632,
+      "sd_pp": 3.461373799293895,
+      "MAE_pp": 17.24163978335632,
+      "n_conservative(pred<=meas)": 4,
+      "bootstrap95_mean": [
+        -20.186913050223378,
+        -14.097995927734742
+      ]
+    },
+    "pred_device_transpiled_spam0.990(stored-script-value)": {
+      "n": 4,
+      "mean_signed_pp": -14.820185378527242,
+      "sd_pp": 2.7754959337623464,
+      "MAE_pp": 14.820185378527242,
+      "n_conservative(pred<=meas)": 4,
+      "bootstrap95_mean": [
+        -17.312143949590446,
+        -12.269075739910342
+      ]
+    },
+    "pred_profile_SCA_logical": {
+      "n": 4,
+      "mean_signed_pp": 3.3537677211550987,
+      "sd_pp": 3.224489378761896,
+      "MAE_pp": 3.3537677211550987,
+      "n_conservative(pred<=meas)": 0,
+      "bootstrap95_mean": [
+        0.7810278164591566,
+        5.926507625851041
+      ]
+    },
+    "pred_profile_SCA_transpiled": {
+      "n": 4,
+      "mean_signed_pp": 3.475478097579182,
+      "sd_pp": 3.307004044714817,
+      "MAE_pp": 3.475478097579182,
+      "n_conservative(pred<=meas)": 0,
+      "bootstrap95_mean": [
+        0.7254223630429713,
+        6.225533832115393
+      ]
+    }
+  },
+  "run1_json_reproduction_max_abs_diff": 4.578894237450282e-05,
+  "run2_ibm_kingston": {
+    "timestamp": "2026-09-21T05:23:18Z",
+    "rows": [
+      {
+        "circuit": "GHZ-3q",
+        "measured": 0.9688,
+        "wilson95": [
+          0.956217866801528,
+          0.9777783168558869
+        ],
+        "method": "P(000) + P(111)",
+        "transpiled": {
+          "n1q": 15,
+          "n2q": 2,
+          "depth": 9
+        },
+        "logical": {
+          "n1q": 1,
+          "n2q": 2,
+          "m": 3
+        },
+        "pred_json_hw_chars": 0.8981,
+        "pred_recomputed_hw_logical": 0.8981022956418986,
+        "pred_hw_transpiled": 0.6788324515864788,
+        "pred_json_SCA": 0.9752,
+        "pred_json_TIC": 0.989,
+        "pred_SCA_recomputed_logical": 0.9693282529559103,
+        "pred_SCA_transpiled": 0.9686499436569205,
+        "proxy_metric_flag": null,
+        "gap_pp|pred_json_hw_chars": -7.0699999999999985,
+        "gap_pp|pred_recomputed_hw_logical": -7.069770435810141,
+        "gap_pp|pred_hw_transpiled": -28.996754841352125,
+        "gap_pp|pred_json_SCA": 0.6399999999999961,
+        "gap_pp|pred_SCA_recomputed_logical": 0.05282529559103022,
+        "gap_pp|pred_SCA_transpiled": -0.015005634307951876,
+        "gap_pp|pred_json_TIC": 2.0199999999999996
+      },
+      {
+        "circuit": "GHZ-5q",
+        "measured": 0.7227,
+        "wilson95": [
+          0.6944423718019865,
+          0.7492058154352854
+        ],
+        "method": "P(00000) + P(11111)",
+        "transpiled": {
+          "n1q": 27,
+          "n2q": 4,
+          "depth": 20
+        },
+        "logical": {
+          "n1q": 1,
+          "n2q": 4,
+          "m": 5
+        },
+        "pred_json_hw_chars": 0.831,
+        "pred_recomputed_hw_logical": 0.8309509253861846,
+        "pred_hw_transpiled": 0.49410031071594956,
+        "pred_json_SCA": 0.9558,
+        "pred_json_TIC": 0.9811,
+        "pred_SCA_recomputed_logical": 0.9443660745635848,
+        "pred_SCA_transpiled": 0.9431391656572572,
+        "proxy_metric_flag": null,
+        "gap_pp|pred_json_hw_chars": 10.829999999999995,
+        "gap_pp|pred_recomputed_hw_logical": 10.825092538618463,
+        "gap_pp|pred_hw_transpiled": -22.859968928405046,
+        "gap_pp|pred_json_SCA": 23.31,
+        "gap_pp|pred_SCA_recomputed_logical": 22.166607456358477,
+        "gap_pp|pred_SCA_transpiled": 22.04391656572572,
+        "gap_pp|pred_json_TIC": 25.839999999999996
+      },
+      {
+        "circuit": "GHZ-7q",
+        "measured": 0.7012,
+        "wilson95": [
+          0.6724260308710059,
+          0.7284139979486346
+        ],
+        "method": "P(0000000) + P(1111111)",
+        "transpiled": {
+          "n1q": 39,
+          "n2q": 6,
+          "depth": 28
+        },
+        "logical": {
+          "n1q": 1,
+          "n2q": 6,
+          "m": 7
+        },
+        "pred_json_hw_chars": 0.7688,
+        "pred_recomputed_hw_logical": 0.7688204826451891,
+        "pred_hw_transpiled": 0.3596397262373612,
+        "pred_json_SCA": 0.9368,
+        "pred_json_TIC": 0.9733,
+        "pred_SCA_recomputed_logical": 0.920046723147766,
+        "pred_SCA_transpiled": 0.9183002503861366,
+        "proxy_metric_flag": null,
+        "gap_pp|pred_json_hw_chars": 6.76,
+        "gap_pp|pred_recomputed_hw_logical": 6.762048264518905,
+        "gap_pp|pred_hw_transpiled": -34.156027376263886,
+        "gap_pp|pred_json_SCA": 23.55999999999999,
+        "gap_pp|pred_SCA_recomputed_logical": 21.884672314776598,
+        "gap_pp|pred_SCA_transpiled": 21.710025038613658,
+        "gap_pp|pred_json_TIC": 27.21
+      },
+      {
+        "circuit": "BV-4q",
+        "measured": 0.9619,
+        "wilson95": [
+          0.9483597020157442,
+          0.9720157039633333
+        ],
+        "method": "bits [4:2] == '101' (secret bitstring, any ancilla value)",
+        "transpiled": {
+          "n1q": 16,
+          "n2q": 2,
+          "depth": 9
+        },
+        "logical": {
+          "n1q": 7,
+          "n2q": 2,
+          "m": 5
+        },
+        "pred_json_hw_chars": 0.7812,
+        "pred_recomputed_hw_logical": 0.7811706808848201,
+        "pred_hw_transpiled": 0.6525265041439995,
+        "pred_json_SCA": 0.9648,
+        "pred_json_TIC": 0.9828,
+        "pred_SCA_recomputed_logical": 0.9593713418564064,
+        "pred_SCA_transpiled": 0.9589397110859192,
+        "proxy_metric_flag": null,
+        "gap_pp|pred_json_hw_chars": -18.069999999999997,
+        "gap_pp|pred_recomputed_hw_logical": -18.072931911517987,
+        "gap_pp|pred_hw_transpiled": -30.93734958560005,
+        "gap_pp|pred_json_SCA": 0.29000000000000137,
+        "gap_pp|pred_SCA_recomputed_logical": -0.25286581435935984,
+        "gap_pp|pred_SCA_transpiled": -0.2960288914080733,
+        "gap_pp|pred_json_TIC": 2.090000000000003
+      },
+      {
+        "circuit": "DJ-3q",
+        "measured": 0.999,
+        "wilson95": [
+          0.9944891785823395,
+          0.9998275919362836
+        ],
+        "method": "1 - P(0000): balanced oracle classified correctly",
+        "transpiled": {
+          "n1q": 16,
+          "n2q": 2,
+          "depth": 9
+        },
+        "logical": {
+          "n1q": 6,
+          "n2q": 2,
+          "m": 4
+        },
+        "pred_json_hw_chars": 0.8048,
+        "pred_recomputed_hw_logical": 0.8047661441609287,
+        "pred_hw_transpiled": 0.6589293203498389,
+        "pred_json_SCA": 0.9698,
+        "pred_json_TIC": 0.9858,
+        "pred_SCA_recomputed_logical": 0.9642405153990428,
+        "pred_SCA_transpiled": 0.9637585036039389,
+        "proxy_metric_flag": "1-P(0000)",
+        "gap_pp|pred_json_hw_chars": -19.420000000000005,
+        "gap_pp|pred_recomputed_hw_logical": -19.423385583907127,
+        "gap_pp|pred_hw_transpiled": -34.00706796501611,
+        "gap_pp|pred_json_SCA": -2.9200000000000004,
+        "gap_pp|pred_SCA_recomputed_logical": -3.4759484600957236,
+        "gap_pp|pred_SCA_transpiled": -3.524149639606111,
+        "gap_pp|pred_json_TIC": -1.319999999999999
+      },
+      {
+        "circuit": "RepCode-3q",
+        "measured": 0.9824,
+        "wilson95": [
+          0.9723852455813228,
+          0.9888524934327666
+        ],
+        "method": "P(000): encoded |0> state preserved",
+        "transpiled": {
+          "n1q": 12,
+          "n2q": 2,
+          "depth": 9
+        },
+        "logical": {
+          "n1q": 0,
+          "n2q": 2,
+          "m": 3
+        },
+        "pred_json_hw_chars": 0.9162,
+        "pred_recomputed_hw_logical": 0.9162392516278723,
+        "pred_hw_transpiled": 0.7207951488665525,
+        "pred_json_SCA": 0.9752,
+        "pred_json_TIC": 0.989,
+        "pred_SCA_recomputed_logical": 0.969376721792,
+        "pred_SCA_transpiled": 0.968795255679429,
+        "proxy_metric_flag": null,
+        "gap_pp|pred_json_hw_chars": -6.620000000000004,
+        "gap_pp|pred_recomputed_hw_logical": -6.616074837212771,
+        "gap_pp|pred_hw_transpiled": -26.160485113344755,
+        "gap_pp|pred_json_SCA": -0.7200000000000095,
+        "gap_pp|pred_SCA_recomputed_logical": -1.3023278208000089,
+        "gap_pp|pred_SCA_transpiled": -1.3604744320571016,
+        "gap_pp|pred_json_TIC": 0.6599999999999939
+      },
+      {
+        "circuit": "QAOA-3q",
+        "measured": 0.3291,
+        "wilson95": [
+          0.30100696511382297,
+          0.3584735929277447
+        ],
+        "method": "Max-outcome probability (dominant bitstring in QAOA output)",
+        "transpiled": {
+          "n1q": 29,
+          "n2q": 4,
+          "depth": 26
+        },
+        "logical": {
+          "n1q": 7,
+          "n2q": 4,
+          "m": 3
+        },
+        "pred_json_hw_chars": 0.7516,
+        "pred_recomputed_hw_logical": 0.7515505717475591,
+        "pred_hw_transpiled": 0.48409467635894265,
+        "pred_json_SCA": 0.9648,
+        "pred_json_TIC": 0.9867,
+        "pred_SCA_recomputed_logical": 0.9535949093735843,
+        "pred_SCA_transpiled": 0.9525465054908102,
+        "proxy_metric_flag": "max-outcome probability (not a fidelity)",
+        "gap_pp|pred_json_hw_chars": 42.25000000000001,
+        "gap_pp|pred_recomputed_hw_logical": 42.245057174755914,
+        "gap_pp|pred_hw_transpiled": 15.499467635894264,
+        "gap_pp|pred_json_SCA": 63.56999999999999,
+        "gap_pp|pred_SCA_recomputed_logical": 62.44949093735843,
+        "gap_pp|pred_SCA_transpiled": 62.344650549081024,
+        "gap_pp|pred_json_TIC": 65.75999999999999
+      },
+      {
+        "circuit": "VQE-3q",
+        "measured": 0.3398,
+        "wilson95": [
+          0.31147950103590794,
+          0.36940513621447546
+        ],
+        "method": "Max-outcome probability (dominant bitstring in VQE output)",
+        "transpiled": {
+          "n1q": 24,
+          "n2q": 2,
+          "depth": 14
+        },
+        "logical": {
+          "n1q": 6,
+          "n2q": 2,
+          "m": 3
+        },
+        "pred_json_hw_chars": 0.8127,
+        "pred_recomputed_hw_logical": 0.8126627884765555,
+        "pred_hw_transpiled": 0.5670414640133398,
+        "pred_json_SCA": 0.9747,
+        "pred_json_TIC": 0.9887,
+        "pred_SCA_recomputed_logical": 0.9690859451246662,
+        "pred_SCA_transpiled": 0.9682141383505997,
+        "proxy_metric_flag": "max-outcome probability (not a fidelity)",
+        "gap_pp|pred_json_hw_chars": 47.29,
+        "gap_pp|pred_recomputed_hw_logical": 47.28627884765555,
+        "gap_pp|pred_hw_transpiled": 22.72414640133398,
+        "gap_pp|pred_json_SCA": 63.49,
+        "gap_pp|pred_SCA_recomputed_logical": 62.92859451246662,
+        "gap_pp|pred_SCA_transpiled": 62.84141383505997,
+        "gap_pp|pred_json_TIC": 64.89
+      },
+      {
+        "circuit": "QFT-3q",
+        "measured": 0.8672,
+        "wilson95": [
+          0.8450225627473823,
+          0.8866077811175926
+        ],
+        "method": "1 - P(000): QFT of |000> \u2192 uniform output (non-zero states)",
+        "transpiled": {
+          "n1q": 48,
+          "n2q": 12,
+          "depth": 41
+        },
+        "logical": {
+          "n1q": 3,
+          "n2q": 3,
+          "m": 3
+        },
+        "pred_json_hw_chars": 0.8382,
+        "pred_recomputed_hw_logical": 0.8381564558773817,
+        "pred_hw_transpiled": 0.26234654633728055,
+        "pred_json_SCA": 0.9701,
+        "pred_json_TIC": 0.9879,
+        "pred_SCA_recomputed_logical": 0.961477471973504,
+        "pred_SCA_transpiled": 0.8924152339191478,
+        "proxy_metric_flag": "1-P(000)",
+        "gap_pp|pred_json_hw_chars": -2.9000000000000026,
+        "gap_pp|pred_recomputed_hw_logical": -2.9043544122618226,
+        "gap_pp|pred_hw_transpiled": -60.48534536627195,
+        "gap_pp|pred_json_SCA": 10.29,
+        "gap_pp|pred_SCA_recomputed_logical": 9.4277471973504,
+        "gap_pp|pred_SCA_transpiled": 2.5215233919147817,
+        "gap_pp|pred_json_TIC": 12.070000000000004
+      },
+      {
+        "circuit": "Grover-2q",
+        "measured": 0.7568,
+        "wilson95": [
+          0.7296322633820734,
+          0.782119812246885
+        ],
+        "method": "P(11): Grover target state",
+        "transpiled": {
+          "n1q": 18,
+          "n2q": 3,
+          "depth": 12
+        },
+        "logical": {
+          "n1q": 6,
+          "n2q": 3,
+          "m": 2
+        },
+        "pred_json_hw_chars": 0.7971,
+        "pred_recomputed_hw_logical": 0.7971067950702648,
+        "pred_hw_transpiled": 0.6270749806826265,
+        "pred_json_SCA": 0.9747,
+        "pred_json_TIC": 0.9907,
+        "pred_SCA_recomputed_logical": 0.9661640779534361,
+        "pred_SCA_transpiled": 0.9655845388971704,
+        "proxy_metric_flag": null,
+        "gap_pp|pred_json_hw_chars": 4.03,
+        "gap_pp|pred_recomputed_hw_logical": 4.0306795070264805,
+        "gap_pp|pred_hw_transpiled": -12.972501931737357,
+        "gap_pp|pred_json_SCA": 21.79,
+        "gap_pp|pred_SCA_recomputed_logical": 20.936407795343605,
+        "gap_pp|pred_SCA_transpiled": 20.87845388971704,
+        "gap_pp|pred_json_TIC": 23.39
+      }
+    ],
+    "device_char": {
+      "backend_name": "ibm_kingston",
+      "num_qubits": 156,
+      "processor_family": "Heron",
+      "basis_gates": [
+        "cz",
+        "id",
+        "rz",
+        "sx",
+        "x",
+        "xslow"
+      ],
+      "mean_1q_error": 0.019795,
+      "mean_2q_error": 0.028673,
+      "mean_1q_fidelity": 0.980205,
+      "mean_2q_fidelity": 0.971327,
+      "mean_readout_error": 0.009717,
+      "mean_spam_fidelity": 0.990283,
+      "mean_T1_us": 253.0,
+      "mean_T2_us": 200.0,
+      "mean_1q_gate_time_ns": 32000000000.0,
+      "mean_2q_gate_time_ns": 68431818181.8,
+      "characterisation_date": "2026-09-21 10:37:30+05:30"
+    }
+  },
+  "run2_summary_all10": {
+    "pred_json_hw_chars": {
+      "n": 10,
+      "mean_signed_pp": 5.708,
+      "sd_pp": 22.80521860354677,
+      "MAE_pp": 16.524,
+      "n_conservative(pred<=meas)": 5,
+      "bootstrap95_mean": [
+        -6.7714250000000025,
+        19.52384999999999
+      ]
+    },
+    "pred_recomputed_hw_logical": {
+      "n": 10,
+      "mean_signed_pp": 5.706263915186547,
+      "sd_pp": 22.80415409765634,
+      "MAE_pp": 16.523567351328516,
+      "n_conservative(pred<=meas)": 5,
+      "bootstrap95_mean": [
+        -6.772043288686324,
+        19.52243357672521
+      ]
+    },
+    "pred_hw_transpiled": {
+      "n": 10,
+      "mean_signed_pp": -21.235188707076304,
+      "sd_pp": 24.499537800741614,
+      "MAE_pp": 28.879911514521957,
+      "n_conservative(pred<=meas)": 8,
+      "bootstrap95_mean": [
+        -35.00269067065589,
+        -6.574993448702007
+      ]
+    },
+    "pred_json_SCA": {
+      "n": 10,
+      "mean_signed_pp": 20.329999999999995,
+      "sd_pp": 25.005982395330033,
+      "MAE_pp": 21.058,
+      "n_conservative(pred<=meas)": 2,
+      "bootstrap95_mean": [
+        6.840424999999996,
+        35.59947499999999
+      ]
+    },
+    "pred_SCA_recomputed_logical": {
+      "n": 10,
+      "mean_signed_pp": 19.481520341399005,
+      "sd_pp": 24.890892001443532,
+      "MAE_pp": 20.487748760450025,
+      "n_conservative(pred<=meas)": 3,
+      "bootstrap95_mean": [
+        6.060561666778089,
+        34.69979349109484
+      ]
+    },
+    "pred_SCA_transpiled": {
+      "n": 10,
+      "mean_signed_pp": 18.714432467273294,
+      "sd_pp": 25.27072232306723,
+      "MAE_pp": 19.75356418674914,
+      "n_conservative(pred<=meas)": 4,
+      "bootstrap95_mean": [
+        5.378229585698976,
+        33.824060179896875
+      ]
+    },
+    "pred_json_TIC": {
+      "n": 10,
+      "mean_signed_pp": 22.260999999999996,
+      "sd_pp": 25.146375241330066,
+      "MAE_pp": 22.524999999999995,
+      "n_conservative(pred<=meas)": 1,
+      "bootstrap95_mean": [
+        8.610650000000001,
+        37.59807499999999
+      ]
+    }
+  },
+  "run2_summary_valid_metric_only(GHZ3,GHZ5,GHZ7,BV,RepCode,Grover)": {
+    "pred_json_hw_chars": {
+      "n": 6,
+      "mean_signed_pp": -1.6900000000000006,
+      "sd_pp": 10.792821688511301,
+      "MAE_pp": 8.896666666666667,
+      "n_conservative(pred<=meas)": 3,
+      "bootstrap95_mean": [
+        -10.115,
+        5.654999999999997
+      ]
+    },
+    "pred_recomputed_hw_logical": {
+      "n": 6,
+      "mean_signed_pp": -1.6901594790628416,
+      "sd_pp": 10.792584827062736,
+      "MAE_pp": 8.896099582450793,
+      "n_conservative(pred<=meas)": 3,
+      "bootstrap95_mean": [
+        -10.114816190743433,
+        5.653426965449263
+      ]
+    },
+    "pred_hw_transpiled": {
+      "n": 6,
+      "mean_signed_pp": -26.01384796278387,
+      "sd_pp": 7.476347356781822,
+      "MAE_pp": 26.01384796278387,
+      "n_conservative(pred<=meas)": 6,
+      "bootstrap95_mean": [
+        -30.890665646404127,
+        -20.114232627005766
+      ]
+    },
+    "pred_json_SCA": {
+      "n": 6,
+      "mean_signed_pp": 11.47833333333333,
+      "sd_pp": 12.519848907501506,
+      "MAE_pp": 11.718333333333334,
+      "n_conservative(pred<=meas)": 1,
+      "bootstrap95_mean": [
+        3.536666666666665,
+        19.40333333333333
+      ]
+    },
+    "pred_SCA_recomputed_logical": {
+      "n": 6,
+      "mean_signed_pp": 10.58088653781839,
+      "sd_pp": 12.154524833575337,
+      "MAE_pp": 11.099284416204847,
+      "n_conservative(pred<=meas)": 2,
+      "bootstrap95_mean": [
+        2.910589194361592,
+        18.224995301069693
+      ]
+    },
+    "pred_SCA_transpiled": {
+      "n": 6,
+      "mean_signed_pp": 10.49348108938055,
+      "sd_pp": 12.11964651525544,
+      "MAE_pp": 11.05065074197159,
+      "n_conservative(pred<=meas)": 3,
+      "bootstrap95_mean": [
+        2.8383009739597997,
+        18.098486451305487
+      ]
+    },
+    "pred_json_TIC": {
+      "n": 6,
+      "mean_signed_pp": 13.534999999999998,
+      "sd_pp": 13.15209907201128,
+      "MAE_pp": 13.534999999999998,
+      "n_conservative(pred<=meas)": 0,
+      "bootstrap95_mean": [
+        5.139999999999998,
+        22.15833333333333
+      ]
+    }
+  },
+  "run2_json_reproduction_max_abs_diff_hw": 4.942825244091953e-05,
+  "run2_json_reproduction_max_abs_diff_SCA": 0.016753276852233934,
+  "common_circuits_fez_vs_kingston": {
+    "GHZ-3q": {
+      "fez": 0.9648,
+      "kingston": 0.9688
+    },
+    "GHZ-5q": {
+      "fez": 0.8701,
+      "kingston": 0.7227
+    },
+    "BV-4q": {
+      "fez": 0.9531,
+      "kingston": 0.9619
+    },
+    "DJ-3q": {
+      "fez": 0.9951,
+      "kingston": 0.999
+    },
+    "QFT-3q": {
+      "fez": 0.876,
+      "kingston": 0.8672
+    },
+    "Grover-2q": {
+      "fez": 0.9219,
+      "kingston": 0.7568
+    }
+  },
+  "pooled_profile_SCA_gap_valid_metric_only(10 circuit-runs)": {
+    "n": 10,
+    "mean_signed_pp": 7.690039011153074,
+    "sd_pp": 9.973349800831144,
+    "MAE_pp": 8.001077738184948,
+    "n_conservative(pred<=meas)": 2,
+    "bootstrap95_mean": [
+      2.2171936733023805,
+      13.806922612828053
+    ]
+  },
+  "pooled_device_gap_valid_metric_only(10 circuit-runs)": {
+    "n": 10,
+    "mean_signed_pp": -4.890159548599444,
+    "sd_pp": 9.127679866583557,
+    "MAE_pp": 9.213723610632213,
+    "n_conservative(pred<=meas)": 7,
+    "bootstrap95_mean": [
+      -10.086512006340564,
+      0.6338728177062402
+    ]
+  },
+  "04a_FakeFez_snapshot_error_stats": {
+    "note": "FakeFez = static calibration snapshot shipped with qiskit-ibm-runtime 0.49.0 (not live ibm_fez). Shows mean-vs-median gap only.",
+    "cz": {
+      "n": 352,
+      "median": 0.0039033828523107883,
+      "mean": 0.045112061806058645,
+      "max": 1.0,
+      "p95": 0.03620342339699657
+    },
+    "sx": {
+      "n": 156,
+      "median": 0.00022868757107977525,
+      "mean": 0.0002870872629996398,
+      "max": 0.0024882718330712763,
+      "p95": 0.0006650720021522525
+    },
+    "x": {
+      "n": 156,
+      "median": 0.00022868757107977525,
+      "mean": 0.0002870872629996398,
+      "max": 0.0024882718330712763,
+      "p95": 0.0006650720021522525
+    },
+    "measure": {
+      "n": 156,
+      "median": 0.007568359375,
+      "mean": 0.01324149889823718,
+      "max": 0.10595703125,
+      "p95": 0.04803466796875
+    }
+  },
+  "04c_realism_sensitivity": {
+    "SC_x1|TI_x1|HW": {
+      "tag": "SC x1, TI-C eps2 x1, hardware-only",
+      "N_instances": 3300,
+      "N_feasible": 3143,
+      "share_no_feasible": 0.047575757575757605,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.7": {
+          "feasible": 1043,
+          "total": 1100,
+          "share_infeasible": 0.05181818181818176
+        },
+        "0.85": {
+          "feasible": 1000,
+          "total": 1100,
+          "share_infeasible": 0.09090909090909094
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 2.3657575757575757,
+      "mean_n_precision_feasible_candidates": 2.3439393939393938,
+      "EQOS_backend_share": {
+        "SC-B-lowpower": 1990,
+        "SC-A-fast": 502,
+        "TI-C-precise": 651
+      },
+      "EQOS_shots": {
+        "256": 2180,
+        "1024": 549,
+        "512": 414
+      },
+      "no_feasible_by_family": {
+        "QFT-16q": 157
+      },
+      "savings_vs_Fidelity-first": 78.93598662989123,
+      "savings_vs_Cost-first": 4.540385158844967,
+      "savings_vs_Time-first": 1.0152792843716936
+    },
+    "SC_x2|TI_x1|HW": {
+      "tag": "SC eps2 x2, TI-C x1, hardware-only",
+      "N_instances": 3300,
+      "N_feasible": 3143,
+      "share_no_feasible": 0.047575757575757605,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.7": {
+          "feasible": 1043,
+          "total": 1100,
+          "share_infeasible": 0.05181818181818176
+        },
+        "0.85": {
+          "feasible": 1000,
+          "total": 1100,
+          "share_infeasible": 0.09090909090909094
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 2.0493939393939393,
+      "mean_n_precision_feasible_candidates": 1.951818181818182,
+      "EQOS_backend_share": {
+        "SC-A-fast": 1069,
+        "TI-C-precise": 1058,
+        "SC-B-lowpower": 1016
+      },
+      "EQOS_shots": {
+        "256": 2178,
+        "512": 463,
+        "1024": 502
+      },
+      "no_feasible_by_family": {
+        "QFT-16q": 157
+      },
+      "savings_vs_Fidelity-first": 65.98589428836716,
+      "savings_vs_Cost-first": 12.203966710336854,
+      "savings_vs_Time-first": 1.9014434232024877
+    },
+    "SC_x4|TI_x1|HW": {
+      "tag": "SC eps2 x4, TI-C x1, hardware-only",
+      "N_instances": 3300,
+      "N_feasible": 3143,
+      "share_no_feasible": 0.047575757575757605,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.7": {
+          "feasible": 1043,
+          "total": 1100,
+          "share_infeasible": 0.05181818181818176
+        },
+        "0.85": {
+          "feasible": 1000,
+          "total": 1100,
+          "share_infeasible": 0.09090909090909094
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 1.652121212121212,
+      "mean_n_precision_feasible_candidates": 1.5327272727272727,
+      "EQOS_backend_share": {
+        "TI-C-precise": 1990,
+        "SC-B-lowpower": 724,
+        "SC-A-fast": 429
+      },
+      "EQOS_shots": {
+        "256": 2181,
+        "1024": 257,
+        "512": 705
+      },
+      "no_feasible_by_family": {
+        "QFT-16q": 157
+      },
+      "savings_vs_Fidelity-first": 36.48811940595291,
+      "savings_vs_Cost-first": 4.344412388065089,
+      "savings_vs_Time-first": 0.7497866797957006
+    },
+    "SC_x8|TI_x1|HW": {
+      "tag": "SC eps2 x8, TI-C x1, hardware-only",
+      "N_instances": 3300,
+      "N_feasible": 3143,
+      "share_no_feasible": 0.047575757575757605,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.7": {
+          "feasible": 1043,
+          "total": 1100,
+          "share_infeasible": 0.05181818181818176
+        },
+        "0.85": {
+          "feasible": 1000,
+          "total": 1100,
+          "share_infeasible": 0.09090909090909094
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 1.293939393939394,
+      "mean_n_precision_feasible_candidates": 1.2506060606060605,
+      "EQOS_backend_share": {
+        "TI-C-precise": 2445,
+        "SC-A-fast": 494,
+        "SC-B-lowpower": 204
+      },
+      "EQOS_shots": {
+        "256": 2197,
+        "1024": 112,
+        "512": 834
+      },
+      "no_feasible_by_family": {
+        "QFT-16q": 157
+      },
+      "savings_vs_Fidelity-first": 22.080998184517238,
+      "savings_vs_Cost-first": 3.2760124265212585,
+      "savings_vs_Time-first": 1.5963774127156058
+    },
+    "SC_x1|TI_x10|HW": {
+      "tag": "SC x1, TI-C eps2 x10, hardware-only",
+      "N_instances": 3300,
+      "N_feasible": 2492,
+      "share_no_feasible": 0.24484848484848487,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 975,
+          "total": 1100,
+          "share_infeasible": 0.11363636363636365
+        },
+        "0.7": {
+          "feasible": 900,
+          "total": 1100,
+          "share_infeasible": 0.18181818181818177
+        },
+        "0.85": {
+          "feasible": 617,
+          "total": 1100,
+          "share_infeasible": 0.4390909090909091
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 2.1227272727272726,
+      "mean_n_precision_feasible_candidates": 2.104848484848485,
+      "EQOS_backend_share": {
+        "SC-B-lowpower": 1990,
+        "SC-A-fast": 502
+      },
+      "EQOS_shots": {
+        "256": 1648,
+        "1024": 531,
+        "512": 313
+      },
+      "no_feasible_by_family": {
+        "QFT": 100,
+        "Grover": 225,
+        "QAOA-wide": 6,
+        "QAOA-deep": 77,
+        "QFT-16q": 300,
+        "GHZ-20q": 100
+      },
+      "savings_vs_Fidelity-first": 44.86084904257453,
+      "savings_vs_Cost-first": 0.0,
+      "savings_vs_Time-first": 1.2805067378732877
+    },
+    "SC_x1|TI_x34|HW": {
+      "tag": "SC x1, TI-C eps2 x34, hardware-only",
+      "N_instances": 3300,
+      "N_feasible": 2492,
+      "share_no_feasible": 0.24484848484848487,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 975,
+          "total": 1100,
+          "share_infeasible": 0.11363636363636365
+        },
+        "0.7": {
+          "feasible": 900,
+          "total": 1100,
+          "share_infeasible": 0.18181818181818177
+        },
+        "0.85": {
+          "feasible": 617,
+          "total": 1100,
+          "share_infeasible": 0.4390909090909091
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 1.8293939393939394,
+      "mean_n_precision_feasible_candidates": 1.7378787878787878,
+      "EQOS_backend_share": {
+        "SC-B-lowpower": 1990,
+        "SC-A-fast": 502
+      },
+      "EQOS_shots": {
+        "256": 1648,
+        "1024": 531,
+        "512": 313
+      },
+      "no_feasible_by_family": {
+        "QFT": 100,
+        "Grover": 225,
+        "QAOA-wide": 6,
+        "QAOA-deep": 77,
+        "QFT-16q": 300,
+        "GHZ-20q": 100
+      },
+      "savings_vs_Fidelity-first": 25.921664726524785,
+      "savings_vs_Cost-first": 0.0,
+      "savings_vs_Time-first": 1.2805067378732877
+    },
+    "SC_x4|TI_x34|HW": {
+      "tag": "SC x4 and TI-C x34 (measured-to-model discrepancy factors), hardware-only",
+      "N_instances": 3300,
+      "N_feasible": 1155,
+      "share_no_feasible": 0.65,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 545,
+          "total": 1100,
+          "share_infeasible": 0.5045454545454545
+        },
+        "0.7": {
+          "feasible": 500,
+          "total": 1100,
+          "share_infeasible": 0.5454545454545454
+        },
+        "0.85": {
+          "feasible": 110,
+          "total": 1100,
+          "share_infeasible": 0.9
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 1.1157575757575757,
+      "mean_n_precision_feasible_candidates": 0.9266666666666666,
+      "EQOS_backend_share": {
+        "SC-B-lowpower": 724,
+        "SC-A-fast": 429,
+        "TI-C-precise": 2
+      },
+      "EQOS_shots": {
+        "1024": 241,
+        "256": 895,
+        "512": 19
+      },
+      "no_feasible_by_family": {
+        "QFT": 300,
+        "Grover": 300,
+        "VQE": 100,
+        "QAOA-wide": 268,
+        "QAOA-deep": 300,
+        "DJ": 90,
+        "GHZ": 100,
+        "Rep": 100,
+        "QFT-16q": 300,
+        "GHZ-20q": 287
+      },
+      "savings_vs_Fidelity-first": 53.92608224377597,
+      "savings_vs_Cost-first": 1.7962460637615527,
+      "savings_vs_Time-first": 2.0403286013834516
+    },
+    "SC_x1|TI_x1|HW+SIM": {
+      "tag": "SC eps2 x1, hardware+sim",
+      "N_instances": 3300,
+      "N_feasible": 3300,
+      "share_no_feasible": 0.0,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.7": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.85": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 3.3657575757575757,
+      "mean_n_precision_feasible_candidates": 3.3439393939393938,
+      "EQOS_backend_share": {
+        "SIM-fallback": 3300
+      },
+      "EQOS_shots": {
+        "256": 2400,
+        "512": 900
+      },
+      "no_feasible_by_family": {},
+      "savings_vs_Fidelity-first": 0.0,
+      "savings_vs_Cost-first": 0.0,
+      "savings_vs_Time-first": 0.0
+    },
+    "SC_x2|TI_x1|HW+SIM": {
+      "tag": "SC eps2 x2, hardware+sim",
+      "N_instances": 3300,
+      "N_feasible": 3300,
+      "share_no_feasible": 0.0,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.7": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.85": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 3.0493939393939393,
+      "mean_n_precision_feasible_candidates": 2.9518181818181817,
+      "EQOS_backend_share": {
+        "SIM-fallback": 3300
+      },
+      "EQOS_shots": {
+        "256": 2400,
+        "512": 900
+      },
+      "no_feasible_by_family": {},
+      "savings_vs_Fidelity-first": 0.0,
+      "savings_vs_Cost-first": 0.0,
+      "savings_vs_Time-first": 0.0
+    },
+    "SC_x4|TI_x1|HW+SIM": {
+      "tag": "SC eps2 x4, hardware+sim",
+      "N_instances": 3300,
+      "N_feasible": 3300,
+      "share_no_feasible": 0.0,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.7": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.85": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 2.6521212121212123,
+      "mean_n_precision_feasible_candidates": 2.5327272727272727,
+      "EQOS_backend_share": {
+        "SIM-fallback": 3300
+      },
+      "EQOS_shots": {
+        "256": 2400,
+        "512": 900
+      },
+      "no_feasible_by_family": {},
+      "savings_vs_Fidelity-first": 0.0,
+      "savings_vs_Cost-first": 0.0,
+      "savings_vs_Time-first": 0.0
+    },
+    "SC_x8|TI_x1|HW+SIM": {
+      "tag": "SC eps2 x8, hardware+sim",
+      "N_instances": 3300,
+      "N_feasible": 3300,
+      "share_no_feasible": 0.0,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.7": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.85": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 2.293939393939394,
+      "mean_n_precision_feasible_candidates": 2.2506060606060605,
+      "EQOS_backend_share": {
+        "SIM-fallback": 3300
+      },
+      "EQOS_shots": {
+        "256": 2400,
+        "512": 900
+      },
+      "no_feasible_by_family": {},
+      "savings_vs_Fidelity-first": 0.0,
+      "savings_vs_Cost-first": 0.0,
+      "savings_vs_Time-first": 0.0
+    },
+    "SC_x4|TI_x34|HW+SIM": {
+      "tag": "SC x4, TI x34, hardware+sim",
+      "N_instances": 3300,
+      "N_feasible": 3300,
+      "share_no_feasible": 0.0,
+      "feasible_by_tau": {
+        "0.5": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.7": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        },
+        "0.85": {
+          "feasible": 1100,
+          "total": 1100,
+          "share_infeasible": 0.0
+        }
+      },
+      "mean_n_fidelity_feasible_backends": 2.1157575757575757,
+      "mean_n_precision_feasible_candidates": 1.9266666666666667,
+      "EQOS_backend_share": {
+        "SIM-fallback": 3300
+      },
+      "EQOS_shots": {
+        "256": 2400,
+        "512": 900
+      },
+      "no_feasible_by_family": {},
+      "savings_vs_Fidelity-first": 0.0,
+      "savings_vs_Cost-first": 0.0,
+      "savings_vs_Time-first": 0.0
+    }
+  },
+  "04c_nominal_circuit_fidelities": {
+    "SCx1": {
+      "QFT": {
+        "SC-A-fast": 0.7895838598442251,
+        "SC-B-lowpower": 0.667613966265073,
+        "TI-C-precise": 0.9575420786457569
+      },
+      "Grover": {
+        "SC-A-fast": 0.5446201161187654,
+        "SC-B-lowpower": 0.3490565806967963,
+        "TI-C-precise": 0.910870728356709
+      },
+      "VQE": {
+        "SC-A-fast": 0.9317942434688977,
+        "SC-B-lowpower": 0.8912840831450397,
+        "TI-C-precise": 0.9797860004167842
+      },
+      "QAOA-wide": {
+        "SC-A-fast": 0.8647838190531669,
+        "SC-B-lowpower": 0.7848342737836195,
+        "TI-C-precise": 0.9658138863707244
+      },
+      "QAOA-deep": {
+        "SC-A-fast": 0.8454135692030871,
+        "SC-B-lowpower": 0.7518795196631983,
+        "TI-C-precise": 0.967222105698665
+      },
+      "BV": {
+        "SC-A-fast": 0.9510304001293984,
+        "SC-B-lowpower": 0.9245299118315407,
+        "TI-C-precise": 0.9811066866702713
+      },
+      "DJ": {
+        "SC-A-fast": 0.9478785584495047,
+        "SC-B-lowpower": 0.9177372117826726,
+        "TI-C-precise": 0.9827799188183202
+      },
+      "GHZ": {
+        "SC-A-fast": 0.9320338798585349,
+        "SC-B-lowpower": 0.8933361731336728,
+        "TI-C-precise": 0.9770870227247168
+      },
+      "Rep": {
+        "SC-A-fast": 0.9291772662705784,
+        "SC-B-lowpower": 0.8869943859380319,
+        "TI-C-precise": 0.9789981245789438
+      },
+      "QFT-16q": {
+        "SC-A-fast": 0.10841980285227942,
+        "SC-B-lowpower": 0.021161740916336498,
+        "TI-C-precise": 0.7165876140005996
+      },
+      "GHZ-20q": {
+        "SC-A-fast": 0.7764584847021083,
+        "SC-B-lowpower": 0.6646319396900466,
+        "TI-C-precise": 0.9238092292620996
+      }
+    },
+    "SCx2": {
+      "QFT": {
+        "SC-A-fast": 0.6396867356249887,
+        "SC-B-lowpower": 0.4603079895691712,
+        "TI-C-precise": 0.9575420786457569
+      },
+      "Grover": {
+        "SC-A-fast": 0.30401875094026143,
+        "SC-B-lowpower": 0.12466054723162086,
+        "TI-C-precise": 0.910870728356709
+      },
+      "VQE": {
+        "SC-A-fast": 0.887606718312625,
+        "SC-B-lowpower": 0.8179980167608679,
+        "TI-C-precise": 0.9797860004167842
+      },
+      "QAOA-wide": {
+        "SC-A-fast": 0.7721035029912408,
+        "SC-B-lowpower": 0.6424345072318866,
+        "TI-C-precise": 0.9658138863707244
+      },
+      "QAOA-deep": {
+        "SC-A-fast": 0.7307534714039303,
+        "SC-B-lowpower": 0.5812414199062288,
+        "TI-C-precise": 0.967222105698665
+      },
+      "BV": {
+        "SC-A-fast": 0.9282066561616727,
+        "SC-B-lowpower": 0.8857048374106168,
+        "TI-C-precise": 0.9811066866702713
+      },
+      "DJ": {
+        "SC-A-fast": 0.9176697259364115,
+        "SC-B-lowpower": 0.866713859732447,
+        "TI-C-precise": 0.9827799188183202
+      },
+      "GHZ": {
+        "SC-A-fast": 0.8950531613267724,
+        "SC-B-lowpower": 0.831690364085324,
+        "TI-C-precise": 0.9770870227247168
+      },
+      "Rep": {
+        "SC-A-fast": 0.8851138433467403,
+        "SC-B-lowpower": 0.8140610410264253,
+        "TI-C-precise": 0.9789981245789438
+      },
+      "QFT-16q": {
+        "SC-A-fast": 0.012785954375849659,
+        "SC-B-lowpower": 0.00048522122403752853,
+        "TI-C-precise": 0.7165876140005996
+      },
+      "GHZ-20q": {
+        "SC-A-fast": 0.6657379882469431,
+        "SC-B-lowpower": 0.5064993095861281,
+        "TI-C-precise": 0.9238092292620996
+      }
+    },
+    "SCx4": {
+      "QFT": {
+        "SC-A-fast": 0.4176899984038361,
+        "SC-B-lowpower": 0.21527692267494367,
+        "TI-C-precise": 0.9575420786457569
+      },
+      "Grover": {
+        "SC-A-fast": 0.09338540562930381,
+        "SC-B-lowpower": 0.015196428946027884,
+        "TI-C-precise": 0.910870728356709
+      },
+      "VQE": {
+        "SC-A-fast": 0.804455701443381,
+        "SC-B-lowpower": 0.6864147811233176,
+        "TI-C-precise": 0.9797860004167842
+      },
+      "QAOA-wide": {
+        "SC-A-fast": 0.613760799825376,
+        "SC-B-lowpower": 0.42668666613253786,
+        "TI-C-precise": 0.9658138863707244
+      },
+      "QAOA-deep": {
+        "SC-A-fast": 0.5440208528059358,
+        "SC-B-lowpower": 0.3434469656368387,
+        "TI-C-precise": 0.967222105698665
+      },
+      "BV": {
+        "SC-A-fast": 0.8836605259787126,
+        "SC-B-lowpower": 0.8113461968471551,
+        "TI-C-precise": 0.9811066866702713
+      },
+      "DJ": {
+        "SC-A-fast": 0.8594239258345612,
+        "SC-B-lowpower": 0.7710786156097765,
+        "TI-C-precise": 0.9827799188183202
+      },
+      "GHZ": {
+        "SC-A-fast": 0.8246129013720986,
+        "SC-B-lowpower": 0.7186051356711949,
+        "TI-C-precise": 0.9770870227247168
+      },
+      "Rep": {
+        "SC-A-fast": 0.8021963590590603,
+        "SC-B-lowpower": 0.6831111076648582,
+        "TI-C-precise": 0.9789981245789438
+      },
+      "QFT-16q": {
+        "SC-A-fast": 0.00016870249048591454,
+        "SC-B-lowpower": 2.1609879401465386e-07,
+        "TI-C-precise": 0.7165876140005996
+      },
+      "GHZ-20q": {
+        "SC-A-fast": 0.48756021285306717,
+        "SC-B-lowpower": 0.290661637408251,
+        "TI-C-precise": 0.9238092292620996
+      }
+    },
+    "SCx8": {
+      "QFT": {
+        "SC-A-fast": 0.17428774600229963,
+        "SC-B-lowpower": 0.043899819559302264,
+        "TI-C-precise": 0.9575420786457569
+      },
+      "Grover": {
+        "SC-A-fast": 0.008300693776612359,
+        "SC-B-lowpower": 0.00018599081196046203,
+        "TI-C-precise": 0.910870728356709
+      },
+      "VQE": {
+        "SC-A-fast": 0.6575141183905301,
+        "SC-B-lowpower": 0.47558971691428303,
+        "TI-C-precise": 0.9797860004167842
+      },
+      "QAOA-wide": {
+        "SC-A-fast": 0.38335932096957004,
+        "SC-B-lowpower": 0.1812519435566602,
+        "TI-C-precise": 0.9658138863707244
+      },
+      "QAOA-deep": {
+        "SC-A-fast": 0.29704646788905437,
+        "SC-B-lowpower": 0.11423446981211227,
+        "TI-C-precise": 0.967222105698665
+      },
+      "BV": {
+        "SC-A-fast": 0.7988898976633285,
+        "SC-B-lowpower": 0.675350334345449,
+        "TI-C-precise": 0.9811066866702713
+      },
+      "DJ": {
+        "SC-A-fast": 0.7512931095163594,
+        "SC-B-lowpower": 0.6037575086176799,
+        "TI-C-precise": 0.9827799188183202
+      },
+      "GHZ": {
+        "SC-A-fast": 0.6970317846269256,
+        "SC-B-lowpower": 0.5292918100967224,
+        "TI-C-precise": 0.9770870227247168
+      },
+      "Rep": {
+        "SC-A-fast": 0.6556674666565645,
+        "SC-B-lowpower": 0.47330073193305255,
+        "TI-C-precise": 0.9789981245789438
+      },
+      "QFT-16q": {
+        "SC-A-fast": 2.359669784223225e-08,
+        "SC-B-lowpower": 2.1041118104374636e-14,
+        "TI-C-precise": 0.7165876140005996
+      },
+      "GHZ-20q": {
+        "SC-A-fast": 0.25741721960963543,
+        "SC-B-lowpower": 0.09094235030978393,
+        "TI-C-precise": 0.9238092292620996
+      }
+    },
+    "SCx4_TIx34": {
+      "QFT": {
+        "SC-A-fast": 0.4176899984038361,
+        "SC-B-lowpower": 0.21527692267494367,
+        "TI-C-precise": 0.39981626781406404
+      },
+      "Grover": {
+        "SC-A-fast": 0.09338540562930381,
+        "SC-B-lowpower": 0.015196428946027884,
+        "TI-C-precise": 0.08111379026950327
+      },
+      "VQE": {
+        "SC-A-fast": 0.804455701443381,
+        "SC-B-lowpower": 0.6864147811233176,
+        "TI-C-precise": 0.8009419834386838
+      },
+      "QAOA-wide": {
+        "SC-A-fast": 0.613760799825376,
+        "SC-B-lowpower": 0.42668666613253786,
+        "TI-C-precise": 0.6034709655867111
+      },
+      "QAOA-deep": {
+        "SC-A-fast": 0.5440208528059358,
+        "SC-B-lowpower": 0.3434469656368387,
+        "TI-C-precise": 0.5283670193036177
+      },
+      "BV": {
+        "SC-A-fast": 0.8836605259787126,
+        "SC-B-lowpower": 0.8113461968471551,
+        "TI-C-precise": 0.8870562296092583
+      },
+      "DJ": {
+        "SC-A-fast": 0.8594239258345612,
+        "SC-B-lowpower": 0.7710786156097765,
+        "TI-C-precise": 0.8592169318341752
+      },
+      "GHZ": {
+        "SC-A-fast": 0.8246129013720986,
+        "SC-B-lowpower": 0.7186051356711949,
+        "TI-C-precise": 0.8260216610942032
+      },
+      "Rep": {
+        "SC-A-fast": 0.8021963590590603,
+        "SC-B-lowpower": 0.6831111076648582,
+        "TI-C-precise": 0.8002979215353754
+      },
+      "QFT-16q": {
+        "SC-A-fast": 0.00016870249048591454,
+        "SC-B-lowpower": 2.1609879401465386e-07,
+        "TI-C-precise": 0.00010091175965527159
+      },
+      "GHZ-20q": {
+        "SC-A-fast": 0.48756021285306717,
+        "SC-B-lowpower": 0.290661637408251,
+        "TI-C-precise": 0.48798157266278785
+      }
+    }
+  },
+  "04c_guide_quick_expectation_check(2q only, eps2=0.032)": {
+    "QFT": 0.42929841992435885,
+    "Grover": 0.09616692428806507,
+    "VQE": 0.8227201683871497,
+    "QAOA-wide": 0.6342420063597195,
+    "QAOA-deep": 0.5568733461154379,
+    "BV": 0.9070392319999999,
+    "DJ": 0.8780139765759999,
+    "GHZ": 0.8499175293255679,
+    "Rep": 0.8227201683871497,
+    "QFT-16q": 0.00018667851153438532,
+    "GHZ-20q": 0.5390533990397439
+  },
+  "addendum": {
+    "DJ_top_outcome_prob": 0.9385,
+    "DJ_top5": {
+      "011": 0.9385,
+      "001": 0.0293,
+      "010": 0.0234,
+      "000": 0.0049,
+      "111": 0.0039
+    },
+    "run1_mean_gap_with_DJ_specific_outcome": {
+      "n": 6,
+      "mean_signed_pp": -8.678333333333333,
+      "sd_pp": 2.809152303928476,
+      "MAE_pp": 8.678333333333333,
+      "n_conservative(pred<=meas)": 6,
+      "bootstrap95_mean": [
+        -10.754999999999997,
+        -6.435000000000002
+      ]
+    },
+    "ionq_sim_forte1_gaps_pp": {
+      "GHZ-3q": -6.090000000000007,
+      "GHZ-5q": -10.939999999999994,
+      "BV-4q": -8.479999999999999,
+      "DJ-3q": -8.040000000000003
+    },
+    "ionq_sim_forte1_summary": {
+      "n": 4,
+      "mean_signed_pp": -8.3875,
+      "sd_pp": 1.993579276912085,
+      "MAE_pp": 8.3875,
+      "n_conservative(pred<=meas)": 4,
+      "bootstrap95_mean": [
+        -10.214999999999996,
+        -6.687500000000004
+      ]
+    },
+    "ionq_sim_aria1_gaps_pp": {
+      "GHZ-3q": -23.209999999999997,
+      "GHZ-5q": -24.070000000000004,
+      "BV-4q": -81.47,
+      "DJ-3q": -76.6
+    },
+    "candidates_for_-10.7": {
+      "pred_json(device mean, logical counts, SPAM=0.9809)": -9.621666666666664,
+      "pred_recomputed_logical": -9.620609335978154,
+      "pred_device_transpiled(1q counts include virtual rz)": -22.01334532862283,
+      "pred_device_transpiled_spam0.990(stored-script-value)": -19.821314106226236,
+      "pred_profile_SCA_logical": 3.226902099072902,
+      "pred_profile_SCA_transpiled": 2.14893114970088,
+      "DJ_corrected": -8.678333333333333
+    }
+  }
+}

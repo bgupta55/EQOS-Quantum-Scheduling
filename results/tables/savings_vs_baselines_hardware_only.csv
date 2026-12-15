@@ -1,0 +1,8 @@
+baseline,n,mean_per_job_saving_pct_reported,mean_per_job_saving_pct_full_precision,ci95_family_bootstrap_lo,ci95_family_bootstrap_hi,pooled_saving_pct_reported,pooled_saving_pct_full_precision
+Fidelity-first,3143,78.94,78.936,53.97,93.17,44.3,44.33
+Cost-first,3143,4.54,4.5404,0.0,10.28,8.3,8.315
+Time-first,3143,1.02,1.0153,0.0,2.28,0.007,0.006538
+Balanced,3143,4.54,4.5404,0.0,10.28,8.3,8.315
+MinQueueWait,3143,1.02,1.0153,0.0,2.28,0.007,0.006538
+RoundRobin-Feasible,3143,33.4,33.4005,21.91,40.85,19.5,19.54
+EDP,3143,0.84,0.8349,,,0.005,0.005197

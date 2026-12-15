@@ -1,5 +1,0 @@
-scenario,noise_frac,n_instances,mean_energy_gap_pct,gap_pct_ci95_lo,gap_pct_ci95_hi,wilcoxon_stat,p_value,p_value_bonferroni_threshold,significant_after_correction,effect_size_rank_biserial
-hardware_only,0.05,3176,0.0,-0.0,0.0,,1.0,0.00625,False,0.0
-hardware_only,0.1,3176,0.0,0.0,0.0,20482.0,1.3560046240587772e-11,0.00625,True,0.5027
-hardware_only,0.2,3176,0.024,0.01,0.045,1045602.0,1.4542205321396966e-236,0.00625,True,0.9961
-hardware_only,0.35,3176,8.383,7.216,9.655,2738524.0,0.0,0.00625,True,0.9997

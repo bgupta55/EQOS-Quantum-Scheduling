@@ -1,0 +1,9 @@
+M1_gate_time_only 0.05 lam=0.04699 t=1s
+M1_gate_time_only 0.2 lam=0.188 t=2s
+M1_gate_time_only 0.5 lam=0.4699 t=2s
+M1_gate_time_only 0.8 lam=0.7519 t=3s
+M2_trep_tjob 0.05 lam=0.01403 t=4s
+M2_trep_tjob 0.2 lam=0.0561 t=5s
+M2_trep_tjob 0.5 lam=0.1403 t=6s
+M2_trep_tjob 0.8 lam=0.2244 t=6s
+done 6.414181232452393

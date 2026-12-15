@@ -1,9 +1,0 @@
-scenario,noise_frac,n_instances,instance_mean_gap_pct,instance_p_value,instance_sig_bonferroni,n_families,family_mean_gap_pct,family_wilcoxon_stat,family_p_value,family_sig_bonferroni,family_effect_rank_biserial,family_boot_ci95_lo,family_boot_ci95_hi,family_boot_p
-hardware_only,0.05,3176,-0.0,1.0,False,11,-0.0,,1.0,False,0.0,-0.0,0.0,0.9604
-hardware_only,0.1,3176,0.0463,1.3560046240587772e-11,True,11,0.0445,66.0,0.00048828125,True,1.0,0.0283,0.0593,0.9736
-hardware_only,0.2,3176,1.8792,1.4542205321396966e-236,True,11,1.8086,66.0,0.00048828125,True,1.0,1.1086,2.4733,0.9818
-hardware_only,0.35,3176,16.9327,0.0,True,11,16.5761,66.0,0.00048828125,True,1.0,13.4567,19.4507,0.975
-hardware_plus_sim,0.05,3300,-0.0,1.0,False,11,-0.0,,1.0,False,0.0,-0.0,0.0,0.9986
-hardware_plus_sim,0.1,3300,-0.0,1.0,False,11,-0.0,,1.0,False,0.0,-0.0,0.0,0.9986
-hardware_plus_sim,0.2,3300,0.0455,0.6842242181173972,False,11,0.0455,60.0,0.0068359375,False,0.8182,0.0182,0.0758,0.9676
-hardware_plus_sim,0.35,3300,10.4061,1.127665880088778e-290,True,11,10.4061,66.0,0.00048828125,True,1.0,9.8455,10.9909,0.9792

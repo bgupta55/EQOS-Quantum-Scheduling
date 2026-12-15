@@ -1,20 +1,27 @@
 cff-version: 1.2.0
-message: "If you use this software or artifact in your research, please cite it as below."
-authors:
-  - family-names: "Gupta"
-    given-names: "Bhanwar"
-    email: "bgupta55@gmail.com"
-    affiliation: "Department of Computer Science and Engineering, Maharishi Markandeshwar Engineering College, Maharishi Markandeshwar (Deemed to be University), Mullana, Ambala, 133207, Haryana, India"
-  - family-names: "Rana"
-    given-names: "Sanjeev"
-    email: "dr.sanjeevrana@mmumullana.org"
-    affiliation: "Department of Computer Science and Engineering, Maharishi Markandeshwar Engineering College, Maharishi Markandeshwar (Deemed to be University), Mullana, Ambala, 133207, Haryana, India"
-title: "EQOS: An Energy-Aware Resource Scheduling Framework for Hybrid Quantum-HPC Grid Environments"
-journal: "Journal of Grid Computing"
-year: 2026
+message: "If you use this software or data, please cite it as below."
+type: software
+title: "EQOS: Energy-aware Quantum-resource Optimal Scheduling - code and data"
+abstract: "Reference pipeline, experiments, stored result files and validation suite for EQOS (Energy-aware Quantum-resource Optimal Scheduling), a single-job placement policy that selects the feasible quantum or classical backend and shot count with the lowest attributed energy."
+version: "2.0.0"
+date-released: "2026-12-15"
+# Add after the release is archived on Zenodo, then uncomment:
+# doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/bgupta55/EQOS-Quantum-Scheduling"
+url: "https://github.com/bgupta55/EQOS-Quantum-Scheduling"
+license: MIT
 keywords:
-  - "grid computing"
-  - "energy-aware resource scheduling"
-  - "hybrid quantum-classical computing"
-  - "heterogeneous resource management"
-  - "quantum processing units"
+  - quantum computing
+  - energy-aware scheduling
+  - grid computing
+  - hybrid quantum-HPC
+  - resource scheduling
+authors:
+  - family-names: Gupta
+    given-names: Bhanwar
+    email: bgupta55@gmail.com
+    affiliation: "Department of Computer Science and Engineering, Maharishi Markandeshwar Engineering College, Maharishi Markandeshwar (Deemed to be University), Mullana, Ambala 133207, Haryana, India"
+  - family-names: Rana
+    given-names: Sanjeev
+    email: dr.sanjeevrana@mmumullana.org
+    affiliation: "Department of Computer Science and Engineering, Maharishi Markandeshwar Engineering College, Maharishi Markandeshwar (Deemed to be University), Mullana, Ambala 133207, Haryana, India"

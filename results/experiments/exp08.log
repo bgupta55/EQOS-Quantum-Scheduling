@@ -1,0 +1,245 @@
+rho -0.5 done 1.778090000152588
+rho 0.0 done 3.5575549602508545
+rho 0.5 done 5.321084976196289
+rho 0.9 done 7.073063135147095
+{
+"-0.5": {
+"n_fleets_total": 250,
+"n_fleets_with_feasible_instances": 250,
+"mean_n_backends": 5.6,
+"realised_spearman_E_cost_mean": -0.46495238095238095,
+"realised_spearman_E_wait_mean": -0.4765428571428572,
+"mean_share_instances_feasible": 0.9076969696969698,
+"sav_Fidelity-first": {
+"p5": 0.0,
+"p25": 45.35559443612052,
+"p50": 76.68565738101023,
+"p75": 91.61558833475982,
+"p95": 98.17909177794212,
+"mean": 63.382737809675874,
+"share_fleets_lt_5pct": 0.14,
+"share_fleets_lt_1pct": 0.116
+},
+"sav_Cost-first": {
+"p5": 13.213208984578253,
+"p25": 76.31561754807421,
+"p50": 90.10342284365896,
+"p75": 95.56754097657195,
+"p95": 99.3843915764516,
+"mean": 79.94856852440009,
+"share_fleets_lt_5pct": 0.044,
+"share_fleets_lt_1pct": 0.04
+},
+"sav_Time-first": {
+"p5": 23.91783458813703,
+"p25": 77.4831886194784,
+"p50": 89.54639682090774,
+"p75": 95.83190482791571,
+"p95": 99.53434421836303,
+"mean": 81.38987189471366,
+"share_fleets_lt_5pct": 0.036,
+"share_fleets_lt_1pct": 0.028
+},
+"sav_Balanced": {
+"p5": 37.345271085664706,
+"p25": 79.92756833104649,
+"p50": 90.72200118528733,
+"p75": 95.83190482791571,
+"p95": 99.29410142367344,
+"mean": 82.64603200353443,
+"share_fleets_lt_5pct": 0.028,
+"share_fleets_lt_1pct": 0.016
+},
+"sav_MinQueueWait": {
+"p5": 23.91783458813703,
+"p25": 77.4831886194784,
+"p50": 89.54639682090774,
+"p75": 95.83190482791571,
+"p95": 99.53434421836303,
+"mean": 81.38987189471366,
+"share_fleets_lt_5pct": 0.036,
+"share_fleets_lt_1pct": 0.028
+},
+"eqos_cost_penalty_vs_cost_first_pct": {
+"p5": 6.321481716914375,
+"p25": 432.8438664530241,
+"p50": 1299.5849051691441,
+"p75": 3625.442331898851,
+"p95": 8971.016300130581,
+"mean": 2526.2719274620677
+},
+"eqos_turn_penalty_vs_time_first_pct": {
+"p5": 16.8972351622575,
+"p25": 138.48106214939654,
+"p50": 345.83690239751434,
+"p75": 951.7797871926483,
+"p95": 4148.741807082059,
+"mean": 929.2055581001572
+},
+"share_eqos_equals_cost_first_mean": 0.15201076237155986,
+"share_eqos_equals_time_first_mean": 0.13389459486854
+},
+"0.0": {
+"n_fleets_total": 250,
+"n_fleets_with_feasible_instances": 250,
+"mean_n_backends": 5.484,
+"realised_spearman_E_cost_mean": 0.031438095238095244,
+"realised_spearman_E_wait_mean": -0.022714285714285715,
+"mean_share_instances_feasible": 0.9090545454545456,
+"sav_Fidelity-first": {
+"p5": 0.0,
+"p25": 41.60747119997107,
+"p50": 71.242541233223,
+"p75": 89.34615698271855,
+"p95": 97.39020652224859,
+"mean": 61.125596525678894,
+"share_fleets_lt_5pct": 0.14,
+"share_fleets_lt_1pct": 0.132
+},
+"sav_Cost-first": {
+"p5": 0.0,
+"p25": 35.97982142814545,
+"p50": 75.81977881007238,
+"p75": 89.4624730364631,
+"p95": 95.77533283784989,
+"mean": 60.80069274002186,
+"share_fleets_lt_5pct": 0.148,
+"share_fleets_lt_1pct": 0.104
+},
+"sav_Time-first": {
+"p5": 0.0,
+"p25": 39.106471407655405,
+"p50": 80.38833402874701,
+"p75": 91.60944973409755,
+"p95": 97.30168908178112,
+"mean": 63.70793800377802,
+"share_fleets_lt_5pct": 0.144,
+"share_fleets_lt_1pct": 0.124
+},
+"sav_Balanced": {
+"p5": 0.0,
+"p25": 32.595924693820194,
+"p50": 71.98339712228736,
+"p75": 90.01768448762591,
+"p95": 95.5933498789982,
+"mean": 60.48420582171332,
+"share_fleets_lt_5pct": 0.128,
+"share_fleets_lt_1pct": 0.084
+},
+"sav_MinQueueWait": {
+"p5": 0.0,
+"p25": 39.106471407655405,
+"p50": 80.38833402874701,
+"p75": 91.60944973409755,
+"p95": 97.30168908178112,
+"mean": 63.70793800377802,
+"share_fleets_lt_5pct": 0.144,
+"share_fleets_lt_1pct": 0.124
+},
+"eqos_cost_penalty_vs_cost_first_pct": {
+"p5": 0.0,
+"p25": 70.22769804098081,
+"p50": 517.1410171540457,
+"p75": 1611.0305909474366,
+"p95": 5343.61242871713,
+"mean": 1322.7276058056475
+},
+"eqos_turn_penalty_vs_time_first_pct": {
+"p5": 0.0,
+"p25": 28.119221590456768,
+"p50": 163.80274496203697,
+"p75": 500.46202361112563,
+"p95": 1394.452100223529,
+"mean": 384.4551819270132
+},
+"share_eqos_equals_cost_first_mean": 0.3112047229577616,
+"share_eqos_equals_time_first_mean": 0.2938530613234642
+},
+"0.5": {
+"n_fleets_total": 250,
+"n_fleets_with_feasible_instances": 250,
+"mean_n_backends": 5.4,
+"realised_spearman_E_cost_mean": 0.4574380952380953,
+"realised_spearman_E_wait_mean": 0.49768571428571434,
+"mean_share_instances_feasible": 0.9065818181818183,
+"sav_Fidelity-first": {
+"p5": 0.0,
+"p25": 42.808777380209435,
+"p50": 78.12459180447641,
+"p75": 89.85341871895827,
+"p95": 96.81532689756078,
+"mean": 62.92162982012993,
+"share_fleets_lt_5pct": 0.14,
+"share_fleets_lt_1pct": 0.12
+},
+"sav_Cost-first": {
+"p5": 0.0,
+"p25": 0.6264690307645852,
+"p50": 36.20255001588198,
+"p75": 76.80008186029167,
+"p95": 95.00016839213693,
+"mean": 40.566607799840874,
+"share_fleets_lt_5pct": 0.324,
+"share_fleets_lt_1pct": 0.26
+},
+"sav_Time-first": {
+"p5": 0.0,
+"p25": 0.0,
+"p50": 34.31273526839763,
+"p75": 79.81959243219875,
+"p95": 95.74127757863064,
+"mean": 40.064204691566204,
+"share_fleets_lt_5pct": 0.364,
+"share_fleets_lt_1pct": 0.3
+},
+"sav_Balanced": {
+"p5": 0.0,
+"p25": 0.5866463078384778,
+"p50": 32.82875055738083,
+"p75": 71.76869942632247,
+"p95": 94.41654481110686,
+"mean": 38.17532467650793,
+"share_fleets_lt_5pct": 0.312,
+"share_fleets_lt_1pct": 0.256
+},
+"sav_MinQueueWait": {
+"p5": 0.0,
+"p25": 0.0,
+"p50": 34.31273526839763,
+"p75": 79.81959243219875,
+"p95": 95.74127757863064,
+"mean": 40.064204691566204,
+"share_fleets_lt_5pct": 0.364,
+"share_fleets_lt_1pct": 0.3
+},
+"eqos_cost_penalty_vs_cost_first_pct": {
+"p5": 0.0,
+"p25": 1.2311733962034186,
+"p50": 95.98145606174745,
+"p75": 414.76753055855124,
+"p95": 2231.235865896527,
+"mean": 477.2048193334222
+},
+"eqos_turn_penalty_vs_time_first_pct": {
+"p5": 0.0,
+"p25": 0.0,
+"p50": 53.324180364528026,
+"p75": 241.39356442993665,
+"p95": 1296.1434330392756,
+"mean": 244.22162150873933
+},
+"share_eqos_equals_cost_first_mean": 0.49989034214542255,
+"share_eqos_equals_time_first_mean": 0.5106481047083584
+},
+"0.9": {
+"n_fleets_total": 250,
+"n_fleets_with_feasible_instances": 250,
+"mean_n_backends": 5.34,
+"realised_spearman_E_cost_mean": 0.9166571428571431,
+"realised_spearman_E_wait_mean": 0.913952380952381,
+"mean_share_instances_feasible": 0.9101333333333335,
+"sav_Fidelity-first": {
+"p5": 0.0,
+"p25": 44.246725
+{'Cost-first': {'spearman_realised_corr_vs_savings': -0.7919244238667299, 'n': 818}, 'Time-first': {'spearman_realised_corr_vs_savings': -0.7865800872390137, 'n': 818}, 'Balanced': {'spearman_realised_corr_vs_savings': -0.6894287039012387, 'n': 818}}
+{'[-1.01,-0.5)': {'n': 143, 'median_sav_vs_Cost-first': 92.99906103291411, 'share_lt_5pct': 0.0}, '[-0.5,0.0)': {'n': 165, 'median_sav_vs_Cost-first': 89.36686519088958, 'share_lt_5pct': 0.006060606060606061}, '[0.0,0.5)': {'n': 148, 'median_sav_vs_Cost-first': 62.11773315902977, 'share_lt_5pct': 0.18243243243243243}, '[0.5,0.8)': {'n': 153, 'median_sav_vs_Cost-first': 21.310831765520295, 'share_lt_5pct': 0.32679738562091504}, '[0.8,1.01)': {'n': 209, 'median_sav_vs_Cost-first': 0.7192531192651087, 'share_lt_5pct': 0.6842105263157895}}

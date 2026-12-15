@@ -1,0 +1,69 @@
+{
+ "n_decisions": 105,
+ "n_with_candidate": 105,
+ "n_no_candidate": 0,
+ "eqos_share": {
+  "SIM-fallback": 105
+ },
+ "share_sim_not_selected": 0.0,
+ "n_sim_not_selected": 0,
+ "n_sim_infeasible": 0,
+ "by_family_eqos": {
+  "GHZ": {
+   "SIM-fallback": 15
+  },
+  "BV": {
+   "SIM-fallback": 15
+  },
+  "RepCode": {
+   "SIM-fallback": 15
+  },
+  "QAOA-ring": {
+   "SIM-fallback": 18
+  },
+  "QAOA-3reg": {
+   "SIM-fallback": 12
+  },
+  "VQE-HEA": {
+   "SIM-fallback": 12
+  },
+  "Heis-Trot": {
+   "SIM-fallback": 18
+  }
+ },
+ "mean_savings_vs_Fidelity-first_all": 0.0,
+ "mean_savings_vs_Fidelity-first_when_sim_not_selected": null,
+ "baseline_picks_Fidelity-first": {
+  "SIM-fallback": 105
+ },
+ "mean_savings_vs_Cost-first_all": 0.0,
+ "mean_savings_vs_Cost-first_when_sim_not_selected": null,
+ "baseline_picks_Cost-first": {
+  "SIM-fallback": 105
+ },
+ "mean_savings_vs_Time-first_all": 0.0,
+ "mean_savings_vs_Time-first_when_sim_not_selected": null,
+ "baseline_picks_Time-first": {
+  "SIM-fallback": 105
+ }
+}
+frozen-sim: {"SIM-fallback": 105}
+opt3 {'SIM-fallback': 105} 0.0 % not sim
+g1_phys_only(no virtual rz) {'SIM-fallback': 105} 0.0 % not sim
+P_node_250W {'SIM-fallback': 105} 0.0 % not sim
+P_node_400W {'SIM-fallback': 105} 0.0 % not sim
+sim_speed_x0.1 {'SIM-fallback': 105} 0.0 % not sim
+sim_speed_x10.0 {'SIM-fallback': 105} 0.0 % not sim
+QAOA-3reg_statevector default {'0.5': (24, None), '0.7': (24, None), '0.85': (24, None)}
+QAOA-3reg_statevector P250 {'0.5': (26, None), '0.7': (26, None), '0.85': (26, None)}
+QAOA-3reg_statevector P400 {'0.5': (24, None), '0.7': (24, None), '0.85': (24, None)}
+QAOA-3reg_statevector speed_x0.1 {'0.5': (22, None), '0.7': (22, None), '0.85': (22, None)}
+QAOA-3reg_statevector speed_x10.0 {'0.5': (28, None), '0.7': (28, None), '0.85': (28, None)}
+QAOA-3reg_statevector opt3 {'0.5': (24, None), '0.7': (24, None), '0.85': (24, None)}
+GHZ default {'0.5': (None, None), '0.7': (None, None), '0.85': (None, None)}
+BV default {'0.5': (None, None), '0.7': (None, None), '0.85': (None, None)}
+RepCode default {'0.5': (None, None), '0.7': (None, None), '0.85': (None, None)}
+QAOA-ring default {'0.5': (None, None), '0.7': (None, None), '0.85': (None, None)}
+VQE-HEA default {'0.5': (None, None), '0.7': (None, None), '0.85': (None, None)}
+Heis-Trot default {'0.5': (None, None), '0.7': (None, None), '0.85': (None, None)}
+HEA_forced_statevector default {'0.5': (24, 26), '0.7': (24, 26), '0.85': (24, 34)}

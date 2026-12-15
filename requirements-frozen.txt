@@ -1,0 +1,12 @@
+# Exact versions of the environment in which this repository was last verified (Python 3.14.5, macOS arm64, Apple M4 Pro).
+# The decision-latency measurement in results/experiments/exp10_latency.json was made with Python 3.14.5 and NumPy 2.5.3.
+# The Qiskit/Aer versions of the original experiment runs were not recorded in the result files.
+numpy==2.5.3
+scipy==1.18.0
+matplotlib==3.11.1
+pytest==9.1.1
+scikit-learn==1.9.1
+networkx==3.6.1
+qiskit==2.5.2
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.49.0

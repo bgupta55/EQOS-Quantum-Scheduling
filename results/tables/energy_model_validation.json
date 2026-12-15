@@ -1,0 +1,84 @@
+{
+  "description": "Implied active power of SC-A-fast per benchmark: P = (g1*e1 + g2*e2 + m*er)/(g1*t1 + g2*t2 + m*tr), parameters of config/backends.json and gate counts of config/params.json. A calibration target, not an independent validation.",
+  "idle_power_model_kw": 26.0,
+  "idle_power_sources": [
+    {
+      "source": "Arute et al. 2019 (Nature, Sycamore)",
+      "low_kw": 26,
+      "high_kw": 26
+    },
+    {
+      "source": "Mansfield et al. 2025 (arXiv:2509.12949)",
+      "low_kw": 30,
+      "high_kw": 30
+    },
+    {
+      "source": "Davenport, Jones & Thomason 2023 (arXiv:2306.12346)",
+      "low_kw": 20,
+      "high_kw": 30
+    }
+  ],
+  "mean_implied_active_power_kw": 1.5345,
+  "mean_implied_active_power_w": 1534.5,
+  "per_circuit_range_kw": [
+    0.61,
+    3.06
+  ],
+  "per_primitive_implied_power_w": {
+    "one_qubit_gate": 2461.5,
+    "two_qubit_gate": 4333.3,
+    "readout": 45.7
+  },
+  "active_power_reference_range_kw": [
+    1,
+    2
+  ],
+  "active_power_source": "Davenport, Jones & Thomason 2023 (arXiv:2306.12346)",
+  "per_benchmark_active_power": [
+    {
+      "benchmark": "QFT",
+      "implied_active_power_w": 2128.0
+    },
+    {
+      "benchmark": "Grover",
+      "implied_active_power_w": 3039.6
+    },
+    {
+      "benchmark": "VQE",
+      "implied_active_power_w": 1325.5
+    },
+    {
+      "benchmark": "QAOA-wide",
+      "implied_active_power_w": 1503.7
+    },
+    {
+      "benchmark": "QAOA-deep",
+      "implied_active_power_w": 2053.9
+    },
+    {
+      "benchmark": "BV",
+      "implied_active_power_w": 695.4
+    },
+    {
+      "benchmark": "DJ",
+      "implied_active_power_w": 988.4
+    },
+    {
+      "benchmark": "GHZ",
+      "implied_active_power_w": 611.7
+    },
+    {
+      "benchmark": "Rep",
+      "implied_active_power_w": 817.8
+    },
+    {
+      "benchmark": "QFT-16q",
+      "implied_active_power_w": 3060.5
+    },
+    {
+      "benchmark": "GHZ-20q",
+      "implied_active_power_w": 654.8
+    }
+  ],
+  "source": "src/build_summary_tables.py (arithmetic on config/backends.json and config/params.json)"
+}

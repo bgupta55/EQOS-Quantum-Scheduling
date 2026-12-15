@@ -1,0 +1,111 @@
+done
+run1_summary_all6 pred_json(device mean, logical counts, SPAM=0.9809) {'n': 6, 'mean_signed_pp': -9.622, 'sd_pp': 3.805, 'MAE_pp': 9.622, 'n_conservative(pred<=meas)': 6} [-12.43, -7.02]
+run1_summary_all6 pred_recomputed_logical {'n': 6, 'mean_signed_pp': -9.621, 'sd_pp': 3.807, 'MAE_pp': 9.621, 'n_conservative(pred<=meas)': 6} [-12.43, -7.02]
+run1_summary_all6 pred_device_transpiled(1q counts include virtual rz) {'n': 6, 'mean_signed_pp': -22.013, 'sd_pp': 10.49, 'MAE_pp': 22.013, 'n_conservative(pred<=meas)': 6} [-30.66, -16.22]
+run1_summary_all6 pred_device_transpiled_spam0.990(stored-script-value) {'n': 6, 'mean_signed_pp': -19.821, 'sd_pp': 10.822, 'MAE_pp': 19.821, 'n_conservative(pred<=meas)': 6} [-28.66, -14.2]
+run1_summary_all6 pred_profile_SCA_logical {'n': 6, 'mean_signed_pp': 3.227, 'sd_pp': 4.325, 'MAE_pp': 4.094, 'n_conservative(pred<=meas)': 1} [0.2, 6.32]
+run1_summary_all6 pred_profile_SCA_transpiled {'n': 6, 'mean_signed_pp': 2.149, 'sd_pp': 3.553, 'MAE_pp': 3.032, 'n_conservative(pred<=meas)': 1} [-0.34, 4.83]
+run2_summary_all10 pred_json_hw_chars {'n': 10, 'mean_signed_pp': 5.708, 'sd_pp': 22.805, 'MAE_pp': 16.524, 'n_conservative(pred<=meas)': 5} [-6.77, 19.52]
+run2_summary_all10 pred_recomputed_hw_logical {'n': 10, 'mean_signed_pp': 5.706, 'sd_pp': 22.804, 'MAE_pp': 16.524, 'n_conservative(pred<=meas)': 5} [-6.77, 19.52]
+run2_summary_all10 pred_hw_transpiled {'n': 10, 'mean_signed_pp': -21.235, 'sd_pp': 24.5, 'MAE_pp': 28.88, 'n_conservative(pred<=meas)': 8} [-35.0, -6.57]
+run2_summary_all10 pred_json_SCA {'n': 10, 'mean_signed_pp': 20.33, 'sd_pp': 25.006, 'MAE_pp': 21.058, 'n_conservative(pred<=meas)': 2} [6.84, 35.6]
+run2_summary_all10 pred_SCA_recomputed_logical {'n': 10, 'mean_signed_pp': 19.482, 'sd_pp': 24.891, 'MAE_pp': 20.488, 'n_conservative(pred<=meas)': 3} [6.06, 34.7]
+run2_summary_all10 pred_SCA_transpiled {'n': 10, 'mean_signed_pp': 18.714, 'sd_pp': 25.271, 'MAE_pp': 19.754, 'n_conservative(pred<=meas)': 4} [5.38, 33.82]
+run2_summary_all10 pred_json_TIC {'n': 10, 'mean_signed_pp': 22.261, 'sd_pp': 25.146, 'MAE_pp': 22.525, 'n_conservative(pred<=meas)': 1} [8.61, 37.6]
+repro 4.578894237450282e-05 4.942825244091953e-05 0.016753276852233934
+SC_x1|TI_x1|HW 3143 4.76 {'SC-B-lowpower': 1990, 'SC-A-fast': 502, 'TI-C-precise': 651} 4.540385158844967 78.93598662989123
+SC_x2|TI_x1|HW 3143 4.76 {'SC-A-fast': 1069, 'TI-C-precise': 1058, 'SC-B-lowpower': 1016} 12.203966710336854 65.98589428836716
+SC_x4|TI_x1|HW 3143 4.76 {'TI-C-precise': 1990, 'SC-B-lowpower': 724, 'SC-A-fast': 429} 4.344412388065089 36.48811940595291
+SC_x8|TI_x1|HW 3143 4.76 {'TI-C-precise': 2445, 'SC-A-fast': 494, 'SC-B-lowpower': 204} 3.2760124265212585 22.080998184517238
+SC_x1|TI_x10|HW 2492 24.48 {'SC-B-lowpower': 1990, 'SC-A-fast': 502} 0.0 44.86084904257453
+SC_x1|TI_x34|HW 2492 24.48 {'SC-B-lowpower': 1990, 'SC-A-fast': 502} 0.0 25.921664726524785
+SC_x4|TI_x34|HW 1155 65.0 {'SC-B-lowpower': 724, 'SC-A-fast': 429, 'TI-C-precise': 2} 1.7962460637615527 53.92608224377597
+SC_x1|TI_x1|HW+SIM 3300 0.0 {'SIM-fallback': 3300} 0.0 0.0
+SC_x2|TI_x1|HW+SIM 3300 0.0 {'SIM-fallback': 3300} 0.0 0.0
+SC_x4|TI_x1|HW+SIM 3300 0.0 {'SIM-fallback': 3300} 0.0 0.0
+SC_x8|TI_x1|HW+SIM 3300 0.0 {'SIM-fallback': 3300} 0.0 0.0
+SC_x4|TI_x34|HW+SIM 3300 0.0 {'SIM-fallback': 3300} 0.0 0.0
+{
+ "note": "FakeFez = static calibration snapshot shipped with qiskit-ibm-runtime 0.49.0 (not live ibm_fez). Shows mean-vs-median gap only.",
+ "cz": {
+  "n": 352,
+  "median": 0.0039033828523107883,
+  "mean": 0.045112061806058645,
+  "max": 1.0,
+  "p95": 0.03620342339699657
+ },
+ "sx": {
+  "n": 156,
+  "median": 0.00022868757107977525,
+  "mean": 0.0002870872629996398,
+  "max": 0.0024882718330712763,
+  "p95": 0.0006650720021522525
+ },
+ "x": {
+  "n": 156,
+  "median": 0.00022868757107977525,
+  "mean": 0.0002870872629996398,
+  "max": 0.0024882718330712763,
+  "p95": 0.0006650720021522525
+ },
+ "measure": {
+  "n": 156,
+  "median": 0.007568359375,
+  "mean": 0.01324149889823718,
+  "max": 0.10595703125,
+  "p95": 0.04803466796875
+ }
+}
+{
+ "DJ_top_outcome_prob": 0.9385,
+ "DJ_top5": {
+  "011": 0.9385,
+  "001": 0.0293,
+  "010": 0.0234,
+  "000": 0.0049,
+  "111": 0.0039
+ },
+ "run1_mean_gap_with_DJ_specific_outcome": {
+  "n": 6,
+  "mean_signed_pp": -8.678333333333333,
+  "sd_pp": 2.809152303928476,
+  "MAE_pp": 8.678333333333333,
+  "n_conservative(pred<=meas)": 6,
+  "bootstrap95_mean": [
+   -10.754999999999997,
+   -6.435000000000002
+  ]
+ },
+ "ionq_sim_forte1_gaps_pp": {
+  "GHZ-3q": -6.090000000000007,
+  "GHZ-5q": -10.939999999999994,
+  "BV-4q": -8.479999999999999,
+  "DJ-3q": -8.040000000000003
+ },
+ "ionq_sim_forte1_summary": {
+  "n": 4,
+  "mean_signed_pp": -8.3875,
+  "sd_pp": 1.993579276912085,
+  "MAE_pp": 8.3875,
+  "n_conservative(pred<=meas)": 4,
+  "bootstrap95_mean": [
+   -10.214999999999996,
+   -6.687500000000004
+  ]
+ },
+ "ionq_sim_aria1_gaps_pp": {
+  "GHZ-3q": -23.209999999999997,
+  "GHZ-5q": -24.070000000000004,
+  "BV-4q": -81.47,
+  "DJ-3q": -76.6
+ },
+ "candidates_for_-10.7": {
+  "pred_json(device mean, logical counts, SPAM=0.9809)": -9.621666666666664,
+  "pred_recomputed_logical": -9.620609335978154,
+  "pred_device_transpiled(1q counts include virtual rz)": -22.01334532862283,
+  "pred_device_transpiled_spam0.990(stored-script-value)": -19.821314106226236,
+  "pred_profile_SCA_logical": 3.226902099072902,
+  "pred_profile_SCA_transpiled": 2.14893114970088,
+  "DJ_corrected": -8.678333333333333
+ }
+}

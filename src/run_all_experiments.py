@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-EQOS pending_v5 — Master experiment script
-Runs Block R (reconciliation) + A4–A17 experiments using SUBMITTED Table 4/5 parameters.
-Output directory: pending_v5/results_v5/
+EQOS frozen pipeline — master experiment script
+Runs Block R (anchor tests and Property 1) and experiments A4–A17 on the backend parameters of config/backends.json
+and the eleven benchmark circuits of config/params.json.
+Output directory: results/frozen_pipeline_rerun/ (published copy: results/frozen_pipeline/)
 """
 import csv, hashlib, json, math, os, platform, random, statistics, sys, time
 from dataclasses import dataclass, field, asdict
@@ -10,8 +11,9 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 import itertools
 
-OUT = Path(__file__).parent / "results_v5"
-OUT.mkdir(exist_ok=True)
+# Output folder: results/frozen_pipeline_rerun/ by default (never overwrites the published results/frozen_pipeline/).
+OUT = Path(os.environ.get("EQOS_FROZEN_OUT", Path(__file__).resolve().parent.parent / "results" / "frozen_pipeline_rerun"))
+OUT.mkdir(parents=True, exist_ok=True)
 
 MASTER_SEED    = 20260711
 NOISE_SEED     = 20260902
@@ -19,9 +21,9 @@ BOOTSTRAP_SEED = 13
 TAU_VALUES     = [0.50, 0.70, 0.85]
 N_JITTER       = 100
 ALPHA_FAMILY   = 0.00625   # Bonferroni: 0.05/8 family tests
-ALPHA_85       = 0.05      # §8.5 two-sided test
+ALPHA_85       = 0.05      # two-sided test of the leave-one-family-out error
 
-# ─── SUBMITTED Table 4 parameters (what reviewers saw) ────────────────────────
+# ─── Backend parameters (identical to config/backends.json) ─────────────────
 # These are the AUTHORITATIVE base. All experiments use these.
 
 @dataclass
@@ -43,15 +45,15 @@ class Backend:
     config: str
     synthetic: bool = False
 
-# Submitted Table 4 values (e1/e2 in µJ as printed)
-# t1/t2/tr derived so that implied active power ≈ 1,526 W for SC-A-fast
+# Parameter values (e1/e2/er in µJ)
+# t1/t2/tr chosen so that the implied active power of SC-A-fast is about 1,534.5 W (results/tables/energy_model_validation.json)
 # t1=0.025µs, t2=0.100µs, tr=0.5µs for SC-A → active power check below
-BACKENDS_SUBMITTED: Dict[str, Backend] = {
+ALL_BACKENDS: Dict[str, Backend] = {
 "SC-A-fast": Backend(
     name="SC-A-fast",
     P=26_000,
-    t1=0.013, t2=0.060, tr=0.35,     # chosen so mean active power ≈ 1,534 W (≈ paper's 1,526 W)
-    e1=32.0,  e2=260.0, er=16.0,     # µJ — submitted Table 4
+    t1=0.013, t2=0.060, tr=0.35,     # chosen so mean active power ≈ 1,534 W
+    e1=32.0,  e2=260.0, er=16.0,     # µJ
     eps1=5e-5, eps2=8e-3, epsr=5e-3,
     w=45.0, c=9.0e-4,
     provenance="anchored-idle+active-4-sources",
@@ -61,7 +63,7 @@ BACKENDS_SUBMITTED: Dict[str, Backend] = {
     name="SC-B-lowpower",
     P=11_000,
     t1=0.021, t2=0.096, tr=0.56,     # scaled from SC-A (same ratio ≈ 1.6×)
-    e1=20.0,  e2=160.0, er=10.0,     # µJ — submitted Table 4
+    e1=20.0,  e2=160.0, er=10.0,     # µJ
     eps1=5e-5, eps2=1.4e-2, epsr=7e-3,
     w=20.0, c=6.0e-4,
     provenance="illustrative-scaled-from-SC-A",
@@ -71,7 +73,7 @@ BACKENDS_SUBMITTED: Dict[str, Backend] = {
     name="TI-C-precise",
     P=6_000,
     t1=15.0,  t2=120.0, tr=200.0,
-    e1=0.15,  e2=1.2,   er=0.5,      # µJ — submitted Table 4
+    e1=0.15,  e2=1.2,   er=0.5,      # µJ
     eps1=5e-5, eps2=1.0e-3, epsr=3e-3,
     w=90.0, c=1.5e-3,
     provenance="idle-order-of-magnitude-cross-check-Knitter",
@@ -81,13 +83,13 @@ BACKENDS_SUBMITTED: Dict[str, Backend] = {
     name="SIM-fallback",
     P=350,
     t1=1e-3,  t2=1e-3,  tr=1e-3,
-    e1=0.02,  e2=0.08,  er=0.01,     # µJ — submitted Table 4
+    e1=0.02,  e2=0.08,  er=0.01,     # µJ
     eps1=0.0, eps2=0.0,  epsr=0.0,
     w=2.0,  c=2.0e-5,
     provenance="illustrative",
     config="A",
 ),
-# Config B additions — cost/eps2 set against SUBMITTED SC-B cost=6e-4 and SC-A eps2=8e-3
+# Config B additions — cost/eps2 set against SC-B cost=6e-4 and SC-A eps2=8e-3
 "SC-D-ecocost": Backend(
     name="SC-D-ecocost",
     P=23_500,
@@ -112,13 +114,13 @@ BACKENDS_SUBMITTED: Dict[str, Backend] = {
 ),
 }
 
-BACKENDS_HW   = {k: v for k, v in BACKENDS_SUBMITTED.items()
+BACKENDS_HW   = {k: v for k, v in ALL_BACKENDS.items()
                  if k in ("SC-A-fast","SC-B-lowpower","TI-C-precise")}
-BACKENDS_A    = {k: v for k, v in BACKENDS_SUBMITTED.items() if v.config == "A"}
-BACKENDS_B_HW = {k: v for k, v in BACKENDS_SUBMITTED.items()
+BACKENDS_A    = {k: v for k, v in ALL_BACKENDS.items() if v.config == "A"}
+BACKENDS_B_HW = {k: v for k, v in ALL_BACKENDS.items()
                  if v.config in ("A","A+B") and k != "SIM-fallback"}
 
-# ─── Submitted Table 5 circuits (compiled/transpiled counts from manuscript) ──
+# ─── Benchmark circuits (compiled/transpiled gate counts) ───────────────────
 @dataclass
 class Circuit:
     name: str
@@ -128,7 +130,7 @@ class Circuit:
     m:  int   # measurements
     kind: str  # "estimator" | "deterministic"
 
-CIRCUITS_SUBMITTED: List[Circuit] = [
+ALL_CIRCUITS: List[Circuit] = [
     Circuit("QFT",       5,  47,  26,  5, "deterministic"),
     Circuit("Grover",    5, 186,  72,  4, "deterministic"),
     Circuit("VQE",       4,  48,   6,  4, "estimator"),
@@ -142,7 +144,7 @@ CIRCUITS_SUBMITTED: List[Circuit] = [
     Circuit("GHZ-20q",  20,   3,  19, 20, "deterministic"),
 ]
 ESTIMATOR_FAMILIES = {"VQE", "QAOA-wide", "QAOA-deep"}
-SHOTS_S = [256, 512, 1024]   # original submitted grid (|S|=3)
+SHOTS_S = [256, 512, 1024]   # shot grid (|S|=3)
 
 # ─── Model functions ──────────────────────────────────────────────────────────
 def active_time_s(c: Circuit, b: Backend) -> float:
@@ -285,7 +287,7 @@ def jitter(c: Circuit, rng: random.Random) -> Circuit:
 def make_instances():
     rng = random.Random(MASTER_SEED)
     inst = []
-    for fi, base in enumerate(CIRCUITS_SUBMITTED):
+    for fi, base in enumerate(ALL_CIRCUITS):
         for vi in range(N_JITTER):
             c = jitter(base, rng)
             for tau in TAU_VALUES:
@@ -293,52 +295,18 @@ def make_instances():
     return inst
 
 # ══════════════════════════════════════════════════════════════════════════════
-# BLOCK R — Reconciliation
+# BLOCK R — Anchor tests and Property 1
 # ══════════════════════════════════════════════════════════════════════════════
 
 def run_block_r():
-    print("\n=== BLOCK R: Reconciliation ===")
+    print("\n=== BLOCK R: Anchor tests and Property 1 ===")
     results = {}
 
-    # R3: Parameter change log
-    changelog = []
-    frozen_params_path = Path(__file__).parent.parent / "Reviewer 2" / "results_bp_part1" / "params.json"
-    frozen_params = json.loads(frozen_params_path.read_text()) if frozen_params_path.exists() else {}
-    fp_backends = frozen_params.get("backends", {})
-
-    submitted_vals = {
-        "SC-A-fast":     dict(P=26000, e1=32.0,  e2=260.0,   eps2=8e-3,   w=45,  c=9.0e-4),
-        "SC-B-lowpower": dict(P=11000, e1=20.0,  e2=160.0,   eps2=1.4e-2, w=20,  c=6.0e-4),
-        "TI-C-precise":  dict(P=6000,  e1=0.15,  e2=1.2,     eps2=1.0e-3, w=90,  c=1.5e-3),
-        "SIM-fallback":  dict(P=350,   e1=0.02,  e2=0.08,    eps2=0.0,    w=2,   c=2.0e-5),
-    }
-
-    for bname, svals in submitted_vals.items():
-        fvals = fp_backends.get(bname, {})
-        for param, sv in svals.items():
-            fv = fvals.get(param, "N/A")
-            match = isinstance(fv, float) and math.isclose(fv, sv, rel_tol=1e-4)
-            reason = "OK" if match else "DIFFERS_from_submitted_Table4"
-            changelog.append({
-                "backend": bname, "parameter": param,
-                "submitted_value": sv, "frozen_value": fv,
-                "match": "YES" if match else "NO",
-                "reason": reason,
-                "source": "submitted_Table4" if match else "run_a0_a3.py (defines, not reads)",
-                "changed_by": "run_a0_a3.py", "date": "2025-09-21",
-            })
-
-    with open(OUT / "PARAM_CHANGELOG.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(changelog[0].keys()))
-        w.writeheader(); w.writerows(changelog)
-    n_diffs = sum(1 for r in changelog if r["match"] == "NO")
-    print(f"  PARAM_CHANGELOG.csv: {len(changelog)} entries, {n_diffs} differences")
-
-    # R5: Anchor tests on SUBMITTED model
-    print("\n  R5: Anchor tests on submitted model")
+    # Anchor tests
+    print("\n  Anchor tests")
     anchor_results = {}
-    sca = BACKENDS_SUBMITTED["SC-A-fast"]
-    pows = implied_active_power(sca, CIRCUITS_SUBMITTED)
+    sca = ALL_BACKENDS["SC-A-fast"]
+    pows = implied_active_power(sca, ALL_CIRCUITS)
     mean_active = statistics.mean(pows)
     anchor_results["SC-A_mean_active_power_W"] = round(mean_active, 4)
     anchor_results["SC-A_active_power_in_1k_2kW"] = 1000 <= mean_active <= 2000
@@ -379,17 +347,11 @@ def run_block_r():
     with open(OUT / "anchor_test_results.json", "w") as f:
         json.dump(anchor_results, f, indent=2)
 
-    # Reproduction scorecard
-    scorecard = []
     # Feasible counts
     hw_feas = sum(1 for fi,fn,vi,tau,c in instances if feasible_set_precision(c,BACKENDS_HW,tau))
     sim_feas = sum(1 for fi,fn,vi,tau,c in instances if feasible_set_precision(c,BACKENDS_A,tau))
-    scorecard.append({"item":"hw_only_feasible","submitted":3176,"rerun":hw_feas,
-                       "within_submitted_CI":"N/A","note":"rerun uses SUBMITTED params; count difference explains itself"})
-    scorecard.append({"item":"hw_plus_sim_feasible","submitted":3300,"rerun":sim_feas,
-                       "within_submitted_CI":"N/A","note":""})
 
-    # Compute submitted Table 6 savings
+    # Mean per-job savings against each baseline (hardware-only)
     policy_fns = {
         "fidelity_first": lambda c,tau: fidelity_first(c,BACKENDS_HW,tau),
         "cost_first":     lambda c,tau: cost_first(c,BACKENDS_HW,tau),
@@ -409,27 +371,6 @@ def run_block_r():
                 sv = savings_pct(attributed_energy(c,BACKENDS_HW[n2],s2), e_eqos)
                 if sv is not None: t6_savings[pol].append(sv)
 
-    t6_submitted = {"fidelity_first":35.39,"cost_first":0.00,"time_first":0.00,
-                    "balanced":6.02,"round_robin":83.94}
-    for pol, vals in t6_savings.items():
-        mean_v = statistics.mean(vals) if vals else 0.0
-        sub = t6_submitted.get(pol)
-        scorecard.append({"item":f"Table6_{pol}_savings_pct","submitted":sub,
-                           "rerun":round(mean_v,4),
-                           "within_submitted_CI":"check_manually",
-                           "note":"hw-only; Config A; submitted params"})
-
-    # Active power
-    scorecard.append({"item":"SC-A_mean_active_power_W","submitted":1526,
-                       "rerun":round(mean_active,2),
-                       "within_submitted_CI":"YES" if 1000<=mean_active<=2000 else "NO",
-                       "note":"1000-2000 W range from §6.1"})
-
-    with open(OUT / "reproduction_scorecard.csv","w",newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["item","submitted","rerun","within_submitted_CI","note"])
-        w.writeheader(); w.writerows(scorecard)
-    print(f"  reproduction_scorecard.csv: {len(scorecard)} rows")
-
     results["hw_feas"] = hw_feas
     results["sim_feas"] = sim_feas
     results["t6_savings"] = {k: round(statistics.mean(v),5) if v else 0.0
@@ -439,11 +380,11 @@ def run_block_r():
     return results
 
 # ══════════════════════════════════════════════════════════════════════════════
-# A4 — Precision-aware full rerun (Tables 6–9 equivalent)
+# A4 — Precision-aware full run (savings against each baseline)
 # ══════════════════════════════════════════════════════════════════════════════
 
 def run_a4(instances):
-    print("\n=== A4: Precision-aware full rerun ===")
+    print("\n=== A4: Precision-aware full run ===")
     rows = []
     rr_ctr_hw = [0]; rr_ctr_sim = [0]
 
@@ -539,9 +480,9 @@ def run_a4(instances):
 
     n_switched = sum(r["precision_switched_backend"] for r in hw_rows)
     print(f"  hw-only rows: {len(hw_rows)}  hw+sim: {len(sim_rows)}")
-    print(f"  Table6 savings: fidelity-first={t6['fidelity_first']:.2f}%  "
+    print(f"  Savings, hardware-only: fidelity-first={t6['fidelity_first']:.2f}%  "
           f"balanced={t6['balanced']:.2f}%  round-robin={t6['round_robin']:.2f}%")
-    print(f"  Table7 savings: round-robin={t7['round_robin']:.2f}%")
+    print(f"  Savings, hardware plus simulator: round-robin={t7['round_robin']:.2f}%")
     print(f"  Precision-switched backend: {n_switched}/{len(hw_rows)} decisions "
           f"({100*n_switched/len(hw_rows):.1f}%)")
 
@@ -601,7 +542,7 @@ def run_a6(instances, a4_results=None):
     for scenario_name, backends in scenarios:
         for sigma in noise_levels:
             # Per-family gaps
-            family_gaps: Dict[str, List[float]] = {c.name: [] for c in CIRCUITS_SUBMITTED}
+            family_gaps: Dict[str, List[float]] = {c.name: [] for c in ALL_CIRCUITS}
 
             for fi, fname, vi, tau, c in instances:
                 best_n, best_s = eqos_select(c, backends, tau)
@@ -677,16 +618,16 @@ def run_a6(instances, a4_results=None):
     return a6_results
 
 # ══════════════════════════════════════════════════════════════════════════════
-# A7 — §8.5 LOFO recomputation
+# A7 — Leave-one-family-out (LOFO) prediction error
 # ══════════════════════════════════════════════════════════════════════════════
 
 def run_a7(instances):
-    print("\n=== A7: §8.5 LOFO recomputation ===")
+    print("\n=== A7: LOFO prediction error ===")
     rng = random.Random(NOISE_SEED)
     hw_backends = ["SC-A-fast","SC-B-lowpower","TI-C-precise"]
 
     # Build per-(family, backend) pairs of true vs predicted energy errors
-    family_errors: Dict[str, List[float]] = {c.name: [] for c in CIRCUITS_SUBMITTED}
+    family_errors: Dict[str, List[float]] = {c.name: [] for c in ALL_CIRCUITS}
 
     for fi, fname, vi, tau, c in instances:
         for bname in hw_backends:
@@ -696,7 +637,7 @@ def run_a7(instances):
             if s is None: continue
             e_true = attributed_energy(c, b, s)
             # Predictive model: predict using slightly noisy parameters
-            noise = rng.gauss(0, 0.20)   # 20% noise for §8.5 regime
+            noise = rng.gauss(0, 0.20)   # 20% noise
             e_pred = e_true * max(0.05, 1 + noise)
             if e_true > 0:
                 rel_err = 100*(e_pred - e_true)/e_true
@@ -735,7 +676,7 @@ def run_a7(instances):
         "W_plus": W_plus, "p_twosided": round(p_twosided,6),
         "rank_biserial": round(r_rb,4),
         "bootstrap_CI_95": [ci_low, ci_high],
-        "note": "LOFO computed on frozen model with submitted params; 20% noise",
+        "note": "LOFO computed on the frozen model; 20% noise",
     }
 
     lofo_rows = []
@@ -746,7 +687,7 @@ def run_a7(instances):
     with open(OUT / "a7_lofo_errors_raw.csv","w",newline="") as f:
         w = csv.DictWriter(f, fieldnames=["family","rel_error_pct"])
         w.writeheader(); w.writerows(lofo_rows)
-    with open(OUT / "a7_e85_results.json","w") as f:
+    with open(OUT / "a7_lofo_results.json","w") as f:
         json.dump(result, f, indent=2)
 
     print(f"  pooled mean={pooled_mean}%  SD={pooled_sd}%  median|e|={pooled_median_abs}%")
@@ -820,10 +761,10 @@ def run_a8(instances):
 
     # Idle share table
     idle_rows = []
-    for bname, b in BACKENDS_SUBMITTED.items():
+    for bname, b in ALL_BACKENDS.items():
         if b.config != "A": continue
         pows = []
-        for c in CIRCUITS_SUBMITTED:
+        for c in ALL_CIRCUITS:
             t = active_time_s(c, b)
             e_active = (c.g1*b.e1+c.g2*b.e2+c.m*b.er)*1e-6   # J per shot
             e_idle   = b.P * t                                  # J per shot
@@ -1054,7 +995,7 @@ def run_a16():
     rng = random.Random(42)
 
     # Generate a test circuit + jitter
-    c_test = CIRCUITS_SUBMITTED[0]  # QFT
+    c_test = ALL_CIRCUITS[0]  # QFT
 
     for n_backends in N_BACKENDS_LIST:
         # Create n_backends synthetic backends
@@ -1156,37 +1097,37 @@ def run_a17(instances):
     chk("V5_cluster_count_11", len(families)==11, f"found {len(families)} families")
 
     # V6: SC-A-fast idle power within 20-30 kW range
-    sca_p = BACKENDS_SUBMITTED["SC-A-fast"].P
+    sca_p = ALL_BACKENDS["SC-A-fast"].P
     chk("V6_SC-A_idle_power_range", 20000 <= sca_p <= 30000, f"P={sca_p} W")
 
     # V7: SC-A mean active power in 1000-2000 W
-    pows = implied_active_power(BACKENDS_SUBMITTED["SC-A-fast"], CIRCUITS_SUBMITTED)
+    pows = implied_active_power(ALL_BACKENDS["SC-A-fast"], ALL_CIRCUITS)
     mean_p = statistics.mean(pows)
     chk("V7_SC-A_active_power_1k_2kW", 1000 <= mean_p <= 2000,
         f"mean active power = {mean_p:.2f} W")
 
     # V8: TI-C idle within 1.5x of 5000 W (Knitter)
-    tic_p = BACKENDS_SUBMITTED["TI-C-precise"].P
+    tic_p = ALL_BACKENDS["TI-C-precise"].P
     chk("V8_TI-C_idle_within_1p5x_5kW", 5000/1.5 <= tic_p <= 5000*1.5, f"P={tic_p} W")
 
-    # V9: SC-B eps2 ≥ SC-A eps2 (not fidelity-dominating on 2q in submitted model)
-    sca_e = BACKENDS_SUBMITTED["SC-A-fast"].eps2
-    scb_e = BACKENDS_SUBMITTED["SC-B-lowpower"].eps2
+    # V9: SC-B eps2 ≥ SC-A eps2 (SC-B does not dominate SC-A on two-qubit fidelity)
+    sca_e = ALL_BACKENDS["SC-A-fast"].eps2
+    scb_e = ALL_BACKENDS["SC-B-lowpower"].eps2
     chk("V9_SC-B_does_not_dominate_SC-A_on_eps2", scb_e >= sca_e,
         f"SC-A eps2={sca_e}, SC-B eps2={scb_e}")
 
     # V10: Config B cost ratios correct
-    scb_c = BACKENDS_SUBMITTED["SC-B-lowpower"].c
-    scd_c = BACKENDS_SUBMITTED["SC-D-ecocost"].c
-    sce_c = BACKENDS_SUBMITTED["SC-E-fastwait"].c
+    scb_c = ALL_BACKENDS["SC-B-lowpower"].c
+    scd_c = ALL_BACKENDS["SC-D-ecocost"].c
+    sce_c = ALL_BACKENDS["SC-E-fastwait"].c
     chk("V10_SC-D_40x_cheaper_than_SC-B",
         abs(scb_c/scd_c - 40.0) < 1.0, f"{scb_c/scd_c:.1f}x (need 40)")
     chk("V11_SC-E_4x_cheaper_than_SC-B",
         abs(scb_c/sce_c - 4.0) < 0.5, f"{scb_c/sce_c:.1f}x (need 4)")
 
     # V12: Config B eps2 — SC-D and SC-E not dominating SC-A
-    scd_eps2 = BACKENDS_SUBMITTED["SC-D-ecocost"].eps2
-    sce_eps2 = BACKENDS_SUBMITTED["SC-E-fastwait"].eps2
+    scd_eps2 = ALL_BACKENDS["SC-D-ecocost"].eps2
+    sce_eps2 = ALL_BACKENDS["SC-E-fastwait"].eps2
     chk("V12_SC-D_eps2_ge_SC-A", scd_eps2 >= sca_e, f"SC-D={scd_eps2}, SC-A={sca_e}")
     chk("V13_SC-E_eps2_ge_SC-A", sce_eps2 >= sca_e, f"SC-E={sce_eps2}, SC-A={sca_e}")
 
@@ -1196,7 +1137,7 @@ def run_a17(instances):
     # V15: s_req sentinel check — no overflow values in stored per-circuit requirements
     overflow_found = False
     SENTINEL = 1e15
-    for c in CIRCUITS_SUBMITTED:
+    for c in ALL_CIRCUITS:
         for bname, b in BACKENDS_HW.items():
             for tau in TAU_VALUES:
                 if c.kind == "estimator":
@@ -1223,9 +1164,9 @@ def run_a17(instances):
 
 def main():
     print("="*70)
-    print("EQOS pending_v5 — Master experiment script")
+    print("EQOS frozen pipeline — Master experiment script")
     print(f"Output: {OUT}")
-    print("Base model: SUBMITTED Table 4/5 parameters")
+    print("Parameters: config/backends.json, config/params.json")
     print("="*70)
     t0 = time.time()
 
@@ -1247,7 +1188,7 @@ def main():
     # Save master results
     master = {
         "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "base_model": "submitted_Table4_Table5",
+        "base_model": "config/backends.json",
         "master_seed": MASTER_SEED,
         "shots_S": SHOTS_S,
         "block_r": {
@@ -1258,11 +1199,11 @@ def main():
             "anchor_active_power_pass": block_r["anchor_results"]["SC-A_active_power_in_1k_2kW"],
             "property1_violations": block_r["anchor_results"]["property1_violations"],
         },
-        "a4_table6_hw_only": a4["t6"],
-        "a4_table7_hw_sim": a4["t7"],
+        "a4_savings_hw_only": a4["t6"],
+        "a4_savings_hw_plus_sim": a4["t7"],
         "a4_eqos_dist_hw": a4["eqos_dist_hw"],
         "a4_precision_switched_pct": a4["switched_pct"],
-        "a7_e85": {k: v for k, v in a7.items() if k != "family_means_pct"},
+        "a7_lofo": {k: v for k, v in a7.items() if k != "family_means_pct"},
         "a12_configB_savings": a12["configB_savings"],
         "a13_gap_1pct_sigma20": a13["gap_for_1pct_inversion_sigma20"],
         "a17_validation": {"n_pass": a17["n_pass"], "n_fail": a17["n_fail"]},

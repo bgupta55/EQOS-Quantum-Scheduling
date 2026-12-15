@@ -1,0 +1,5080 @@
+{
+  "07a_07c_07d": {
+    "hw_only_3QPU": {
+      "N": 3143,
+      "table": {
+        "EQOS": {
+          "energy_J": {
+            "pooled_mean": 6409.6740206202985,
+            "family_mean": 10458.441516830597,
+            "CI95_family_bootstrap": [
+              661.4291210067395,
+              27388.90356150561
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.33735310213172126,
+            "family_mean": 0.34877078703115055,
+            "CI95_family_bootstrap": [
+              0.23405381818181814,
+              0.47355548480610293
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 38.495049838076994,
+            "family_mean": 40.94734258109529,
+            "CI95_family_bootstrap": [
+              27.93781025155141,
+              55.82841997042856
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 39.55761428517468,
+            "family_mean": 42.68306662898384,
+            "CI95_family_bootstrap": [
+              28.071127892377213,
+              60.084140939174446
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.1735921556319929,
+            "family_mean": 0.173095943879446,
+            "CI95_family_bootstrap": [
+              0.14439065985048805,
+              0.20127725634579485
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-B-lowpower": 1990,
+            "SC-A-fast": 502,
+            "TI-C-precise": 651
+          }
+        },
+        "Fidelity-first": {
+          "energy_J": {
+            "pooled_mean": 11513.007920593573,
+            "family_mean": 15318.980440350593,
+            "CI95_family_bootstrap": [
+              5494.553064592582,
+              31622.669466102256
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.5027553293032134,
+            "family_mean": 0.5063038779402417,
+            "CI95_family_bootstrap": [
+              0.4189090909090909,
+              0.6110311506675142
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 90.00565609449572,
+            "family_mean": 90.00729272167831,
+            "CI95_family_bootstrap": [
+              90.0027227825,
+              90.0144431751486
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 91.91883199490933,
+            "family_mean": 92.55315973858868,
+            "CI95_family_bootstrap": [
+              90.91575787636364,
+              95.27043691758423
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.2739540469234731,
+            "family_mean": 0.26868304216099825,
+            "CI95_family_bootstrap": [
+              0.2421494965514027,
+              0.28921077051314864
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 19286.881819220274,
+            "family_mean": 18369.293805396763,
+            "CI95_family_bootstrap": [
+              12789.302135353337,
+              23463.298239942033
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 85.70898292501857,
+            "family_mean": 81.63131313131315,
+            "CI95_family_bootstrap": [
+              45.232070707070726,
+              117.90404040404043
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 237.5856188274453,
+            "family_mean": 226.28230302262443,
+            "CI95_family_bootstrap": [
+              151.10830206392933,
+              295.02550897264024
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 241.07596971493612,
+            "family_mean": 229.60659782243766,
+            "CI95_family_bootstrap": [
+              153.80084966088137,
+              298.46592817533724
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 78.93598662989123,
+            "family_mean": 75.1805472659843,
+            "CI95_family_bootstrap": [
+              53.974726506612754,
+              93.17062290887931
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 20.71269487750557,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": null,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": null,
+          "backend_distribution": {
+            "TI-C-precise": 3143
+          }
+        },
+        "Cost-first": {
+          "energy_J": {
+            "pooled_mean": 6991.0066859657645,
+            "family_mean": 11012.116840218716,
+            "CI95_family_bootstrap": [
+              1114.8842427457942,
+              27942.929724515052
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.32892293986636967,
+            "family_mean": 0.34074169612205973,
+            "CI95_family_bootstrap": [
+              0.23054416884933246,
+              0.4611045757151938
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 40.557018558298125,
+            "family_mean": 42.91121157735438,
+            "CI95_family_bootstrap": [
+              29.64941793144794,
+              57.78036703306175
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 41.71692639631435,
+            "family_mean": 44.73964783059353,
+            "CI95_family_bootstrap": [
+              29.919244159299875,
+              61.974985019197234
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.1806208054814124,
+            "family_mean": 0.17979020038754467,
+            "CI95_family_bootstrap": [
+              0.15328563462294106,
+              0.20521164349920612
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 517.2799147048804,
+            "family_mean": 492.66993088407247,
+            "CI95_family_bootstrap": [
+              0.0,
+              1172.9706746730199
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": -0.9491992788206596,
+            "family_mean": -0.9040404040404039,
+            "CI95_family_bootstrap": [
+              -2.0050505050505047,
+              0.0
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 4.58215226090737,
+            "family_mean": 4.364152895767233,
+            "CI95_family_bootstrap": [
+              0.0,
+              10.371924448726984
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 4.798026861962192,
+            "family_mean": 4.569757099135506,
+            "CI95_family_bootstrap": [
+              0.0,
+              10.896062848778312
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 4.540385158844967,
+            "family_mean": 4.324372895227191,
+            "CI95_family_bootstrap": [
+              0.0,
+              10.276003949332043
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 95.4183900731785,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-B-lowpower": 1990,
+            "SC-A-fast": 358,
+            "TI-C-precise": 795
+          }
+        },
+        "Time-first": {
+          "energy_J": {
+            "pooled_mean": 6410.093144341584,
+            "family_mean": 10458.840700423323,
+            "CI95_family_bootstrap": [
+              661.4805459143759,
+              27389.173144853976
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.34267998727330573,
+            "family_mean": 0.35384424157660516,
+            "CI95_family_bootstrap": [
+              0.24054167272727273,
+              0.4771443143038778
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 37.620089661028956,
+            "family_mean": 40.11400929731892,
+            "CI95_family_bootstrap": [
+              26.597316810086195,
+              55.31137436163618
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 38.68274097041553,
+            "family_mean": 41.84981607495717,
+            "CI95_family_bootstrap": [
+              26.68840639830109,
+              59.57679561118706
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.17199274162088268,
+            "family_mean": 0.17157262320159164,
+            "CI95_family_bootstrap": [
+              0.14368176281512043,
+              0.19897416748336602
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 1.6151277917990126,
+            "family_mean": 1.5382868635225142,
+            "CI95_family_bootstrap": [
+              0.0,
+              3.6514825951737433
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 1.5484144660091206,
+            "family_mean": 1.4747474747474747,
+            "CI95_family_bootstrap": [
+              0.0,
+              3.4949494949494944
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": -1.9443558424107779,
+            "family_mean": -1.8518516402112348,
+            "CI95_family_bootstrap": [
+              -4.612794085002049,
+              0.0
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": -1.9441176731935734,
+            "family_mean": -1.85162480207497,
+            "CI95_family_bootstrap": [
+              -4.612191637346949,
+              0.0
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 1.0152792843716936,
+            "family_mean": 0.9669766032667372,
+            "CI95_family_bootstrap": [
+              0.0,
+              2.2838533581213385
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 96.50015908367801,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-B-lowpower": 2100,
+            "SC-A-fast": 392,
+            "TI-C-precise": 651
+          }
+        },
+        "Balanced": {
+          "energy_J": {
+            "pooled_mean": 6991.0066859657645,
+            "family_mean": 11012.116840218716,
+            "CI95_family_bootstrap": [
+              1114.8842427457942,
+              27942.929724515052
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.32892293986636967,
+            "family_mean": 0.34074169612205973,
+            "CI95_family_bootstrap": [
+              0.23054416884933246,
+              0.4611045757151938
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 40.557018558298125,
+            "family_mean": 42.91121157735438,
+            "CI95_family_bootstrap": [
+              29.64941793144794,
+              57.78036703306175
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 41.71692639631435,
+            "family_mean": 44.73964783059353,
+            "CI95_family_bootstrap": [
+              29.919244159299875,
+              61.974985019197234
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.1806208054814124,
+            "family_mean": 0.17979020038754467,
+            "CI95_family_bootstrap": [
+              0.15328563462294106,
+              0.20521164349920612
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 517.2799147048804,
+            "family_mean": 492.66993088407247,
+            "CI95_family_bootstrap": [
+              0.0,
+              1172.9706746730199
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": -0.9491992788206596,
+            "family_mean": -0.9040404040404039,
+            "CI95_family_bootstrap": [
+              -2.0050505050505047,
+              0.0
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 4.58215226090737,
+            "family_mean": 4.364152895767233,
+            "CI95_family_bootstrap": [
+              0.0,
+              10.371924448726984
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 4.798026861962192,
+            "family_mean": 4.569757099135506,
+            "CI95_family_bootstrap": [
+              0.0,
+              10.896062848778312
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 4.540385158844967,
+            "family_mean": 4.324372895227191,
+            "CI95_family_bootstrap": [
+              0.0,
+              10.276003949332043
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 95.4183900731785,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-B-lowpower": 1990,
+            "SC-A-fast": 358,
+            "TI-C-precise": 795
+          }
+        },
+        "MinQueueWait": {
+          "energy_J": {
+            "pooled_mean": 6410.093144341584,
+            "family_mean": 10458.840700423323,
+            "CI95_family_bootstrap": [
+              661.4805459143759,
+              27389.173144853976
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.34267998727330573,
+            "family_mean": 0.35384424157660516,
+            "CI95_family_bootstrap": [
+              0.24054167272727273,
+              0.4771443143038778
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 37.620089661028956,
+            "family_mean": 40.11400929731892,
+            "CI95_family_bootstrap": [
+              26.597316810086195,
+              55.31137436163618
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 38.68274097041553,
+            "family_mean": 41.84981607495717,
+            "CI95_family_bootstrap": [
+              26.68840639830109,
+              59.57679561118706
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.17199274162088268,
+            "family_mean": 0.17157262320159164,
+            "CI95_family_bootstrap": [
+              0.14368176281512043,
+              0.19897416748336602
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 1.6151277917990126,
+            "family_mean": 1.5382868635225142,
+            "CI95_family_bootstrap": [
+              0.0,
+              3.6514825951737433
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 1.5484144660091206,
+            "family_mean": 1.4747474747474747,
+            "CI95_family_bootstrap": [
+              0.0,
+              3.4949494949494944
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": -1.9443558424107779,
+            "family_mean": -1.8518516402112348,
+            "CI95_family_bootstrap": [
+              -4.612794085002049,
+              0.0
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": -1.9441176731935734,
+            "family_mean": -1.85162480207497,
+            "CI95_family_bootstrap": [
+              -4.612191637346949,
+              0.0
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 1.0152792843716936,
+            "family_mean": 0.9669766032667372,
+            "CI95_family_bootstrap": [
+              0.0,
+              2.2838533581213385
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 96.50015908367801,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-B-lowpower": 2100,
+            "SC-A-fast": 392,
+            "TI-C-precise": 651
+          }
+        },
+        "RoundRobin-Feasible": {
+          "energy_J": {
+            "pooled_mean": 7965.898253406808,
+            "family_mean": 11940.627202784533,
+            "CI95_family_bootstrap": [
+              2054.0260362712247,
+              28796.30929693106
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.4248068724148903,
+            "family_mean": 0.4320638779402415,
+            "CI95_family_bootstrap": [
+              0.3256319999999999,
+              0.5524633225683407
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 60.13925908272097,
+            "family_mean": 61.56181217379711,
+            "CI95_family_bootstrap": [
+              53.02590943107437,
+              71.26909999993084
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 61.46044336927522,
+            "family_mean": 63.543852026355964,
+            "CI95_family_bootstrap": [
+              53.41513226081939,
+              75.46425578868627
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.2185408246970848,
+            "family_mean": 0.21590614596174415,
+            "CI95_family_bootstrap": [
+              0.1922808266394509,
+              0.24006640955541966
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 6134.073667668011,
+            "family_mean": 5842.2404659032,
+            "CI95_family_bootstrap": [
+              3516.8549331718114,
+              8099.920719658717
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 41.68522642910171,
+            "family_mean": 39.702020202020215,
+            "CI95_family_bootstrap": [
+              23.944444444444446,
+              54.69734848484848
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 98.52899452450671,
+            "family_mean": 93.84140296682563,
+            "CI95_family_bootstrap": [
+              59.07652423912277,
+              127.07641266208326
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 99.45083047754535,
+            "family_mean": 94.71938187603791,
+            "CI95_family_bootstrap": [
+              59.75352140420474,
+              128.15322617286427
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 33.40046011066101,
+            "family_mean": 31.811407917517442,
+            "CI95_family_bootstrap": [
+              21.90996286626748,
+              40.84586468212718
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 49.252306713331215,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 52.338530066815146,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 52.338530066815146,
+          "backend_distribution": {
+            "SC-A-fast": 997,
+            "TI-C-precise": 1446,
+            "SC-B-lowpower": 700
+          }
+        },
+        "WS-E(1/3,1/3,1/3)": {
+          "energy_J": {
+            "pooled_mean": 6409.6740206202985,
+            "family_mean": 10458.441516830597,
+            "CI95_family_bootstrap": [
+              661.4291210067395,
+              27388.90356150561
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.33735310213172126,
+            "family_mean": 0.34877078703115055,
+            "CI95_family_bootstrap": [
+              0.23405381818181814,
+              0.47355548480610293
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 38.495049838076994,
+            "family_mean": 40.94734258109529,
+            "CI95_family_bootstrap": [
+              27.93781025155141,
+              55.82841997042856
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 39.55761428517468,
+            "family_mean": 42.68306662898384,
+            "CI95_family_bootstrap": [
+              28.071127892377213,
+              60.084140939174446
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.1735921556319929,
+            "family_mean": 0.173095943879446,
+            "CI95_family_bootstrap": [
+              0.14439065985048805,
+              0.20127725634579485
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-B-lowpower": 1990,
+            "SC-A-fast": 502,
+            "TI-C-precise": 651
+          }
+        },
+        "EDP": {
+          "energy_J": {
+            "pooled_mean": 6410.00715782679,
+            "family_mean": 10458.758804782112,
+            "CI95_family_bootstrap": [
+              661.4764511323152,
+              27389.171097462946
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.34158040089086855,
+            "family_mean": 0.3527969688493324,
+            "CI95_family_bootstrap": [
+              0.23844712727272727,
+              0.47669331570247914
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 37.69167731171174,
+            "family_mean": 40.1821911112874,
+            "CI95_family_bootstrap": [
+              26.733680330938437,
+              55.42523927810513
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 38.754318436103084,
+            "family_mean": 41.91798818848929,
+            "CI95_family_bootstrap": [
+              26.824486812338424,
+              59.68403164287625
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.17213213833187085,
+            "family_mean": 0.17170538800845095,
+            "CI95_family_bootstrap": [
+              0.14371657969795884,
+              0.19923238706023833
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 1.1280354597183369,
+            "family_mean": 1.0743683181499188,
+            "CI95_family_bootstrap": [
+              0.0,
+              2.7236455044285535
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 1.0711634319652135,
+            "family_mean": 1.0202020202020199,
+            "CI95_family_bootstrap": [
+              0.0,
+              2.585858585858585
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": -1.7852721833244278,
+            "family_mean": -1.7003365067238414,
+            "CI95_family_bootstrap": [
+              -4.309763818027263,
+              0.0
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": -1.7850589669580696,
+            "family_mean": -1.70013343428764,
+            "CI95_family_bootstrap": [
+              -4.30920890177229,
+              0.0
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 0.8349438232650425,
+            "family_mean": 0.7952207383400087,
+            "CI95_family_bootstrap": [
+              0.0,
+              2.015879772586309
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 96.78650970410436,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-B-lowpower": 2091,
+            "SC-A-fast": 401,
+            "TI-C-precise": 651
+          }
+        },
+        "Min-Power": {
+          "energy_J": {
+            "pooled_mean": 11513.007920593573,
+            "family_mean": 15318.980440350593,
+            "CI95_family_bootstrap": [
+              5494.553064592582,
+              31622.669466102256
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.5027553293032134,
+            "family_mean": 0.5063038779402417,
+            "CI95_family_bootstrap": [
+              0.4189090909090909,
+              0.6110311506675142
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 90.00565609449572,
+            "family_mean": 90.00729272167831,
+            "CI95_family_bootstrap": [
+              90.0027227825,
+              90.0144431751486
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 91.91883199490933,
+            "family_mean": 92.55315973858868,
+            "CI95_family_bootstrap": [
+              90.91575787636364,
+              95.27043691758423
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.2739540469234731,
+            "family_mean": 0.26868304216099825,
+            "CI95_family_bootstrap": [
+              0.2421494965514027,
+              0.28921077051314864
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 19286.881819220274,
+            "family_mean": 18369.293805396763,
+            "CI95_family_bootstrap": [
+              12789.302135353337,
+              23463.298239942033
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 85.70898292501857,
+            "family_mean": 81.63131313131315,
+            "CI95_family_bootstrap": [
+              45.232070707070726,
+              117.90404040404043
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 237.5856188274453,
+            "family_mean": 226.28230302262443,
+            "CI95_family_bootstrap": [
+              151.10830206392933,
+              295.02550897264024
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 241.07596971493612,
+            "family_mean": 229.60659782243766,
+            "CI95_family_bootstrap": [
+              153.80084966088137,
+              298.46592817533724
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 78.93598662989123,
+            "family_mean": 75.1805472659843,
+            "CI95_family_bootstrap": [
+              53.974726506612754,
+              93.17062290887931
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 20.71269487750557,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 25.294304804327076,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 25.294304804327076,
+          "backend_distribution": {
+            "TI-C-precise": 3143
+          }
+        }
+      },
+      "pareto": {
+        "mean_n_candidates": 2.461024498886414,
+        "mean_n_pareto_front": 1.080814508431435,
+        "share_instances_front_size_1": 91.91854915685651,
+        "share_instances_all_candidates_pareto": 25.294304804327076
+      }
+    },
+    "configB_5QPU": {
+      "N": 3143,
+      "table": {
+        "EQOS": {
+          "energy_J": {
+            "pooled_mean": 6409.6740206202985,
+            "family_mean": 10458.441516830597,
+            "CI95_family_bootstrap": [
+              661.4291210067395,
+              27388.90356150561
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.33735310213172126,
+            "family_mean": 0.34877078703115055,
+            "CI95_family_bootstrap": [
+              0.23405381818181814,
+              0.47355548480610293
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 38.495049838076994,
+            "family_mean": 40.94734258109529,
+            "CI95_family_bootstrap": [
+              27.93781025155141,
+              55.82841997042856
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 39.55761428517468,
+            "family_mean": 42.68306662898384,
+            "CI95_family_bootstrap": [
+              28.071127892377213,
+              60.084140939174446
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.1735921556319929,
+            "family_mean": 0.173095943879446,
+            "CI95_family_bootstrap": [
+              0.14439065985048805,
+              0.20127725634579485
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 0.0,
+            "family_mean": 0.0,
+            "CI95_family_bootstrap": [
+              0.0,
+              0.0
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-B-lowpower": 1990,
+            "SC-A-fast": 502,
+            "TI-C-precise": 651
+          }
+        },
+        "Fidelity-first": {
+          "energy_J": {
+            "pooled_mean": 11513.007920593573,
+            "family_mean": 15318.980440350593,
+            "CI95_family_bootstrap": [
+              5494.553064592582,
+              31622.669466102256
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.5027553293032134,
+            "family_mean": 0.5063038779402417,
+            "CI95_family_bootstrap": [
+              0.4189090909090909,
+              0.6110311506675142
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 90.00565609449572,
+            "family_mean": 90.00729272167831,
+            "CI95_family_bootstrap": [
+              90.0027227825,
+              90.0144431751486
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 91.91883199490933,
+            "family_mean": 92.55315973858868,
+            "CI95_family_bootstrap": [
+              90.91575787636364,
+              95.27043691758423
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.2739540469234731,
+            "family_mean": 0.26868304216099825,
+            "CI95_family_bootstrap": [
+              0.2421494965514027,
+              0.28921077051314864
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 19286.881819220274,
+            "family_mean": 18369.293805396763,
+            "CI95_family_bootstrap": [
+              12789.302135353337,
+              23463.298239942033
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 85.70898292501857,
+            "family_mean": 81.63131313131315,
+            "CI95_family_bootstrap": [
+              45.232070707070726,
+              117.90404040404043
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 237.5856188274453,
+            "family_mean": 226.28230302262443,
+            "CI95_family_bootstrap": [
+              151.10830206392933,
+              295.02550897264024
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 241.07596971493612,
+            "family_mean": 229.60659782243766,
+            "CI95_family_bootstrap": [
+              153.80084966088137,
+              298.46592817533724
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 78.93598662989123,
+            "family_mean": 75.1805472659843,
+            "CI95_family_bootstrap": [
+              53.974726506612754,
+              93.17062290887931
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 20.71269487750557,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": null,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": null,
+          "backend_distribution": {
+            "TI-C-precise": 3143
+          }
+        },
+        "Cost-first": {
+          "energy_J": {
+            "pooled_mean": 6891.794051604199,
+            "family_mean": 10917.624322097989,
+            "CI95_family_bootstrap": [
+              1014.1580445207272,
+              27857.612445333965
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.12725024498886414,
+            "family_mean": 0.14866373248569612,
+            "CI95_family_bootstrap": [
+              0.054764218181818196,
+              0.2599091033184997
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 48.301170746212534,
+            "family_mean": 50.286929858146806,
+            "CI95_family_bootstrap": [
+              40.018689304835,
+              61.96864465279176
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 49.44007319954693,
+            "family_mean": 52.095360073793536,
+            "CI95_family_bootstrap": [
+              40.184722510526065,
+              66.4101125737359
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.20283901292218315,
+            "family_mean": 0.2009513597773454,
+            "CI95_family_bootstrap": [
+              0.1740252454093247,
+              0.2269767806235255
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 488.44379042564833,
+            "family_mean": 465.2057070629735,
+            "CI95_family_bootstrap": [
+              116.41600369038994,
+              903.5960729729765
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": -74.31116767419662,
+            "family_mean": -70.77575757575757,
+            "CI95_family_bootstrap": [
+              -88.65877525252525,
+              -49.91056186868687
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 48.172746667404866,
+            "family_mean": 45.88089175019804,
+            "CI95_family_bootstrap": [
+              28.728577000558648,
+              61.68043977208403
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 48.337696754092896,
+            "family_mean": 46.03799421154969,
+            "CI95_family_bootstrap": [
+              28.93830084403267,
+              61.770925113533174
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 45.876925149243164,
+            "family_mean": 43.69429568002159,
+            "CI95_family_bootstrap": [
+              31.402489391428013,
+              54.0366110560279
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 21.221762647152403,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-D-ecocost": 2370,
+            "TI-C-precise": 757,
+            "SC-A-fast": 16
+          }
+        },
+        "Time-first": {
+          "energy_J": {
+            "pooled_mean": 6428.5169677357935,
+            "family_mean": 10476.38799646211,
+            "CI95_family_bootstrap": [
+              680.0193148780605,
+              27409.7307702096
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.1786485777919185,
+            "family_mean": 0.1976167506675143,
+            "CI95_family_bootstrap": [
+              0.10117573818181817,
+              0.30467105200254296
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 27.093840375525613,
+            "family_mean": 30.08855429600468,
+            "CI95_family_bootstrap": [
+              15.124871476370133,
+              47.82409365500875
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 28.156455492907412,
+            "family_mean": 31.824326603500197,
+            "CI95_family_bootstrap": [
+              15.239881707651888,
+              52.16600518576362
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.19021993821485797,
+            "family_mean": 0.18893264710912627,
+            "CI95_family_bootstrap": [
+              0.15967285875226542,
+              0.21756078241163876
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 57.17897707131947,
+            "family_mean": 54.45864391974458,
+            "CI95_family_bootstrap": [
+              41.092054524912356,
+              66.49777456602106
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": -56.77590412557006,
+            "family_mean": -54.074747474747475,
+            "CI95_family_bootstrap": [
+              -68.25814393939393,
+              -37.694128787878796
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": -46.44111463723217,
+            "family_mean": -44.23164342570323,
+            "CI95_family_bootstrap": [
+              -55.898141103453156,
+              -30.469624943882398
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": -46.437467507117255,
+            "family_mean": -44.22816981056652,
+            "CI95_family_bootstrap": [
+              -55.89371239989932,
+              -30.466131996173743
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 29.748763248684103,
+            "family_mean": 28.333443300186104,
+            "CI95_family_bootstrap": [
+              20.633509483631766,
+              34.84925053353257
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 24.59433662106268,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-E-fastwait": 2292,
+            "TI-C-precise": 651,
+            "SC-D-ecocost": 78,
+            "SC-A-fast": 122
+          }
+        },
+        "Balanced": {
+          "energy_J": {
+            "pooled_mean": 6879.157705814827,
+            "family_mean": 10905.589160032536,
+            "CI95_family_bootstrap": [
+              999.4460849376969,
+              27847.077503628076
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.16952078905504298,
+            "family_mean": 0.18892322339478704,
+            "CI95_family_bootstrap": [
+              0.09615691636363638,
+              0.2939935247298156
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 29.075588794853964,
+            "family_mean": 31.976019532958926,
+            "CI95_family_bootstrap": [
+              16.391011117611516,
+              49.93493384738602
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 30.213921731726376,
+            "family_mean": 33.783907327320804,
+            "CI95_family_bootstrap": [
+              16.667858709953936,
+              54.019088336976615
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.19645768840846428,
+            "family_mean": 0.19487363161170349,
+            "CI95_family_bootstrap": [
+              0.16766250955865236,
+              0.22059331585132216
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 438.7144855652603,
+            "family_mean": 417.84231155503426,
+            "CI95_family_bootstrap": [
+              58.26303769525715,
+              862.8595753433702
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": -58.63241064800086,
+            "family_mean": -55.84292929292929,
+            "CI95_family_bootstrap": [
+              -69.37373737373737,
+              -39.66337121212122
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": -42.037229779447884,
+            "family_mean": -40.037276726304455,
+            "CI95_family_bootstrap": [
+              -53.503677168535276,
+              -25.13631299359928
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": -41.86570665319039,
+            "family_mean": -39.873913942720414,
+            "CI95_family_bootstrap": [
+              -53.443559220313205,
+              -24.88810260336647
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 32.55493777672911,
+            "family_mean": 31.006111949169576,
+            "CI95_family_bootstrap": [
+              23.017249769568252,
+              37.746190896424025
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 21.221762647152403,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-E-fastwait": 2238,
+            "TI-C-precise": 757,
+            "SC-D-ecocost": 132,
+            "SC-A-fast": 16
+          }
+        },
+        "MinQueueWait": {
+          "energy_J": {
+            "pooled_mean": 6428.5169677357935,
+            "family_mean": 10476.38799646211,
+            "CI95_family_bootstrap": [
+              680.0193148780605,
+              27409.7307702096
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.1786485777919185,
+            "family_mean": 0.1976167506675143,
+            "CI95_family_bootstrap": [
+              0.10117573818181817,
+              0.30467105200254296
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 27.093840375525613,
+            "family_mean": 30.08855429600468,
+            "CI95_family_bootstrap": [
+              15.124871476370133,
+              47.82409365500875
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 28.156455492907412,
+            "family_mean": 31.824326603500197,
+            "CI95_family_bootstrap": [
+              15.239881707651888,
+              52.16600518576362
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.19021993821485797,
+            "family_mean": 0.18893264710912627,
+            "CI95_family_bootstrap": [
+              0.15967285875226542,
+              0.21756078241163876
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 57.17897707131947,
+            "family_mean": 54.45864391974458,
+            "CI95_family_bootstrap": [
+              41.092054524912356,
+              66.49777456602106
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": -56.77590412557006,
+            "family_mean": -54.074747474747475,
+            "CI95_family_bootstrap": [
+              -68.25814393939393,
+              -37.694128787878796
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": -46.44111463723217,
+            "family_mean": -44.23164342570323,
+            "CI95_family_bootstrap": [
+              -55.898141103453156,
+              -30.469624943882398
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": -46.437467507117255,
+            "family_mean": -44.22816981056652,
+            "CI95_family_bootstrap": [
+              -55.89371239989932,
+              -30.466131996173743
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 29.748763248684103,
+            "family_mean": 28.333443300186104,
+            "CI95_family_bootstrap": [
+              20.633509483631766,
+              34.84925053353257
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 24.59433662106268,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-E-fastwait": 2292,
+            "TI-C-precise": 651,
+            "SC-D-ecocost": 78,
+            "SC-A-fast": 122
+          }
+        },
+        "RoundRobin-Feasible": {
+          "energy_J": {
+            "pooled_mean": 7644.023335919058,
+            "family_mean": 11634.065728340898,
+            "CI95_family_bootstrap": [
+              1862.9288071088486,
+              28442.17745903074
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.3145342411708559,
+            "family_mean": 0.3270375506675143,
+            "CI95_family_bootstrap": [
+              0.23121212785759693,
+              0.43069729769866494
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 51.87934486567324,
+            "family_mean": 53.6948696331362,
+            "CI95_family_bootstrap": [
+              44.39458557060462,
+              64.48246310006472
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 53.14615184770729,
+            "family_mean": 55.625119222632314,
+            "CI95_family_bootstrap": [
+              44.72800259870061,
+              68.9554851264395
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.21082667450327294,
+            "family_mean": 0.20855900230745608,
+            "CI95_family_bootstrap": [
+              0.18393821390690474,
+              0.2330636157163085
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 4070.7996824089605,
+            "family_mean": 3877.1283035792017,
+            "CI95_family_bootstrap": [
+              2770.8088397541087,
+              4840.568541865596
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": -2.5108707179976597,
+            "family_mean": -2.391414141414135,
+            "CI95_family_bootstrap": [
+              -7.200075757575752,
+              1.6920833333333387
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 63.81064948560858,
+            "family_mean": 60.77480949492963,
+            "CI95_family_bootstrap": [
+              39.62873514028965,
+              80.37428940853096
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 64.57742363098332,
+            "family_mean": 61.50510377944864,
+            "CI95_family_bootstrap": [
+              40.17488463623154,
+              81.14002461087972
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 35.73291740084664,
+            "family_mean": 34.032896785109386,
+            "CI95_family_bootstrap": [
+              24.05257455093502,
+              42.586371578533935
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 39.3891186764238,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 70.95132039452751,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 70.95132039452751,
+          "backend_distribution": {
+            "SC-A-fast": 584,
+            "SC-D-ecocost": 473,
+            "TI-C-precise": 1201,
+            "SC-E-fastwait": 465,
+            "SC-B-lowpower": 420
+          }
+        },
+        "WS-E(1/3,1/3,1/3)": {
+          "energy_J": {
+            "pooled_mean": 6426.41336613223,
+            "family_mean": 10474.384475298475,
+            "CI95_family_bootstrap": [
+              678.567320774012,
+              27406.30109360354
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.17609387209672286,
+            "family_mean": 0.19518358703115066,
+            "CI95_family_bootstrap": [
+              0.09922443636363636,
+              0.3027801191099809
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 27.557728454504293,
+            "family_mean": 30.53037254819559,
+            "CI95_family_bootstrap": [
+              15.162719976465343,
+              48.225002865702685
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 28.620261229388483,
+            "family_mean": 32.26606643070019,
+            "CI95_family_bootstrap": [
+              15.27446691638109,
+              52.56921208290395
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.19055532433925668,
+            "family_mean": 0.18925207698457633,
+            "CI95_family_bootstrap": [
+              0.16024893649817532,
+              0.21768275045636054
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 53.06691473828549,
+            "family_mean": 50.54221606740343,
+            "CI95_family_bootstrap": [
+              38.59283608229582,
+              59.7229194130625
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": -57.884717361332065,
+            "family_mean": -55.13080808080808,
+            "CI95_family_bootstrap": [
+              -68.97727272727273,
+              -38.83493686868688
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": -45.41025240068916,
+            "family_mean": -43.249825241020005,
+            "CI95_family_bootstrap": [
+              -55.277064616804616,
+              -29.35674637805884
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": -45.40682934692688,
+            "family_mean": -43.24656504163368,
+            "CI95_family_bootstrap": [
+              -55.274422032999546,
+              -29.354446743628046
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 29.21257412202681,
+            "family_mean": 27.82276377743341,
+            "CI95_family_bootstrap": [
+              20.023508433582833,
+              34.39497681238105
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 24.59433662106268,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-E-fastwait": 2238,
+            "TI-C-precise": 651,
+            "SC-D-ecocost": 132,
+            "SC-A-fast": 122
+          }
+        },
+        "EDP": {
+          "energy_J": {
+            "pooled_mean": 6424.55981601069,
+            "family_mean": 10472.61910922817,
+            "CI95_family_bootstrap": [
+              677.437367449406,
+              27404.210587130816
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.18848132357620107,
+            "family_mean": 0.20698169612205974,
+            "CI95_family_bootstrap": [
+              0.10628363636363634,
+              0.317331220343293
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 27.342010761562516,
+            "family_mean": 30.324917787918015,
+            "CI95_family_bootstrap": [
+              15.141298676127727,
+              48.07560862928344
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 28.404453416236716,
+            "family_mean": 32.060525837749886,
+            "CI95_family_bootstrap": [
+              15.265067846361214,
+              52.466810671929046
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.19095744634985712,
+            "family_mean": 0.18963506773588457,
+            "CI95_family_bootstrap": [
+              0.16095322129270573,
+              0.21788707120196601
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 50.66125024607946,
+            "family_mean": 48.251002885887196,
+            "CI95_family_bootstrap": [
+              34.8270829669213,
+              59.02656894875701
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": -54.385406723936796,
+            "family_mean": -51.7979797979798,
+            "CI95_family_bootstrap": [
+              -66.98251262626262,
+              -34.57777777777778
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": -45.88962497586759,
+            "family_mean": -43.70639130277328,
+            "CI95_family_bootstrap": [
+              -55.561036608702814,
+              -29.816797325262154
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": -45.88639134054746,
+            "family_mean": -43.70331151010323,
+            "CI95_family_bootstrap": [
+              -55.55787085699373,
+              -29.814934873419926
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 28.126888531226953,
+            "family_mean": 26.788730501104943,
+            "CI95_family_bootstrap": [
+              18.4434274226519,
+              33.86389452034413
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 27.076041998090993,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 100.0,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 100.0,
+          "backend_distribution": {
+            "SC-E-fastwait": 2292,
+            "TI-C-precise": 651,
+            "SC-A-fast": 200
+          }
+        },
+        "Min-Power": {
+          "energy_J": {
+            "pooled_mean": 11513.007920593573,
+            "family_mean": 15318.980440350593,
+            "CI95_family_bootstrap": [
+              5494.553064592582,
+              31622.669466102256
+            ]
+          },
+          "cost_usd": {
+            "pooled_mean": 0.5027553293032134,
+            "family_mean": 0.5063038779402417,
+            "CI95_family_bootstrap": [
+              0.4189090909090909,
+              0.6110311506675142
+            ]
+          },
+          "turn_frozen_s": {
+            "pooled_mean": 90.00565609449572,
+            "family_mean": 90.00729272167831,
+            "CI95_family_bootstrap": [
+              90.0027227825,
+              90.0144431751486
+            ]
+          },
+          "turn_s_scaled_s": {
+            "pooled_mean": 91.91883199490933,
+            "family_mean": 92.55315973858868,
+            "CI95_family_bootstrap": [
+              90.91575787636364,
+              95.27043691758423
+            ]
+          },
+          "fidelity_margin": {
+            "pooled_mean": 0.2739540469234731,
+            "family_mean": 0.26868304216099825,
+            "CI95_family_bootstrap": [
+              0.2421494965514027,
+              0.28921077051314864
+            ]
+          },
+          "energy_rel_to_EQOS_pct": {
+            "pooled_mean": 19286.881819220274,
+            "family_mean": 18369.293805396763,
+            "CI95_family_bootstrap": [
+              12789.302135353337,
+              23463.298239942033
+            ]
+          },
+          "cost_rel_to_EQOS_pct": {
+            "pooled_mean": 85.70898292501857,
+            "family_mean": 81.63131313131315,
+            "CI95_family_bootstrap": [
+              45.232070707070726,
+              117.90404040404043
+            ]
+          },
+          "turn_frozen_rel_to_EQOS_pct": {
+            "pooled_mean": 237.5856188274453,
+            "family_mean": 226.28230302262443,
+            "CI95_family_bootstrap": [
+              151.10830206392933,
+              295.02550897264024
+            ]
+          },
+          "turn_s_rel_to_EQOS_pct": {
+            "pooled_mean": 241.07596971493612,
+            "family_mean": 229.60659782243766,
+            "CI95_family_bootstrap": [
+              153.80084966088137,
+              298.46592817533724
+            ]
+          },
+          "EQOS_savings_vs_policy_pct": {
+            "pooled_mean": 78.93598662989123,
+            "family_mean": 75.1805472659843,
+            "CI95_family_bootstrap": [
+              53.974726506612754,
+              93.17062290887931
+            ]
+          },
+          "share_choice_equal_to_EQOS_pct": 20.71269487750557,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_frozen)": 24.085268851415844,
+          "share_choice_pareto_optimal_pct_(E,cost,turn_s)": 24.085268851415844,
+          "backend_distribution": {
+            "TI-C-precise": 3143
+          }
+        }
+      },
+      "pareto": {
+        "mean_n_candidates": 3.9443207126948776,
+        "mean_n_pareto_front": 2.517021953547566,
+        "share_instances_front_size_1": 21.221762647152403,
+        "share_instances_all_candidates_pareto": 24.085268851415844
+      }
+    }
+  },
+  "07b_why_balanced_equals_cost_first": {
+    "hw": {
+      "share_Balanced==Cost-first": 100.0,
+      "share_Time-first==MinQueueWait": 100.0,
+      "share_Cost-first==Time-first": 91.91854915685651,
+      "share_Balanced==Time-first": 91.91854915685651,
+      "share_Cost-first==EQOS": 95.4183900731785,
+      "share_Time-first==EQOS": 96.50015908367801,
+      "balanced_vs_cost_first_pairs_when_differ": {},
+      "n_candidates_distribution": {
+        "3": 2100,
+        "2": 392,
+        "1": 651
+      }
+    },
+    "configB": {
+      "share_Balanced==Cost-first": 28.794145720649063,
+      "share_Time-first==MinQueueWait": 100.0,
+      "share_Cost-first==Time-first": 23.70346802418072,
+      "share_Balanced==Time-first": 94.90932230353167,
+      "share_Cost-first==EQOS": 21.221762647152403,
+      "share_Time-first==EQOS": 24.59433662106268,
+      "balanced_vs_cost_first_pairs_when_differ": {
+        "SC-D-ecocost->SC-E-fastwait": 2238
+      },
+      "n_candidates_distribution": {
+        "5": 2100,
+        "4": 192,
+        "1": 651,
+        "3": 78,
+        "2": 122
+      }
+    },
+    "hw_backend_orderings": {
+      "cost_per_shot": {
+        "SC-A-fast": 0.0009,
+        "SC-B-lowpower": 0.0006,
+        "TI-C-precise": 0.0015
+      },
+      "queue_wait_s": {
+        "SC-A-fast": 45.0,
+        "SC-B-lowpower": 20.0,
+        "TI-C-precise": 90.0
+      },
+      "idle_power_W": {
+        "SC-A-fast": 26000,
+        "SC-B-lowpower": 11000,
+        "TI-C-precise": 6000
+      },
+      "note": "SC-B has the lowest cost/shot, the lowest wait AND the lowest idle power of the three QPUs -> min cost = min wait = min energy for most circuits"
+    }
+  },
+  "07b_balanced_sweep_hw_rawF": {
+    "label": "hardware-only, (1-F) raw (as coded in frozen Balanced)",
+    "n_points": 66,
+    "min": 0.0,
+    "p25": 1.0152792843716936,
+    "median": 4.540385158844967,
+    "p75": 4.540385158844967,
+    "max": 78.93598662989123,
+    "default_(1/3,1/3,1/3)_not_on_grid_value": null,
+    "points": [
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.0,
+        "w_time": 1.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.1,
+        "w_time": 0.9,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.2,
+        "w_time": 0.8,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.3,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.4,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.5,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.0,
+        "family_mean_pct": 0.0,
+        "share_balanced_equals_EQOS_pct": 100.0
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.6,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.7,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.8,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.9,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 1.0,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.0,
+        "w_time": 0.9,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.1,
+        "w_time": 0.8,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.2,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.3,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.4,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.0,
+        "family_mean_pct": 0.0,
+        "share_balanced_equals_EQOS_pct": 100.0
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.5,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.6,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.7,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.8,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.9,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.0,
+        "w_time": 0.8,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.1,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.2,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.3,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.4,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.5,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.6,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.7,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.8,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.0,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.1,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.2,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.3,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8506846809528688,
+        "family_mean_pct": 0.8102127127984443,
+        "share_balanced_equals_EQOS_pct": 99.14094813872096
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.4,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.5,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.6,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.7,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.0,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.1,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.2,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.3,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.4,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.5,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.6,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.0,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.1,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.2,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8506846809528688,
+        "family_mean_pct": 0.8102127127984443,
+        "share_balanced_equals_EQOS_pct": 99.14094813872096
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.3,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.4,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.5,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.0,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.1,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.685628504217911,
+        "family_mean_pct": 1.6054334511384531,
+        "share_balanced_equals_EQOS_pct": 95.92745784282532
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.2,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.3,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.4,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.0,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.1,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8506846809528688,
+        "family_mean_pct": 0.8102127127984443,
+        "share_balanced_equals_EQOS_pct": 99.14094813872096
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.2,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.3,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 9.161258227665744,
+        "family_mean_pct": 8.725404427137404,
+        "share_balanced_equals_EQOS_pct": 90.77314667515112
+      },
+      {
+        "w_acc": 0.8,
+        "w_cost": 0.0,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 8.525930754509385,
+        "family_mean_pct": 8.12030313982515,
+        "share_balanced_equals_EQOS_pct": 82.46897868278714
+      },
+      {
+        "w_acc": 0.8,
+        "w_cost": 0.1,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 18.145464056356197,
+        "family_mean_pct": 17.28217985731137,
+        "share_balanced_equals_EQOS_pct": 78.55552020362711
+      },
+      {
+        "w_acc": 0.8,
+        "w_cost": 0.2,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 21.855460993405554,
+        "family_mean_pct": 20.815670879476865,
+        "share_balanced_equals_EQOS_pct": 74.80114540248171
+      },
+      {
+        "w_acc": 0.9,
+        "w_cost": 0.0,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.95996929736439,
+        "family_mean_pct": 31.39187378836856,
+        "share_balanced_equals_EQOS_pct": 57.33375755647471
+      },
+      {
+        "w_acc": 0.9,
+        "w_cost": 0.1,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 38.749288817928985,
+        "family_mean_pct": 36.90576204689418,
+        "share_balanced_equals_EQOS_pct": 46.35698377346485
+      },
+      {
+        "w_acc": 1.0,
+        "w_cost": 0.0,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      }
+    ]
+  },
+  "07b_balanced_sweep_hw_minmaxF": {
+    "label": "hardware-only, (1-F) min-max normalised per instance (guide formula)",
+    "n_points": 66,
+    "min": 0.0,
+    "p25": 1.0152792843716936,
+    "median": 4.540385158844967,
+    "p75": 33.889658433237415,
+    "max": 78.93598662989123,
+    "default_(1/3,1/3,1/3)_not_on_grid_value": null,
+    "points": [
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.0,
+        "w_time": 1.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.1,
+        "w_time": 0.9,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.2,
+        "w_time": 0.8,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.3,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.4,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.5,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.0,
+        "family_mean_pct": 0.0,
+        "share_balanced_equals_EQOS_pct": 100.0
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.6,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.7,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.8,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.9,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 1.0,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.0,
+        "w_time": 0.9,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.1,
+        "w_time": 0.8,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.2,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.3,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.4,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.0,
+        "family_mean_pct": 0.0,
+        "share_balanced_equals_EQOS_pct": 100.0
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.5,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.6,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.7,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.8,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.9,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.0,
+        "w_time": 0.8,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.1,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.2,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.3,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.0,
+        "family_mean_pct": 0.0,
+        "share_balanced_equals_EQOS_pct": 100.0
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.4,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.5,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.6,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.7,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.8,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.0,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.1,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.8349438232650425,
+        "family_mean_pct": 0.7952207383400087,
+        "share_balanced_equals_EQOS_pct": 96.78650970410436
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.2,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.0,
+        "family_mean_pct": 0.0,
+        "share_balanced_equals_EQOS_pct": 100.0
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.3,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.4,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.5,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.6,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.7,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.0,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 1.0152792843716936,
+        "family_mean_pct": 0.9669766032667372,
+        "share_balanced_equals_EQOS_pct": 96.50015908367801
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.1,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 0.0,
+        "family_mean_pct": 0.0,
+        "share_balanced_equals_EQOS_pct": 100.0
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.2,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.3,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.4,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 4.540385158844967,
+        "family_mean_pct": 4.324372895227191,
+        "share_balanced_equals_EQOS_pct": 95.4183900731785
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.5,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 17.194616933616594,
+        "family_mean_pct": 16.376570006774838,
+        "share_balanced_equals_EQOS_pct": 82.69169583200764
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.6,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 17.194616933616594,
+        "family_mean_pct": 16.376570006774838,
+        "share_balanced_equals_EQOS_pct": 82.69169583200764
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.0,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 20.552589404549718,
+        "family_mean_pct": 19.574784393484777,
+        "share_balanced_equals_EQOS_pct": 36.68469615017499
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.1,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 33.60487371073898,
+        "family_mean_pct": 32.00609638571291,
+        "share_balanced_equals_EQOS_pct": 32.103086223353486
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.2,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 33.60487371073898,
+        "family_mean_pct": 32.00609638571291,
+        "share_balanced_equals_EQOS_pct": 32.103086223353486
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.3,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 33.889658433237415,
+        "family_mean_pct": 32.277332259292486,
+        "share_balanced_equals_EQOS_pct": 31.81673560292714
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.4,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 33.889658433237415,
+        "family_mean_pct": 32.277332259292486,
+        "share_balanced_equals_EQOS_pct": 31.81673560292714
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.5,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 33.889658433237415,
+        "family_mean_pct": 32.277332259292486,
+        "share_balanced_equals_EQOS_pct": 31.81673560292714
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.0,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.1,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.2,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 75.73844542206687,
+        "family_mean_pct": 72.13513150350187,
+        "share_balanced_equals_EQOS_pct": 23.92618517340121
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.3,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 75.73844542206687,
+        "family_mean_pct": 72.13513150350187,
+        "share_balanced_equals_EQOS_pct": 23.92618517340121
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.4,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 75.73844542206687,
+        "family_mean_pct": 72.13513150350187,
+        "share_balanced_equals_EQOS_pct": 23.92618517340121
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.0,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.1,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.2,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.3,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 0.8,
+        "w_cost": 0.0,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 0.8,
+        "w_cost": 0.1,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 0.8,
+        "w_cost": 0.2,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 0.9,
+        "w_cost": 0.0,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 0.9,
+        "w_cost": 0.1,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 1.0,
+        "w_cost": 0.0,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      }
+    ]
+  },
+  "07b_balanced_sweep_configB_rawF": {
+    "label": "config B, raw (1-F)",
+    "n_points": 66,
+    "min": 29.21257412202681,
+    "p25": 29.748763248684103,
+    "median": 32.440981577436226,
+    "p75": 45.79430567170529,
+    "max": 78.93598662989123,
+    "default_(1/3,1/3,1/3)_not_on_grid_value": null,
+    "points": [
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.0,
+        "w_time": 1.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.1,
+        "w_time": 0.9,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.2,
+        "w_time": 0.8,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.3,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.4,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.5,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.21257412202681,
+        "family_mean_pct": 27.82276377743341,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.6,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.55493777672911,
+        "family_mean_pct": 31.006111949169576,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.7,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 34.70700877662091,
+        "family_mean_pct": 33.05579654088471,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.8,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.79430567170529,
+        "family_mean_pct": 43.6156068867181,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 0.9,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.0,
+        "w_cost": 1.0,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.0,
+        "w_time": 0.9,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.1,
+        "w_time": 0.8,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.2,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.3,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.4,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.5,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.55493777672911,
+        "family_mean_pct": 31.006111949169576,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.6,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.29859806979517,
+        "family_mean_pct": 30.761967797989758,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.7,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 34.95860514420128,
+        "family_mean_pct": 33.29542302067412,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.8,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.1,
+        "w_cost": 0.9,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.0,
+        "w_time": 0.8,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.1,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.2,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.3,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.4,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.55493777672911,
+        "family_mean_pct": 31.006111949169576,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.5,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.37438041967144,
+        "family_mean_pct": 30.834144745159794,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.6,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 34.70700877662091,
+        "family_mean_pct": 33.05579654088471,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.7,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.2,
+        "w_cost": 0.8,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.0,
+        "w_time": 0.7,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.1,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.2,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.3,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 30.59944792963697,
+        "family_mean_pct": 29.14365601298454,
+        "share_balanced_equals_EQOS_pct": 23.735284759783646
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.4,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.55493777672911,
+        "family_mean_pct": 31.006111949169576,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.5,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 34.70700877662091,
+        "family_mean_pct": 33.05579654088471,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.6,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.3,
+        "w_cost": 0.7,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.0,
+        "w_time": 0.6,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.1,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.2,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.3,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.55493777672911,
+        "family_mean_pct": 31.006111949169576,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.4,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.45887253091745,
+        "family_mean_pct": 30.914617080204106,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.5,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.79430567170529,
+        "family_mean_pct": 43.6156068867181,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.4,
+        "w_cost": 0.6,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.0,
+        "w_time": 0.5,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.1,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.2,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 30.59944792963697,
+        "family_mean_pct": 29.14365601298454,
+        "share_balanced_equals_EQOS_pct": 23.735284759783646
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.3,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.423090623955,
+        "family_mean_pct": 30.880537524572897,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.4,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.79430567170529,
+        "family_mean_pct": 43.6156068867181,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.5,
+        "w_cost": 0.5,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.0,
+        "w_time": 0.4,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.1,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 30.59944792963697,
+        "family_mean_pct": 29.14365601298454,
+        "share_balanced_equals_EQOS_pct": 23.735284759783646
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.2,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 32.55493777672911,
+        "family_mean_pct": 31.006111949169576,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.3,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 36.517192826355675,
+        "family_mean_pct": 34.779859713101786,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.6,
+        "w_cost": 0.4,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.0,
+        "w_time": 0.3,
+        "EQOS_savings_vs_Balanced_pooled_pct": 29.748763248684103,
+        "family_mean_pct": 28.333443300186104,
+        "share_balanced_equals_EQOS_pct": 24.59433662106268
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.1,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 30.657329083633865,
+        "family_mean_pct": 29.19878342723068,
+        "share_balanced_equals_EQOS_pct": 23.735284759783646
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.2,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 35.14048435484828,
+        "family_mean_pct": 33.46864919008732,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.7,
+        "w_cost": 0.3,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 45.876925149243164,
+        "family_mean_pct": 43.69429568002159,
+        "share_balanced_equals_EQOS_pct": 21.221762647152403
+      },
+      {
+        "w_acc": 0.8,
+        "w_cost": 0.0,
+        "w_time": 0.2,
+        "EQOS_savings_vs_Balanced_pooled_pct": 31.268029869152446,
+        "family_mean_pct": 29.780429660226105,
+        "share_balanced_equals_EQOS_pct": 23.321667196945594
+      },
+      {
+        "w_acc": 0.8,
+        "w_cost": 0.1,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 33.28954621476617,
+        "family_mean_pct": 31.705770834245474,
+        "share_balanced_equals_EQOS_pct": 20.80814508431435
+      },
+      {
+        "w_acc": 0.8,
+        "w_cost": 0.2,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 46.62020171703996,
+        "family_mean_pct": 44.40221030201715,
+        "share_balanced_equals_EQOS_pct": 20.80814508431435
+      },
+      {
+        "w_acc": 0.9,
+        "w_cost": 0.0,
+        "w_time": 0.1,
+        "EQOS_savings_vs_Balanced_pooled_pct": 47.25736980163355,
+        "family_mean_pct": 45.0090646322831,
+        "share_balanced_equals_EQOS_pct": 22.55806554247534
+      },
+      {
+        "w_acc": 0.9,
+        "w_cost": 0.1,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 58.66408498731804,
+        "family_mean_pct": 55.87309670155776,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      },
+      {
+        "w_acc": 1.0,
+        "w_cost": 0.0,
+        "w_time": 0.0,
+        "EQOS_savings_vs_Balanced_pooled_pct": 78.93598662989123,
+        "family_mean_pct": 75.1805472659843,
+        "share_balanced_equals_EQOS_pct": 20.71269487750557
+      }
+    ]
+  },
+  "07d_WS-E_sweep_hw": {
+    "n_points": 66,
+    "min": 0.0,
+    "median": 0.9669766032667372,
+    "max": 4.324372895227191,
+    "points": [
+      {
+        "w_e": 0.0,
+        "w_c": 0.0,
+        "w_t": 1.0,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.1,
+        "w_t": 0.9,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.2,
+        "w_t": 0.8,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.3,
+        "w_t": 0.7,
+        "EQOS_savings_pct": 0.7952207383400087,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.8033725739739102,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.016861840743124
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.4,
+        "w_t": 0.6,
+        "EQOS_savings_pct": 0.7952207383400087,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.8033725739739102,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.016861840743124
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.5,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.6,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.7,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.8,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.9,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 1.0,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.0,
+        "w_t": 0.9,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.1,
+        "w_t": 0.8,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.2,
+        "w_t": 0.7,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.3,
+        "w_t": 0.6,
+        "EQOS_savings_pct": 0.7952207383400087,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.8033725739739102,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.016861840743124
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.4,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.5,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.6,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.7,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.8,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.9,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.0,
+        "w_t": 0.8,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.1,
+        "w_t": 0.7,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.2,
+        "w_t": 0.6,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.3,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 0.7952207383400087,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.8033725739739102,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.016861840743124
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.4,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.5,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.6,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.7,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.8,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.0,
+        "w_t": 0.7,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.1,
+        "w_t": 0.6,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.2,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 0.7952207383400087,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.8033725739739102,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.016861840743124
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.3,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.4,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.5,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.6,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.7,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.0,
+        "w_t": 0.6,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.1,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.2,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 0.7952207383400087,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.8033725739739102,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.016861840743124
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.3,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.4,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.5,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.6,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 4.324372895227191,
+        "EQOS_cost_penalty_vs_WSE_pct": 1.4508431434934772,
+        "EQOS_turn_penalty_vs_WSE_pct": -2.2909405355982173
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.0,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.1,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.2,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 0.7952207383400087,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.8033725739739102,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.016861840743124
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.3,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.4,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.5,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.6,
+        "w_c": 0.0,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.6,
+        "w_c": 0.1,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.6,
+        "w_c": 0.2,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.6,
+        "w_c": 0.3,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.6,
+        "w_c": 0.4,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.7,
+        "w_c": 0.0,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.7,
+        "w_c": 0.1,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 0.7952207383400087,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.8033725739739102,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.016861840743124
+      },
+      {
+        "w_e": 0.7,
+        "w_c": 0.2,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.7,
+        "w_c": 0.3,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.8,
+        "w_c": 0.0,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.8,
+        "w_c": 0.1,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.8,
+        "w_c": 0.2,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 0.9,
+        "w_c": 0.0,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 0.9669766032667372,
+        "EQOS_cost_penalty_vs_WSE_pct": -0.9823417117403753,
+        "EQOS_turn_penalty_vs_WSE_pct": 4.374800020451623
+      },
+      {
+        "w_e": 0.9,
+        "w_c": 0.1,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      },
+      {
+        "w_e": 1.0,
+        "w_c": 0.0,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      }
+    ]
+  },
+  "07d_WS-E_sweep_configB": {
+    "n_points": 66,
+    "min": 0.0,
+    "median": 28.333443300186104,
+    "max": 43.69429568002159,
+    "points": [
+      {
+        "w_e": 0.0,
+        "w_c": 0.0,
+        "w_t": 1.0,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.1,
+        "w_t": 0.9,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.2,
+        "w_t": 0.8,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.3,
+        "w_t": 0.7,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.4,
+        "w_t": 0.6,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.5,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 27.82276377743341,
+        "EQOS_cost_penalty_vs_WSE_pct": 394.4320712694878,
+        "EQOS_turn_penalty_vs_WSE_pct": 132.66664047214243
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.6,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 31.006111949169576,
+        "EQOS_cost_penalty_vs_WSE_pct": 395.641107222399,
+        "EQOS_turn_penalty_vs_WSE_pct": 130.98024133378
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.7,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 33.05579654088471,
+        "EQOS_cost_penalty_vs_WSE_pct": 969.9650015908367,
+        "EQOS_turn_penalty_vs_WSE_pct": 97.4618957538622
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.8,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 43.6156068867181,
+        "EQOS_cost_penalty_vs_WSE_pct": 3090.104995227489,
+        "EQOS_turn_penalty_vs_WSE_pct": -24.12458376038196
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 0.9,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 43.69429568002159,
+        "EQOS_cost_penalty_vs_WSE_pct": 3105.5679287305115,
+        "EQOS_turn_penalty_vs_WSE_pct": -25.367140423413808
+      },
+      {
+        "w_e": 0.0,
+        "w_c": 1.0,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 43.69429568002159,
+        "EQOS_cost_penalty_vs_WSE_pct": 3105.5679287305115,
+        "EQOS_turn_penalty_vs_WSE_pct": -25.367140423413808
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.0,
+        "w_t": 0.9,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.1,
+        "w_t": 0.8,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.2,
+        "w_t": 0.7,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.3,
+        "w_t": 0.6,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.4,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.5,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 27.82276377743341,
+        "EQOS_cost_penalty_vs_WSE_pct": 394.4320712694878,
+        "EQOS_turn_penalty_vs_WSE_pct": 132.66664047214243
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.6,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 30.761967797989758,
+        "EQOS_cost_penalty_vs_WSE_pct": 480.8781419026408,
+        "EQOS_turn_penalty_vs_WSE_pct": 124.49133790980359
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.7,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 33.05579654088471,
+        "EQOS_cost_penalty_vs_WSE_pct": 969.9650015908367,
+        "EQOS_turn_penalty_vs_WSE_pct": 97.4618957538622
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.8,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 43.69429568002159,
+        "EQOS_cost_penalty_vs_WSE_pct": 3105.5679287305115,
+        "EQOS_turn_penalty_vs_WSE_pct": -25.367140423413808
+      },
+      {
+        "w_e": 0.1,
+        "w_c": 0.9,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 43.69429568002159,
+        "EQOS_cost_penalty_vs_WSE_pct": 3105.5679287305115,
+        "EQOS_turn_penalty_vs_WSE_pct": -25.367140423413808
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.0,
+        "w_t": 0.8,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.1,
+        "w_t": 0.7,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.2,
+        "w_t": 0.6,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.3,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.4,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 27.82276377743341,
+        "EQOS_cost_penalty_vs_WSE_pct": 394.4320712694878,
+        "EQOS_turn_penalty_vs_WSE_pct": 132.66664047214243
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.5,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 27.82276377743341,
+        "EQOS_cost_penalty_vs_WSE_pct": 394.4320712694878,
+        "EQOS_turn_penalty_vs_WSE_pct": 132.66664047214243
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.6,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 33.05579654088471,
+        "EQOS_cost_penalty_vs_WSE_pct": 969.9650015908367,
+        "EQOS_turn_penalty_vs_WSE_pct": 97.4618957538622
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.7,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 43.69429568002159,
+        "EQOS_cost_penalty_vs_WSE_pct": 3105.5679287305115,
+        "EQOS_turn_penalty_vs_WSE_pct": -25.367140423413808
+      },
+      {
+        "w_e": 0.2,
+        "w_c": 0.8,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 43.69429568002159,
+        "EQOS_cost_penalty_vs_WSE_pct": 3105.5679287305115,
+        "EQOS_turn_penalty_vs_WSE_pct": -25.367140423413808
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.0,
+        "w_t": 0.7,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.1,
+        "w_t": 0.6,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.2,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.3,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.4,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 27.82276377743341,
+        "EQOS_cost_penalty_vs_WSE_pct": 394.4320712694878,
+        "EQOS_turn_penalty_vs_WSE_pct": 132.66664047214243
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.5,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 29.87244836914854,
+        "EQOS_cost_penalty_vs_WSE_pct": 968.7559656379254,
+        "EQOS_turn_penalty_vs_WSE_pct": 99.14829489222463
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.6,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 43.69429568002159,
+        "EQOS_cost_penalty_vs_WSE_pct": 3105.5679287305115,
+        "EQOS_turn_penalty_vs_WSE_pct": -25.367140423413808
+      },
+      {
+        "w_e": 0.3,
+        "w_c": 0.7,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 43.69429568002159,
+        "EQOS_cost_penalty_vs_WSE_pct": 3105.5679287305115,
+        "EQOS_turn_penalty_vs_WSE_pct": -25.367140423413808
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.0,
+        "w_t": 0.6,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.1,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.2,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.3,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 27.82276377743341,
+        "EQOS_cost_penalty_vs_WSE_pct": 394.4320712694878,
+        "EQOS_turn_penalty_vs_WSE_pct": 132.66664047214243
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.4,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 27.57861962625359,
+        "EQOS_cost_penalty_vs_WSE_pct": 479.66910594972956,
+        "EQOS_turn_penalty_vs_WSE_pct": 126.17773704816602
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.5,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 40.432258714981934,
+        "EQOS_cost_penalty_vs_WSE_pct": 3088.8959592745778,
+        "EQOS_turn_penalty_vs_WSE_pct": -22.43818462201953
+      },
+      {
+        "w_e": 0.4,
+        "w_c": 0.6,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 43.69429568002159,
+        "EQOS_cost_penalty_vs_WSE_pct": 3105.5679287305115,
+        "EQOS_turn_penalty_vs_WSE_pct": -25.367140423413808
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.0,
+        "w_t": 0.5,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.1,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.2,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.3,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 27.82276377743341,
+        "EQOS_cost_penalty_vs_WSE_pct": 394.4320712694878,
+        "EQOS_turn_penalty_vs_WSE_pct": 132.66664047214243
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.4,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 40.432258714981934,
+        "EQOS_cost_penalty_vs_WSE_pct": 3088.8959592745778,
+        "EQOS_turn_penalty_vs_WSE_pct": -22.43818462201953
+      },
+      {
+        "w_e": 0.5,
+        "w_c": 0.5,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 40.51094750828543,
+        "EQOS_cost_penalty_vs_WSE_pct": 3104.3588927776004,
+        "EQOS_turn_penalty_vs_WSE_pct": -23.68074128505138
+      },
+      {
+        "w_e": 0.6,
+        "w_c": 0.0,
+        "w_t": 0.4,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.6,
+        "w_c": 0.1,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.6,
+        "w_c": 0.2,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 27.82276377743341,
+        "EQOS_cost_penalty_vs_WSE_pct": 394.4320712694878,
+        "EQOS_turn_penalty_vs_WSE_pct": 132.66664047214243
+      },
+      {
+        "w_e": 0.6,
+        "w_c": 0.3,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 29.87244836914854,
+        "EQOS_cost_penalty_vs_WSE_pct": 968.7559656379254,
+        "EQOS_turn_penalty_vs_WSE_pct": 99.14829489222463
+      },
+      {
+        "w_e": 0.6,
+        "w_c": 0.4,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 40.51094750828543,
+        "EQOS_cost_penalty_vs_WSE_pct": 3104.3588927776004,
+        "EQOS_turn_penalty_vs_WSE_pct": -23.68074128505138
+      },
+      {
+        "w_e": 0.7,
+        "w_c": 0.0,
+        "w_t": 0.3,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.7,
+        "w_c": 0.1,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.7,
+        "w_c": 0.2,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 27.57861962625359,
+        "EQOS_cost_penalty_vs_WSE_pct": 479.66910594972956,
+        "EQOS_turn_penalty_vs_WSE_pct": 126.17773704816602
+      },
+      {
+        "w_e": 0.7,
+        "w_c": 0.3,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 40.51094750828543,
+        "EQOS_cost_penalty_vs_WSE_pct": 3104.3588927776004,
+        "EQOS_turn_penalty_vs_WSE_pct": -23.68074128505138
+      },
+      {
+        "w_e": 0.8,
+        "w_c": 0.0,
+        "w_t": 0.2,
+        "EQOS_savings_pct": 28.333443300186104,
+        "EQOS_cost_penalty_vs_WSE_pct": 308.2405345211581,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.1219750006152
+      },
+      {
+        "w_e": 0.8,
+        "w_c": 0.1,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 27.82276377743341,
+        "EQOS_cost_penalty_vs_WSE_pct": 394.4320712694878,
+        "EQOS_turn_penalty_vs_WSE_pct": 132.66664047214243
+      },
+      {
+        "w_e": 0.8,
+        "w_c": 0.2,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 40.51094750828543,
+        "EQOS_cost_penalty_vs_WSE_pct": 3104.3588927776004,
+        "EQOS_turn_penalty_vs_WSE_pct": -23.68074128505138
+      },
+      {
+        "w_e": 0.9,
+        "w_c": 0.0,
+        "w_t": 0.1,
+        "EQOS_savings_pct": 28.104213480979844,
+        "EQOS_cost_penalty_vs_WSE_pct": 304.23162583518933,
+        "EQOS_turn_penalty_vs_WSE_pct": 140.04016062861297
+      },
+      {
+        "w_e": 0.9,
+        "w_c": 0.1,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 40.51094750828543,
+        "EQOS_cost_penalty_vs_WSE_pct": 3104.3588927776004,
+        "EQOS_turn_penalty_vs_WSE_pct": -23.68074128505138
+      },
+      {
+        "w_e": 1.0,
+        "w_c": 0.0,
+        "w_t": 0.0,
+        "EQOS_savings_pct": 0.0,
+        "EQOS_cost_penalty_vs_WSE_pct": 0.0,
+        "EQOS_turn_penalty_vs_WSE_pct": 0.0
+      }
+    ]
+  },
+  "07d_EQOS-C_hw": {
+    "B=1.0xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 8.081450843143493,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.0xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 8.081450843143493,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.0xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 8.081450843143493,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.0xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 8.081450843143493,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.0xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 492.66993088407247,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -0.9491992788206596,
+      "turn_change_vs_EQOS_pct": 4.58215226090737
+    },
+    "B=1.0xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 492.66993088407247,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -0.9491992788206596,
+      "turn_change_vs_EQOS_pct": 4.58215226090737
+    },
+    "B=1.1xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 8.081450843143493,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.1xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 8.081450843143493,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.1xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 8.081450843143493,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.1xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 8.081450843143493,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.1xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 492.66993088407247,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -0.9491992788206596,
+      "turn_change_vs_EQOS_pct": 4.58215226090737
+    },
+    "B=1.1xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 492.66993088407247,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -0.9491992788206596,
+      "turn_change_vs_EQOS_pct": 4.58215226090737
+    },
+    "B=1.25xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 3.9452752147629653,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.25xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 3.9452752147629653,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.25xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 3.9452752147629653,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.25xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 3.9452752147629653,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=1.25xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 32.712539136284846,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -0.25983667409057165,
+      "turn_change_vs_EQOS_pct": 0.4455594871291079
+    },
+    "B=1.25xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 32.712539136284846,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -0.25983667409057165,
+      "turn_change_vs_EQOS_pct": 0.4455594871291079
+    },
+    "B=1.5xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.0809369528286412,
+      "infeasible_share_pct": 0.7317849188673242,
+      "cost_change_vs_EQOS_pct": 1.0790598290598288,
+      "turn_change_vs_EQOS_pct": -1.7984328436502168
+    },
+    "B=1.5xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.0809369528286412,
+      "infeasible_share_pct": 0.7317849188673242,
+      "cost_change_vs_EQOS_pct": 1.0790598290598288,
+      "turn_change_vs_EQOS_pct": -1.7984328436502168
+    },
+    "B=1.5xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.0809369528286412,
+      "infeasible_share_pct": 0.7317849188673242,
+      "cost_change_vs_EQOS_pct": 1.0790598290598288,
+      "turn_change_vs_EQOS_pct": -1.7984328436502168
+    },
+    "B=1.5xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.0809369528286412,
+      "infeasible_share_pct": 0.7317849188673242,
+      "cost_change_vs_EQOS_pct": 1.0790598290598288,
+      "turn_change_vs_EQOS_pct": -1.7984328436502168
+    },
+    "B=1.5xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 32.712539136284846,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -0.25983667409057165,
+      "turn_change_vs_EQOS_pct": 0.4455594871291079
+    },
+    "B=1.5xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 32.712539136284846,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -0.25983667409057165,
+      "turn_change_vs_EQOS_pct": 0.4455594871291079
+    },
+    "B=2.0xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.0809369528286412,
+      "infeasible_share_pct": 0.7317849188673242,
+      "cost_change_vs_EQOS_pct": 1.0790598290598288,
+      "turn_change_vs_EQOS_pct": -1.7984328436502168
+    },
+    "B=2.0xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.0809369528286412,
+      "infeasible_share_pct": 0.7317849188673242,
+      "cost_change_vs_EQOS_pct": 1.0790598290598288,
+      "turn_change_vs_EQOS_pct": -1.7984328436502168
+    },
+    "B=2.0xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.0809369528286412,
+      "infeasible_share_pct": 0.7317849188673242,
+      "cost_change_vs_EQOS_pct": 1.0790598290598288,
+      "turn_change_vs_EQOS_pct": -1.7984328436502168
+    },
+    "B=2.0xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.0809369528286412,
+      "infeasible_share_pct": 0.7317849188673242,
+      "cost_change_vs_EQOS_pct": 1.0790598290598288,
+      "turn_change_vs_EQOS_pct": -1.7984328436502168
+    },
+    "B=2.0xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 32.712539136284846,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -0.25983667409057165,
+      "turn_change_vs_EQOS_pct": 0.4455594871291079
+    },
+    "B=2.0xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 32.712539136284846,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -0.25983667409057165,
+      "turn_change_vs_EQOS_pct": 0.4455594871291079
+    },
+    "B=5.0xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.5382868635225138,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 1.5484144660091206,
+      "turn_change_vs_EQOS_pct": -1.944355842410778
+    },
+    "B=5.0xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.5382868635225138,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 1.5484144660091206,
+      "turn_change_vs_EQOS_pct": -1.944355842410778
+    },
+    "B=5.0xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.5382868635225138,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 1.5484144660091206,
+      "turn_change_vs_EQOS_pct": -1.944355842410778
+    },
+    "B=5.0xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.5382868635225138,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 1.5484144660091206,
+      "turn_change_vs_EQOS_pct": -1.944355842410778
+    },
+    "B=5.0xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=5.0xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=infxmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.5382868635225138,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 1.5484144660091206,
+      "turn_change_vs_EQOS_pct": -1.944355842410778
+    },
+    "B=infxmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.5382868635225138,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 1.5484144660091206,
+      "turn_change_vs_EQOS_pct": -1.944355842410778
+    },
+    "B=infxmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.5382868635225138,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 1.5484144660091206,
+      "turn_change_vs_EQOS_pct": -1.944355842410778
+    },
+    "B=infxmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 1.5382868635225138,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 1.5484144660091206,
+      "turn_change_vs_EQOS_pct": -1.944355842410778
+    },
+    "B=infxmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    },
+    "B=infxmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    }
+  },
+  "07d_EQOS-C_configB": {
+    "B=1.0xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 26.48636001356985,
+      "infeasible_share_pct": 76.29653197581928,
+      "cost_change_vs_EQOS_pct": -10.085011185682326,
+      "turn_change_vs_EQOS_pct": -2.326620141837402
+    },
+    "B=1.0xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 26.48636001356985,
+      "infeasible_share_pct": 76.29653197581928,
+      "cost_change_vs_EQOS_pct": -10.085011185682326,
+      "turn_change_vs_EQOS_pct": -2.326620141837402
+    },
+    "B=1.0xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 26.48636001356985,
+      "infeasible_share_pct": 76.29653197581928,
+      "cost_change_vs_EQOS_pct": -10.085011185682326,
+      "turn_change_vs_EQOS_pct": -2.326620141837402
+    },
+    "B=1.0xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 26.48636001356985,
+      "infeasible_share_pct": 76.29653197581928,
+      "cost_change_vs_EQOS_pct": -10.085011185682326,
+      "turn_change_vs_EQOS_pct": -2.326620141837402
+    },
+    "B=1.0xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 465.2057070629735,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -74.31116767419664,
+      "turn_change_vs_EQOS_pct": 48.17274666740488
+    },
+    "B=1.0xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 465.2057070629735,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -74.31116767419664,
+      "turn_change_vs_EQOS_pct": 48.17274666740488
+    },
+    "B=1.1xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 26.48636001356985,
+      "infeasible_share_pct": 76.29653197581928,
+      "cost_change_vs_EQOS_pct": -10.085011185682326,
+      "turn_change_vs_EQOS_pct": -2.326620141837402
+    },
+    "B=1.1xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 26.48636001356985,
+      "infeasible_share_pct": 76.29653197581928,
+      "cost_change_vs_EQOS_pct": -10.085011185682326,
+      "turn_change_vs_EQOS_pct": -2.326620141837402
+    },
+    "B=1.1xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 26.48636001356985,
+      "infeasible_share_pct": 76.29653197581928,
+      "cost_change_vs_EQOS_pct": -10.085011185682326,
+      "turn_change_vs_EQOS_pct": -2.326620141837402
+    },
+    "B=1.1xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 26.48636001356985,
+      "infeasible_share_pct": 76.29653197581928,
+      "cost_change_vs_EQOS_pct": -10.085011185682326,
+      "turn_change_vs_EQOS_pct": -2.326620141837402
+    },
+    "B=1.1xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 465.2057070629735,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -74.31116767419664,
+      "turn_change_vs_EQOS_pct": 48.17274666740488
+    },
+    "B=1.1xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 465.2057070629735,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -74.31116767419664,
+      "turn_change_vs_EQOS_pct": 48.17274666740488
+    },
+    "B=1.25xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=1.25xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=1.25xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=1.25xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=1.25xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 130.61815071162752,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -73.82331106161841,
+      "turn_change_vs_EQOS_pct": 45.245283533292714
+    },
+    "B=1.25xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 130.61815071162752,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -73.82331106161841,
+      "turn_change_vs_EQOS_pct": 45.245283533292714
+    },
+    "B=1.5xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=1.5xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=1.5xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=1.5xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=1.5xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 130.61815071162752,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -73.82331106161841,
+      "turn_change_vs_EQOS_pct": 45.245283533292714
+    },
+    "B=1.5xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 130.61815071162752,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -73.82331106161841,
+      "turn_change_vs_EQOS_pct": 45.245283533292714
+    },
+    "B=2.0xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=2.0xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=2.0xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=2.0xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.40023469041972,
+      "infeasible_share_pct": 73.36939230034999,
+      "cost_change_vs_EQOS_pct": -8.976503385105536,
+      "turn_change_vs_EQOS_pct": -2.0708865061754653
+    },
+    "B=2.0xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 130.61815071162752,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -73.82331106161841,
+      "turn_change_vs_EQOS_pct": 45.245283533292714
+    },
+    "B=2.0xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 130.61815071162752,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -73.82331106161841,
+      "turn_change_vs_EQOS_pct": 45.245283533292714
+    },
+    "B=5.0xmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.129404988333885,
+      "infeasible_share_pct": 72.923958001909,
+      "cost_change_vs_EQOS_pct": -8.82882882882883,
+      "turn_change_vs_EQOS_pct": -2.0368178680010156
+    },
+    "B=5.0xmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.129404988333885,
+      "infeasible_share_pct": 72.923958001909,
+      "cost_change_vs_EQOS_pct": -8.82882882882883,
+      "turn_change_vs_EQOS_pct": -2.0368178680010156
+    },
+    "B=5.0xmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.129404988333885,
+      "infeasible_share_pct": 72.923958001909,
+      "cost_change_vs_EQOS_pct": -8.82882882882883,
+      "turn_change_vs_EQOS_pct": -2.0368178680010156
+    },
+    "B=5.0xmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 20.129404988333885,
+      "infeasible_share_pct": 72.923958001909,
+      "cost_change_vs_EQOS_pct": -8.82882882882883,
+      "turn_change_vs_EQOS_pct": -2.0368178680010156
+    },
+    "B=5.0xmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 97.90561157534268,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -73.56347438752783,
+      "turn_change_vs_EQOS_pct": 44.799724046163604
+    },
+    "B=5.0xmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 97.90561157534268,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -73.56347438752783,
+      "turn_change_vs_EQOS_pct": 44.799724046163604
+    },
+    "B=infxmin_cost,D=1.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 54.45864391974458,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -56.77590412557006,
+      "turn_change_vs_EQOS_pct": -46.44111463723217
+    },
+    "B=infxmin_cost,D=1.25xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 54.45864391974458,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -56.77590412557006,
+      "turn_change_vs_EQOS_pct": -46.44111463723217
+    },
+    "B=infxmin_cost,D=1.5xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 48.251002885887196,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -54.385406723936796,
+      "turn_change_vs_EQOS_pct": -45.88962497586759
+    },
+    "B=infxmin_cost,D=2.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 48.251002885887196,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -54.385406723936796,
+      "turn_change_vs_EQOS_pct": -45.88962497586759
+    },
+    "B=infxmin_cost,D=5.0xmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 3.5079097239665784,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": -8.481281153886947,
+      "turn_change_vs_EQOS_pct": -5.972353810676508
+    },
+    "B=infxmin_cost,D=infxmin_turn": {
+      "energy_price_vs_EQOS_pct_family_mean": 0.0,
+      "infeasible_share_pct": 0.0,
+      "cost_change_vs_EQOS_pct": 0.0,
+      "turn_change_vs_EQOS_pct": 0.0
+    }
+  },
+  "07d_ListEnergy": {
+    "implemented": false,
+    "reason": "The single-job adaptation of an energy-aware list heuristic (Nesmachnow et al. 2013) is not uniquely defined; any such adaptation collapses to either energy-first ranking (= EQOS) or a weighted/EDP-type choice (= WS-E / EDP, both implemented). No claim about its exact rule is made."
+  }
+}

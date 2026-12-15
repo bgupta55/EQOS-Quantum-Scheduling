@@ -1,0 +1,136 @@
+{
+  "prop1_hw_only": {
+    "fidelity_first": {
+      "n": 3143,
+      "viol": 0,
+      "first": []
+    },
+    "cost_first": {
+      "n": 3143,
+      "viol": 0,
+      "first": []
+    },
+    "time_first": {
+      "n": 3143,
+      "viol": 0,
+      "first": []
+    },
+    "min_queue_wait": {
+      "n": 3143,
+      "viol": 0,
+      "first": []
+    },
+    "balanced": {
+      "n": 3143,
+      "viol": 0,
+      "first": []
+    },
+    "round_robin_feasible": {
+      "n": 3143,
+      "viol": 0,
+      "first": []
+    }
+  },
+  "prop1_hw_plus_sim": {
+    "fidelity_first": {
+      "n": 3300,
+      "viol": 0,
+      "first": []
+    },
+    "cost_first": {
+      "n": 3300,
+      "viol": 0,
+      "first": []
+    },
+    "time_first": {
+      "n": 3300,
+      "viol": 0,
+      "first": []
+    },
+    "min_queue_wait": {
+      "n": 3300,
+      "viol": 0,
+      "first": []
+    },
+    "balanced": {
+      "n": 3300,
+      "viol": 0,
+      "first": []
+    },
+    "round_robin_feasible": {
+      "n": 3300,
+      "viol": 0,
+      "first": []
+    }
+  },
+  "prop1_predictive": {
+    "hw_sigma5": {
+      "n": 3143,
+      "violations": 0,
+      "min_regret": 0.0
+    },
+    "hw_sigma10": {
+      "n": 3143,
+      "violations": 0,
+      "min_regret": 0.0
+    },
+    "hw_sigma20": {
+      "n": 3143,
+      "violations": 0,
+      "min_regret": 0.0
+    },
+    "hw_sigma35": {
+      "n": 3143,
+      "violations": 0,
+      "min_regret": 0.0
+    }
+  },
+  "prop1_old_sec85_vector": {
+    "n": 7735,
+    "n_negative": 3867,
+    "share_negative": 0.49993535875888817,
+    "min": -77.39575,
+    "first10_negative": [
+      -25.05037,
+      -0.7296,
+      -37.09,
+      -1.51421,
+      -44.25583,
+      -10.90247,
+      -15.84649,
+      -14.95481,
+      -30.53375,
+      -6.44057
+    ]
+  },
+  "diff_11bench_hw": {
+    "n": 33,
+    "mismatches": 0,
+    "max_rel_energy_diff": 0.0
+  },
+  "diff_11bench_hwsim": {
+    "n": 33,
+    "mismatches": 0,
+    "max_rel_energy_diff": 0.0
+  },
+  "diff_3300_hw": {
+    "n": 3300,
+    "mismatches": 0,
+    "max_rel_energy_diff": 0.0
+  },
+  "diff_3300_hwsim": {
+    "n": 3300,
+    "mismatches": 0,
+    "max_rel_energy_diff": 0.0
+  },
+  "diff_1000_fresh_hw": {
+    "n": 1000,
+    "mismatches": 0,
+    "max_rel_energy_diff": 0.0
+  },
+  "diff_1000_fresh_hwsim": {
+    "n": 1000,
+    "mismatches": 0,
+    "max_rel_energy_diff": 0.0
+  }
+}

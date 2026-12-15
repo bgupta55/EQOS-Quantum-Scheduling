@@ -1,0 +1,35 @@
+EQOS Validation Suite — 2026-12-15T07:44:31Z
+Total: 16 checks  PASS: 16  FAIL: 0
+
+[YES] V1_Property1_EQOS_optimal
+       0 violations / 7735 checks
+[YES] V2_savings_in_range
+       0 out-of-range savings
+[YES] V3_balanced_energy_blind
+       balanced_energy_blind() uses (1-F), norm_cost, norm_time only
+[YES] V4_roundrobin_in_feasible_set
+       0 infeasible picks
+[YES] V21_roundrobin_in_precision_feasible_set
+       0 picks outside precision-feasible set
+[YES] V5_cluster_count_11
+       found 11 families
+[YES] V6_SC-A_idle_power_range
+       P=26000 W
+[YES] V7_SC-A_active_power_1k_2kW
+       mean active power = 1534.49 W
+[YES] V8_TI-C_idle_within_1p5x_5kW
+       P=6000 W
+[YES] V9_SC-B_does_not_dominate_SC-A_on_eps2
+       SC-A eps2=0.008, SC-B eps2=0.014
+[YES] V10_SC-D_40x_cheaper_than_SC-B
+       40.0x (need 40)
+[YES] V11_SC-E_4x_cheaper_than_SC-B
+       4.0x (need 4)
+[YES] V12_SC-D_eps2_ge_SC-A
+       SC-D=0.009, SC-A=0.008
+[YES] V13_SC-E_eps2_ge_SC-A
+       SC-E=0.0095, SC-A=0.008
+[YES] V14_shots_grid_is_256_512_1024
+       [256, 512, 1024]
+[YES] V15_no_overflow_in_s_req
+       checked all (circuit, backend, tau)

@@ -1,0 +1,342 @@
+{
+  "hw_only": {
+    "sigma5": {
+      "sigma_pct": 5,
+      "n_instances": 3143,
+      "K": 30,
+      "n_draws": 94290,
+      "family_gap_pct": {
+        "QFT": 0.0,
+        "Grover": 0.0,
+        "VQE": 0.005918500505426442,
+        "QAOA-wide": 0.0,
+        "QAOA-deep": 0.0,
+        "BV": 0.0,
+        "DJ": 0.0,
+        "GHZ": 0.0,
+        "Rep": 0.0,
+        "QFT-16q": 0.0,
+        "GHZ-20q": 0.0
+      },
+      "pooled_mean_gap_pct": 0.0005380455004933129,
+      "cluster_boot_CI_seed13": [
+        0.0,
+        0.0016141365014799387
+      ],
+      "family_min": 0.0,
+      "family_median": 0.0,
+      "family_max": 0.005918500505426442,
+      "flip_k": 1,
+      "flip_n": 94290,
+      "flip_rate_pct": 0.0010605578534309047,
+      "flip_CP95_pct": [
+        2.6850996484513586e-05,
+        0.005908906906846433
+      ],
+      "regret_p95_pct": 0.0,
+      "regret_max_pct": 35.13132954237747,
+      "regret_min": 0.0,
+      "n_eff": 1,
+      "upper95_lt_1pct": true,
+      "upper95_lt_5pct": true,
+      "wilcoxon_exact_greater_p": 0.5,
+      "wilcoxon_p_min_attainable": 0.5
+    },
+    "sigma10": {
+      "sigma_pct": 10,
+      "n_instances": 3143,
+      "K": 30,
+      "n_draws": 94290,
+      "family_gap_pct": {
+        "QFT": 0.00021054129043367257,
+        "Grover": 0.0,
+        "VQE": 0.34959981238161825,
+        "QAOA-wide": 0.02197605700941022,
+        "QAOA-deep": 0.0018007821582033006,
+        "BV": 0.1293016421680312,
+        "DJ": 0.1828600814256268,
+        "GHZ": 0.20543597129578434,
+        "Rep": 0.20227404681382674,
+        "QFT-16q": 0.0,
+        "GHZ-20q": 0.000663871634273642
+      },
+      "pooled_mean_gap_pct": 0.09946570965247346,
+      "cluster_boot_CI_seed13": [
+        0.035037134906108824,
+        0.17328247466620306
+      ],
+      "family_min": 0.0,
+      "family_median": 0.02197605700941022,
+      "family_max": 0.34959981238161825,
+      "flip_k": 256,
+      "flip_n": 94290,
+      "flip_rate_pct": 0.2715028104783116,
+      "flip_CP95_pct": [
+        0.23929727794241687,
+        0.30682529597967145
+      ],
+      "regret_p95_pct": 0.0,
+      "regret_max_pct": 48.64602500760659,
+      "regret_min": 0.0,
+      "n_eff": 9,
+      "upper95_lt_1pct": true,
+      "upper95_lt_5pct": true,
+      "wilcoxon_exact_greater_p": 0.001953125,
+      "wilcoxon_p_min_attainable": 0.001953125
+    },
+    "sigma20": {
+      "sigma_pct": 20,
+      "n_instances": 3143,
+      "K": 30,
+      "n_draws": 94290,
+      "family_gap_pct": {
+        "QFT": 0.010465094585484419,
+        "Grover": 0.0,
+        "VQE": 4.556387311526848,
+        "QAOA-wide": 0.6035057158917414,
+        "QAOA-deep": 0.05680841677228589,
+        "BV": 4.3025158371412,
+        "DJ": 4.326218866355033,
+        "GHZ": 4.587187756960019,
+        "Rep": 4.200072318946485,
+        "QFT-16q": 0.0,
+        "GHZ-20q": 0.017613166438285782
+      },
+      "pooled_mean_gap_pct": 2.060070407692489,
+      "cluster_boot_CI_seed13": [
+        0.8432590474593116,
+        3.2815556984766054
+      ],
+      "family_min": 0.0,
+      "family_median": 0.6035057158917414,
+      "family_max": 4.587187756960019,
+      "flip_k": 5844,
+      "flip_n": 94290,
+      "flip_rate_pct": 6.197900095450207,
+      "flip_CP95_pct": [
+        6.044817119262478,
+        6.353684384677527
+      ],
+      "regret_p95_pct": 47.88499248733034,
+      "regret_max_pct": 170.10273376284175,
+      "regret_min": 0.0,
+      "n_eff": 9,
+      "upper95_lt_1pct": false,
+      "upper95_lt_5pct": true,
+      "wilcoxon_exact_greater_p": 0.001953125,
+      "wilcoxon_p_min_attainable": 0.001953125
+    },
+    "sigma35": {
+      "sigma_pct": 35,
+      "n_instances": 3143,
+      "K": 30,
+      "n_draws": 94290,
+      "family_gap_pct": {
+        "QFT": 0.027200239540481917,
+        "Grover": 0.0,
+        "VQE": 10.119518219278575,
+        "QAOA-wide": 1.4626408154913138,
+        "QAOA-deep": 0.14351573949478327,
+        "BV": 10.59607242834741,
+        "DJ": 10.672535525727351,
+        "GHZ": 10.538437804915281,
+        "Rep": 10.558111170513108,
+        "QFT-16q": 0.0,
+        "GHZ-20q": 0.03937424450723807
+      },
+      "pooled_mean_gap_pct": 4.923400562528685,
+      "cluster_boot_CI_seed13": [
+        2.0367921481170876,
+        7.813429216577821
+      ],
+      "family_min": 0.0,
+      "family_median": 1.4626408154913138,
+      "family_max": 10.672535525727351,
+      "flip_k": 14000,
+      "flip_n": 94290,
+      "flip_rate_pct": 14.847809948032666,
+      "flip_CP95_pct": [
+        14.621406002361692,
+        15.076378592914427
+      ],
+      "regret_p95_pct": 48.09179989685403,
+      "regret_max_pct": 170.10940161071517,
+      "regret_min": 0.0,
+      "n_eff": 9,
+      "upper95_lt_1pct": false,
+      "upper95_lt_5pct": false,
+      "wilcoxon_exact_greater_p": 0.001953125,
+      "wilcoxon_p_min_attainable": 0.001953125
+    }
+  },
+  "hw_plus_sim": {
+    "sigma5": {
+      "sigma_pct": 5,
+      "n_instances": 3300,
+      "K": 30,
+      "n_draws": 99000,
+      "family_gap_pct": {
+        "QFT": 0.0,
+        "Grover": 0.0,
+        "VQE": 0.0,
+        "QAOA-wide": 0.0,
+        "QAOA-deep": 0.0,
+        "BV": 0.0,
+        "DJ": 0.0,
+        "GHZ": 0.0,
+        "Rep": 0.0,
+        "QFT-16q": 0.0,
+        "GHZ-20q": 0.0
+      },
+      "pooled_mean_gap_pct": 0.0,
+      "cluster_boot_CI_seed13": [
+        0.0,
+        0.0
+      ],
+      "family_min": 0.0,
+      "family_median": 0.0,
+      "family_max": 0.0,
+      "flip_k": 0,
+      "flip_n": 99000,
+      "flip_rate_pct": 0.0,
+      "flip_CP95_pct": [
+        0.0,
+        0.003726071442974933
+      ],
+      "regret_p95_pct": 0.0,
+      "regret_max_pct": 0.0,
+      "regret_min": 0.0,
+      "n_eff": 0,
+      "upper95_lt_1pct": true,
+      "upper95_lt_5pct": true,
+      "wilcoxon_exact_greater_p": "not applicable (all gaps are exactly 0)",
+      "all_gaps_zero": true
+    },
+    "sigma10": {
+      "sigma_pct": 10,
+      "n_instances": 3300,
+      "K": 30,
+      "n_draws": 99000,
+      "family_gap_pct": {
+        "QFT": 0.0,
+        "Grover": 0.0,
+        "VQE": 0.0,
+        "QAOA-wide": 0.0,
+        "QAOA-deep": 0.0,
+        "BV": 0.0,
+        "DJ": 0.0,
+        "GHZ": 0.0,
+        "Rep": 0.0,
+        "QFT-16q": 0.0,
+        "GHZ-20q": 0.0
+      },
+      "pooled_mean_gap_pct": 0.0,
+      "cluster_boot_CI_seed13": [
+        0.0,
+        0.0
+      ],
+      "family_min": 0.0,
+      "family_median": 0.0,
+      "family_max": 0.0,
+      "flip_k": 0,
+      "flip_n": 99000,
+      "flip_rate_pct": 0.0,
+      "flip_CP95_pct": [
+        0.0,
+        0.003726071442974933
+      ],
+      "regret_p95_pct": 0.0,
+      "regret_max_pct": 0.0,
+      "regret_min": 0.0,
+      "n_eff": 0,
+      "upper95_lt_1pct": true,
+      "upper95_lt_5pct": true,
+      "wilcoxon_exact_greater_p": "not applicable (all gaps are exactly 0)",
+      "all_gaps_zero": true
+    },
+    "sigma20": {
+      "sigma_pct": 20,
+      "n_instances": 3300,
+      "K": 30,
+      "n_draws": 99000,
+      "family_gap_pct": {
+        "QFT": 0.0,
+        "Grover": 0.0,
+        "VQE": 0.0,
+        "QAOA-wide": 0.0,
+        "QAOA-deep": 0.0,
+        "BV": 0.0,
+        "DJ": 0.0,
+        "GHZ": 0.0,
+        "Rep": 0.0,
+        "QFT-16q": 0.0,
+        "GHZ-20q": 0.0
+      },
+      "pooled_mean_gap_pct": 0.0,
+      "cluster_boot_CI_seed13": [
+        0.0,
+        0.0
+      ],
+      "family_min": 0.0,
+      "family_median": 0.0,
+      "family_max": 0.0,
+      "flip_k": 0,
+      "flip_n": 99000,
+      "flip_rate_pct": 0.0,
+      "flip_CP95_pct": [
+        0.0,
+        0.003726071442974933
+      ],
+      "regret_p95_pct": 0.0,
+      "regret_max_pct": 0.0,
+      "regret_min": 0.0,
+      "n_eff": 0,
+      "upper95_lt_1pct": true,
+      "upper95_lt_5pct": true,
+      "wilcoxon_exact_greater_p": "not applicable (all gaps are exactly 0)",
+      "all_gaps_zero": true
+    },
+    "sigma35": {
+      "sigma_pct": 35,
+      "n_instances": 3300,
+      "K": 30,
+      "n_draws": 99000,
+      "family_gap_pct": {
+        "QFT": 0.0,
+        "Grover": 0.0,
+        "VQE": 0.0,
+        "QAOA-wide": 0.0,
+        "QAOA-deep": 0.0,
+        "BV": 0.0,
+        "DJ": 0.0,
+        "GHZ": 0.0,
+        "Rep": 0.0,
+        "QFT-16q": 0.0,
+        "GHZ-20q": 0.0
+      },
+      "pooled_mean_gap_pct": 0.0,
+      "cluster_boot_CI_seed13": [
+        0.0,
+        0.0
+      ],
+      "family_min": 0.0,
+      "family_median": 0.0,
+      "family_max": 0.0,
+      "flip_k": 0,
+      "flip_n": 99000,
+      "flip_rate_pct": 0.0,
+      "flip_CP95_pct": [
+        0.0,
+        0.003726071442974933
+      ],
+      "regret_p95_pct": 0.0,
+      "regret_max_pct": 0.0,
+      "regret_min": 0.0,
+      "n_eff": 0,
+      "upper95_lt_1pct": true,
+      "upper95_lt_5pct": true,
+      "wilcoxon_exact_greater_p": "not applicable (all gaps are exactly 0)",
+      "all_gaps_zero": true
+    }
+  }
+}

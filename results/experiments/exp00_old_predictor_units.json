@@ -1,0 +1,35 @@
+{
+  "n": 9900,
+  "mean_fraction": -2.7513601421462726,
+  "sd_fraction": 6.106520620615994,
+  "median_abs_fraction": 1.598735385296723,
+  "mean_as_percent": -275.13601421462727,
+  "sd_as_percent": 610.6520620615994,
+  "median_abs_as_percent": 159.8735385296723,
+  "family_mean_fraction": {
+    "QFT": -1.2370279979837497,
+    "Grover": 0.7754734759055164,
+    "VQE": -4.659524384525377,
+    "QAOA-wide": -1.9975224403051899,
+    "QAOA-deep": -1.9919117205517083,
+    "BV": -6.00383248074417,
+    "DJ": -6.4360606782220104,
+    "GHZ": -5.040599585277393,
+    "RepCode": -5.630366610163164,
+    "QFT-large": 1.8307399199827694,
+    "GHZ-large": 0.1256709382754796
+  },
+  "per_backend_mean_fraction": {
+    "SC-A-fast": -2.681275504320428,
+    "SC-B-lowpower": -2.7088569990744245,
+    "TI-C-precise": -2.8639479230439644
+  },
+  "stored_json_raw_errors_pct_mean": -2.7513601421462726,
+  "stored_json_raw_errors_pct_sd": 6.106520620615994,
+  "stored_json_raw_errors_pct_median_abs": 1.598735385296723,
+  "stored_json_field_mean_pct": -275.13601421462727,
+  "stored_json_field_std_pct": 610.6520620615994,
+  "stored_json_field_median_abs_pct": 159.8735385296723,
+  "replication_matches_stored_json": true,
+  "share_predictions_negative(err<-1)": 0.39474747474747474
+}
