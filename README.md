@@ -1,11 +1,5 @@
 # EQOS: An Energy-Aware Resource Scheduling Framework for Hybrid Quantum–HPC Grid Environments
 
-[![Journal: Journal of Grid Computing](https://img.shields.io/badge/Journal-Journal%20of%20Grid%20Computing-orange.svg)](https://www.springer.com/journal/10723)
-[![Publisher: Springer Nature](https://img.shields.io/badge/Publisher-Springer%20Nature-blue.svg)](https://link.springer.com/)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-blue.svg)](https://www.python.org/downloads/)
-[![Validation](https://img.shields.io/badge/Validation-Table%204%2F5%20Verified-brightgreen.svg)](src/check_frozen_vs_submitted.py)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
 ---
 
 ## 📌 Overview
@@ -14,9 +8,6 @@ This repository contains the authoritative, frozen code, parameters, and experim
 
 > **"EQOS: An Energy-Aware Resource Scheduling Framework for Hybrid Quantum–HPC Grid Environments"**  
 > *Authors:* Bhanwar Gupta and Sanjeev Rana  
-> *Target Journal:* **Journal of Grid Computing** (Springer Nature)  
-> *Submission ID:* `1337e9d4-32aa-4c57-ac7f-59f27ad7030a`
-
 ---
 
 ## 🔬 Core Manuscript Results & Parameters
