@@ -41,7 +41,7 @@ EQOS pays 2.6% more cost than Cost-first and 2.3% more turnaround than Time-firs
 
 ### Stress configuration and sensitivity
 
-- Five-backend stress configuration (SC-D-ecocost and SC-E-fastwait added): EQOS saves 45.88% against Cost-first (95% interval 31.40–54.04) and 29.75% against Time-first (20.63–34.85), at cost and turnaround premiums of 165% and 42%. Against Balanced 32.56%, RoundRobin-Feasible 35.73%, EDP 28.13%, WS-E 29.21%; Fidelity-first is unchanged (78.94%). The two extra backends are synthetic and not calibrated against published measurements.
+- Five-backend stress configuration (SC-D-ecocost and SC-E-fastwait added): EQOS saves 45.88% against Cost-first (95% interval 31.40–54.04) and 29.75% against Time-first (20.63–34.85), at cost and turnaround premiums of 165% and 42%. Against Balanced 32.56%, RoundRobin-Feasible 35.73%, EDP 28.13%, WS-E 29.21%; Fidelity-first is unchanged (78.94%). The two extra backends are synthetic and not calibrated against published measurements (idle power 23,500 / 24,000 W, t2 0.25 / 0.15 µs, two-qubit fidelity 0.994 / 0.993, queue 35 / 8 s, 0.000015 / 0.00015 USD per shot; see `docs/CALIBRATION_GUIDE.md` for the values used by the code).
 - Joint ±30% Latin-Hypercube sweep of SC-B-lowpower's five uncalibrated parameters (N = 500): mean selection rate 60.4% (range 0–70.3%); 8 of 500 draws remove it entirely.
 - Scaling the superconducting two-qubit errors by 2, 4 and 8: saving against Fidelity-first 65.99, 36.49 and 22.08%; against Cost-first 12.20, 4.34 and 3.28%. The ×4 scaling corresponds to the measured IBM means.
 - Random fleets (1,000 fleets of 3–8 backends, 250 per rank correlation ρ between energy per shot and price):

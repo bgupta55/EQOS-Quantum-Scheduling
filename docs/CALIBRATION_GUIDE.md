@@ -41,7 +41,14 @@ The TI-C two-qubit error is 1e-3 (earlier versions of this repository used 2e-3)
 - **Calibration target.** The gate energies of SC-A-fast are chosen so that the circuit-mean implied active power equals 1,534.5 W (1.5345 kW) over the 11 benchmark circuits. This is a calibration target, not an independent validation of the model. The per-circuit implied active power ranges from 0.61 to 3.06 kW (`results/tables/energy_model_validation.json`). The per-primitive implied power spans 46–4,333 W.
 - **TI-C-precise** idle power is cross-checked against an order-of-magnitude figure from the literature, not measured.
 - **SIM-fallback** is a classical simulator node; a 250–400 W band is checked in the sensitivity analysis.
-- **Stress backends** (SC-D-ecocost, SC-E-fastwait) are synthetic and appear only in the five-backend stress configuration. They use the values stored in `config/params.json`.
+- **Stress backends** (SC-D-ecocost, SC-E-fastwait) are synthetic and appear only in the five-backend stress configuration. Tabulated values:
+
+| Profile | P_idle (W) | t2 (µs) | 2-qubit fidelity | Queue (s) | Cost / shot (USD) |
+|---|---|---|---|---|---|
+| SC-D-ecocost | 23,500 | 0.25 | 0.994 | 35 | 0.000015 |
+| SC-E-fastwait | 24,000 | 0.15 | 0.993 | 8 | 0.00015 |
+
+`config/backends.json` lists these tabulated t2 and ε₂ (0.006 / 0.007). The code and the stored stress results use the values in `config/params.json` (t2 0.12 / 0.08 µs, ε₂ 0.009 / 0.0095); every other field is identical in the two files, and the stored stress savings were not recomputed with the tabulated values.
 
 ## Changing a parameter
 

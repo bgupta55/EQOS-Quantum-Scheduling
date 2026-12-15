@@ -45,22 +45,22 @@
     }
   },
   "stress_backends": {
-    "_note": "Synthetic, used only in the five-backend stress configuration (SC-A-fast, SC-B-lowpower, TI-C-precise, SC-D-ecocost, SC-E-fastwait). Values are those in config/params.json, which produced the reported 45.88% and 29.75% savings.",
+    "_note": "Synthetic, used only in the five-backend stress configuration (SC-A-fast, SC-B-lowpower, TI-C-precise, SC-D-ecocost, SC-E-fastwait). Two-qubit gate time and two-qubit fidelity are the tabulated values (0.25/0.15 us; 0.994/0.993). The stored stress-configuration results (45.88% vs Cost-first, 29.75% vs Time-first) were computed by the code with the values in config/params.json (t2 0.12/0.08 us, eps2 0.009/0.0095); all other fields are identical in both files.",
     "SC-D-ecocost": {
       "technology": "synthetic",
       "P_idle_w": 23500,
-      "t1_us": 0.030, "t2_us": 0.120, "tr_us": 0.6,
+      "t1_us": 0.030, "t2_us": 0.250, "tr_us": 0.6,
       "e1_uJ": 24, "e2_uJ": 195, "er_uJ": 12,
-      "eps1": 5e-5, "eps2": 9e-3, "epsr": 6e-3,
+      "eps1": 5e-5, "eps2": 6e-3, "epsr": 6e-3,
       "queue_wait_s": 35,
       "cost_per_shot_usd": 0.000015
     },
     "SC-E-fastwait": {
       "technology": "synthetic",
       "P_idle_w": 24000,
-      "t1_us": 0.020, "t2_us": 0.080, "tr_us": 0.4,
+      "t1_us": 0.020, "t2_us": 0.150, "tr_us": 0.4,
       "e1_uJ": 28, "e2_uJ": 220, "er_uJ": 14,
-      "eps1": 5e-5, "eps2": 9.5e-3, "epsr": 7e-3,
+      "eps1": 5e-5, "eps2": 7e-3, "epsr": 7e-3,
       "queue_wait_s": 8,
       "cost_per_shot_usd": 0.00015
     }

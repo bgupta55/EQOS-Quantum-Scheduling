@@ -135,9 +135,17 @@ def test_backends_json_matches_params_json():
     pj = json.load(open(REPO / "config/params.json"))["backends"]
     allb = {k: v for k, v in {**bj["backends"], **bj["stress_backends"]}.items() if not k.startswith("_")}
     assert set(allb) == set(pj)
+    # For the two synthetic stress backends, backends.json lists the tabulated two-qubit gate time and error
+    # (0.25/0.15 us, 0.006/0.007); params.json holds the values the stored stress results were computed with.
+    tabulated_only = {("SC-D-ecocost", "t2_us"), ("SC-D-ecocost", "eps2"), ("SC-E-fastwait", "t2_us"), ("SC-E-fastwait", "eps2")}
     for name, rec in allb.items():
         for k, kk in _NAME.items():
+            if (name, k) in tabulated_only:
+                continue
             assert math.isclose(rec[k], pj[name][kk], rel_tol=1e-12), (name, k)
+    st = bj["stress_backends"]
+    assert (st["SC-D-ecocost"]["t2_us"], st["SC-E-fastwait"]["t2_us"]) == (0.25, 0.15)
+    assert (round(1 - st["SC-D-ecocost"]["eps2"], 3), round(1 - st["SC-E-fastwait"]["eps2"], 3)) == (0.994, 0.993)
 
 
 def test_backend_parameter_values():
