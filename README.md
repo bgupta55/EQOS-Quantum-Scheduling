@@ -153,14 +153,6 @@ pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex
 
 ---
 
-## ⚠️ Scope and Limitations (as stated in the paper)
-
-- Energy and fidelity are **modelled, not measured per job**. Only the SC-A-fast idle power is anchored to a measurement; gate times, energies and error rates are illustrative inputs. The profile errors are 3.6–4.1× below measured IBM means, and savings against Fidelity-first depend strongly on them.
-- The SC-A profile over-predicts success on `ibm_kingston` (up to 24 points). The hardware check uses single runs on two IBM devices and a noise-model simulation for IonQ, with device-wide mean error rates.
-- The study places **one job at a time** with fixed queue waits. Multi-job admission, fairness, precedence constraints and reliability terms are future work.
-- All benchmark circuits can be simulated classically; the stress configuration, random fleets and prediction-error levels are synthetic. Baselines are our own representatives of scheduling objectives (Fidelity-first, Cost-first, Time-first, Balanced, Round-robin), **not** reimplementations of MQT Predictor, Qonductor, DRLQ, QFOR, Pilot-Quantum, QSRA or CloudQC.
-- Learned predictors are trained on labels from the same model, and feasibility is computed from true fidelity.
-- Middleware integration (backend discovery, queue and calibration monitoring, authentication, availability) is not implemented or tested.
 
 ---
 
